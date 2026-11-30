@@ -1,246 +1,300 @@
 {
- "status": "ok",
- "title": "Indian Market News Brief — 29 Nov 2026 — Nifty 50",
- "generated_at": "2026-11-29T15:23:07.799862+05:30",
- "window_start": "2026-11-28T15:00:00+05:30",
- "cutoff": "2026-11-29T07:30:00+05:30",
- "quick_read": "China's promise to support its market and rising copper prices may help global sentiment and metal stocks. However, gold-loan companies may face pressure as lenders demand extra collateral due to falling gold prices. The Nifty index also faces price hurdles near 26,000, while upcoming US economic reports create uncertainty.",
+ "status": "partial",
+ "title": "Indian Market News Brief — 30 Nov 2026 — Nifty 50",
+ "generated_at": "2026-11-30T16:38:13.024574+05:30",
+ "window_start": "2026-11-29T15:00:00+05:30",
+ "cutoff": "2026-11-30T07:30:00+05:30",
+ "quick_read": "AI summary not available for this run.",
  "stories": [
   {
-   "headline": "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow",
-   "time": "2026-11-28T15:46:41+05:30",
-   "factors": [
-    "China and global growth",
-    "Global markets"
-   ],
-   "factor_ids": [
-    5,
-    1
-   ],
-   "summary": "Chinese authorities released a statement during the middle of the day promising support for their stock market. This announcement led to the largest single-day gain for Chinese stocks in over two years. The market boost comes after a price fall caused by worries around artificial intelligence investments.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Positive support measures in China may improve global market mood and support Indian metal companies.",
-   "lean": "up",
-   "sectors": [
-    "Metals",
-    "Global"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/china-spurs-biggest-stock-gain-since-2024-on-rare-midday-vow-11795861002507.html"
-    }
-   ]
-  },
-  {
-   "headline": "Copper Surges Most in Seven Months as Risk Appetite Returns",
-   "time": "2026-11-28T15:44:34+05:30",
-   "factors": [
-    "Other commodities",
-    "China and global growth"
-   ],
-   "factor_ids": [
-    9,
-    5
-   ],
-   "summary": "Copper prices registered their biggest increase in seven months. This price rise extends a recovery from an 11-month low recorded earlier in the week. The price jump happened as global market buying interest returned.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Higher copper prices may increase profits for Indian metal mining and manufacturing companies.",
-   "lean": "up",
-   "sectors": [
-    "Metals",
-    "Commodities"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/commodities/copper-surges-most-in-seven-months-as-risk-appetite-returns-11795860874829.html"
-    }
-   ]
-  },
-  {
-   "headline": "SEBI planning new exchange for pre-IPO shares; consultation paper soon? What we know from SEBI chief statement",
-   "time": "2026-11-28T17:37:46+05:30",
-   "factors": [
-    "Regulation",
-    "Market structure"
-   ],
-   "factor_ids": [
-    17,
-    30
-   ],
-   "summary": "Market regulator SEBI is considering a separate trading platform specifically for companies planning an initial public offer (IPO). The SEBI chief stated that a consultation paper on this idea will be released soon. The move comes in response to strong growth in India's IPO market over the last three to four years.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: A dedicated platform for pre-IPO shares may improve market organization, but its direct impact on main stock trading is uncertain.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services",
-    "Exchanges"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/sebi-planning-a-new-exchange-for-pre-ipo-shares-consultation-paper-to-be-released-soon-says-chairman-tuhin-kanta-11795865814182.html"
-    }
-   ]
-  },
-  {
-   "headline": "Why your gold loan terms may get tougher: Lenders demand extra collateral as bullion prices fall and repayments slip",
-   "time": "2026-11-28T18:23:17+05:30",
-   "factors": [
-    "Banking and liquidity",
-    "Regulation"
-   ],
-   "factor_ids": [
-    13,
-    17
-   ],
-   "summary": "Lenders giving gold loans are asking borrowers to provide extra gold or pay back part of their loan amount. This action is being taken because falling gold prices caused loan amounts to cross approved limit ratios. A slight increase in delayed repayments has also prompted lenders to tighten their conditions.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Gold loan companies and banks may face slower growth or higher repayment risks if borrowers struggle to submit extra collateral.",
-   "lean": "down",
-   "sectors": [
-    "NBFCs",
-    "Banks"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/commodities/why-your-gold-loan-terms-may-get-tougher-lenders-demand-extra-collateral-as-bullion-prices-fall-and-repayments-slip-11795867754945.html"
-    }
-   ]
-  },
-  {
-   "headline": "Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 hurdle; eyes further consolidation",
-   "time": "2026-11-28T16:22:36+05:30",
-   "factors": [
-    "Technical trends",
-    "Heavyweight stocks"
-   ],
-   "factor_ids": [
-    24,
-    21
-   ],
-   "summary": "The Nifty index fell 0.75 percent last week after meeting resistance near the 26,000 mark. Analysts expect the market to trade within a range, facing hurdles between 26,000 and 26,300. Technology and banking sectors are currently leading, while metals, energy, and midcap stocks are trailing behind.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Strength in bank and technology shares may support the market, but strong price hurdles at 26,000 could limit near-term gains.",
-   "lean": "unclear",
-   "sectors": [
-    "IT",
-    "Banks",
-    "Metals",
-    "Energy"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms"
-    }
-   ]
-  },
-  {
-   "headline": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+   "headline": "पश्चिम बंगाल के मुख्यमंत्री ने प्रधानमंत्री से मुलाकात की",
    "time": null,
-   "factors": [
-    "Regulation",
-    "Foreign investment"
-   ],
-   "factor_ids": [
-    17,
-    18
-   ],
-   "summary": "Capital market regulator SEBI has issued a circular regarding foreign portfolio investors (FPIs). The circular sets out guidelines for foreign investor participation in exchange-traded commodity derivatives. This update provides formal operational rules for foreign institutions trading commodity contracts.",
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
    "confirmation": "Official source",
-   "impact": "Little effect on Nifty: Setting clear rules for foreign investors in commodity markets may increase commodity trading volumes, but it is unlikely to impact main stock index levels directly.",
-   "lean": "little",
-   "sectors": [
-    "Exchanges",
-    "Financial Services"
-   ],
-   "unverified_figures": [],
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html"
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343748"
     }
    ]
   },
   {
-   "headline": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
-   "time": "2026-11-28T22:45:02+05:30",
-   "factors": [
-    "Global markets",
-    "US monetary policy"
-   ],
-   "factor_ids": [
-    1,
-    2
-   ],
-   "summary": "Investors in US stock markets are waiting for key economic releases, including jobs data, manufacturing reports, and services reports. Quarterly earnings results from major firms like Salesforce and Marvell are also expected. These data points come as US households and policymakers continue to deal with high inflation.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Economic data from the US will show the strength of the world's largest economy, which can alter foreign fund movements in India.",
-   "lean": "unclear",
-   "sectors": [
-    "IT",
-    "Global"
-   ],
-   "unverified_figures": [],
+   "headline": "भूमि संसाधन विभाग ने म्यूनिख में आयोजित ‘ओजीसी कनेक्ट आईडेज 2026’ में 'भारत लैंड स्टैक' और भूमि शासन सुधारों को प्रदर्शित किया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html"
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343725"
+    }
+   ]
+  },
+  {
+   "headline": "भारत की राष्ट्रपति आइजोल में मिजोरम विश्वविद्यालय के 21वें दीक्षांत समारोह और रजत जयंती समारोहों के समापन कार्यक्रम में शामिल हुईं",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343701"
+    }
+   ]
+  },
+  {
+   "headline": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री की अध्यक्षता में मंत्रालय की हिंदी सलाहकार समिति की बैठक का नई दिल्ली में आयोजन किया गया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343697"
+    }
+   ]
+  },
+  {
+   "headline": "आदि कर्मयोगी अभियान",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343752"
+    }
+   ]
+  },
+  {
+   "headline": "संघ लोक सेवा आयोग ने अक्टूबर, 2026 के भर्ती परिणाम घोषित किए",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343692"
+    }
+   ]
+  },
+  {
+   "headline": "सार्वजनिक क्षेत्र के बैंक कुशल जोखिम प्रबंधन के साथ लाभप्रदता में लगातार वृद्धि कर रहे हैं",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343704"
+    }
+   ]
+  },
+  {
+   "headline": "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने सांसदों से अपील की कि वे पार्टी लाइन से ऊपर उठकर महिलाओं के लिए अधिक प्रतिनिधित्व का समर्थन करें क्योंकि संसद की महत्वपूर्ण बैठक शुरू हो रही है",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343640"
+    }
+   ]
+  },
+  {
+   "headline": "प्रधानमंत्री ने नारी को समृद्धि की प्रतीक बताते हुए उनके सम्मान का संदेश देने वाला संस्कृत सुभाषितम् साझा किया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343703"
+    }
+   ]
+  },
+  {
+   "headline": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) की मध्य प्रदेश इकाई ने तीन बड़े नशीली दवाओं के खिलाफ अभियानों में 8.4 किलोग्राम अफीम और 338 किलोग्राम पॉपी स्ट्रॉ जब्त किया; पांच संदिग्ध गिरफ्तार",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343624"
+    }
+   ]
+  },
+  {
+   "headline": "केंद्रीय नारकोटिक्स ब्यूरो (सीबीएन) की मध्य प्रदेश इकाई ने राजस्थान के जोधपुर में 1,308 किलोग्राम पूर्ववर्ती रसायन जब्त किया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343623"
+    }
+   ]
+  },
+  {
+   "headline": "प्रधानमंत्री श्री नरेन्द्र मोदी भारत रत्न डॉ. भूपेन हजारिका की जन्म शताब्दी समारोह के समापन कार्यक्रम में शामिल हुए",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343614"
+    },
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343592"
+    }
+   ]
+  },
+  {
+   "headline": "काशी तमिल संगमम् 5.0 के दूसरे दिन छात्र प्रतिनिधियों ने काशी के ऐतिहासिक स्थलों का भ्रमण किया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343586"
+    }
+   ]
+  },
+  {
+   "headline": "नमो घाट पर 'तिरुक्कुरल' पर आधारित प्रतियोगिताओं में 100 से अधिक विद्यार्थियों ने भाग लिया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343568"
+    }
+   ]
+  },
+  {
+   "headline": "नेशनल जूलॉजिकल पार्क ने नागरिक विज्ञान और संरक्षण जागरूकता को बढ़ावा देने के लिए 23वें संडे बर्ड वॉक का आयोजन किया; पक्षियों की 44 प्रजातियां और 350 से अधिक पक्षी दर्ज किए गए",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2343570"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "found",
-  "2": "found",
-  "3": "none",
-  "4": "none",
-  "5": "found",
+  "1": "unverified",
+  "2": "unverified",
+  "3": "unverified",
+  "4": "unverified",
+  "5": "unverified",
   "6": "unverified",
-  "7": "none",
-  "8": "none",
-  "9": "found",
-  "10": "none",
-  "11": "none",
-  "12": "none",
-  "13": "found",
-  "14": "none",
-  "15": "none",
-  "16": "none",
-  "17": "found",
-  "18": "found",
-  "19": "none",
-  "20": "none",
-  "21": "found",
-  "22": "none",
-  "23": "none",
-  "24": "found",
+  "7": "unverified",
+  "8": "unverified",
+  "9": "unverified",
+  "10": "unverified",
+  "11": "unverified",
+  "12": "unverified",
+  "13": "unverified",
+  "14": "unverified",
+  "15": "unverified",
+  "16": "unverified",
+  "17": "unverified",
+  "18": "unverified",
+  "19": "unverified",
+  "20": "unverified",
+  "21": "unverified",
+  "22": "unverified",
+  "23": "unverified",
+  "24": "unverified",
   "25": "unverified",
   "26": "unverified",
   "27": "unverified",
   "28": "unverified",
   "29": "unverified",
-  "30": "found",
-  "31": "none",
-  "32": "none",
+  "30": "unverified",
+  "31": "unverified",
+  "32": "unverified",
   "33": "unverified",
   "34": "unverified",
   "35": "unverified",
-  "36": "none"
+  "36": "unverified"
  },
  "gaps": [
   "SEBI: 30 items skipped because no publish time was given",
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
-  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar."
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "AI summaries unavailable this run. Showing headlines only."
  ],
  "sources_checked": {
   "RBI press releases": {
@@ -249,7 +303,7 @@
    "in_window": 0,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-11-27T20:45:00+05:30"
+   "newest": "2026-11-30T14:55:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
@@ -262,7 +316,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 13,
+   "in_window": 0,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -286,34 +340,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 1,
+   "in_window": 4,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-11-29T15:04:44+05:30"
+   "newest": "2026-11-30T16:07:37+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 20,
+   "in_window": 13,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-11-29T14:46:14+05:30"
+   "newest": "2026-11-30T16:22:53+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 2,
+   "in_window": 3,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-11-29T14:52:53+05:30"
+   "newest": "2026-11-30T15:17:44+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 7,
+   "in_window": 2,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-11-29T14:48:28+05:30"
+   "newest": "2026-11-30T16:30:42+05:30"
   }
  }
 }
