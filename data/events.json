@@ -1,5 +1,5 @@
 {
- "verified_on": "2026-11-16",
+ "verified_on": "2026-12-01",
  "events": [
   {
    "name": "RBI policy decision",
@@ -10,7 +10,7 @@
    "verified": true,
    "note": "From the official page: december 2, 3 and 4, 2026",
    "source_id": "rbi_mpc",
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   {
    "name": "US Fed (FOMC) rate decision",
@@ -21,7 +21,7 @@
    "verified": true,
    "note": "From the official page: december 8–9*",
    "source_id": "fomc",
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   {
    "name": "US CPI inflation (November data)",
@@ -36,23 +36,13 @@
   },
   {
    "name": "India CPI inflation",
-   "date": "2026-12-12",
-   "why": "India retail inflation. Key input for RBI rate expectations.",
-   "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1770293210621-ADVANCE%20RELEASE%20CALENDAR%202026-27%20FINAL%2005.02.2026.pdf",
-   "verified": true,
-   "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
-   "source_id": "in_cpi",
-   "checked_on": "2026-11-16"
-  },
-  {
-   "name": "India CPI inflation",
    "date": "2027-01-12",
    "why": "India retail inflation. Key input for RBI rate expectations.",
    "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1770293210621-ADVANCE%20RELEASE%20CALENDAR%202026-27%20FINAL%2005.02.2026.pdf",
    "verified": true,
    "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
    "source_id": "in_cpi",
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   {
    "name": "RBI policy decision",
@@ -63,7 +53,7 @@
    "verified": true,
    "note": "From the official page: february 3, 4 and 5, 2027",
    "source_id": "rbi_mpc",
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   {
    "name": "India CPI inflation",
@@ -73,7 +63,7 @@
    "verified": true,
    "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
    "source_id": "in_cpi",
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   {
    "name": "India CPI inflation",
@@ -83,17 +73,17 @@
    "verified": true,
    "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
    "source_id": "in_cpi",
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   }
  ],
  "sources_status": {
   "rbi_mpc": {
    "ok": true,
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   "fomc": {
    "ok": true,
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   },
   "us_cpi": {
    "ok": false,
@@ -102,7 +92,7 @@
   },
   "in_cpi": {
    "ok": true,
-   "checked_on": "2026-11-16"
+   "checked_on": "2026-12-01"
   }
  }
 }
