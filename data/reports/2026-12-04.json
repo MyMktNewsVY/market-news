@@ -1,0 +1,374 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 04 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-04T08:22:37.944278+05:30",
+ "window_start": "2026-12-03T15:00:00+05:30",
+ "cutoff": "2026-12-04T07:30:00+05:30",
+ "quick_read": "Expectations of higher bank interest rates may put pressure on corporate borrowing and home loans. Short-term cash support from the central bank and major defense orders could support specific stocks. Overall market sentiment remains cautious following three consecutive days of falling share prices.",
+ "stories": [
+  {
+   "headline": "RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bps rate hike? Check date, time, expectations, where to watch",
+   "time": "2026-12-03T16:02:15+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Inflation and consumption"
+   ],
+   "factor_ids": [
+    12,
+    11
+   ],
+   "summary": "The Reserve Bank of India is holding its key monetary policy meeting. Market experts expect the central bank to increase the benchmark repo rate by 0.25 percentage points. This follows a similar rate increase conducted in October.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher borrowing costs make loans more expensive for companies and buyers, which can slow corporate growth.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Automobiles",
+    "Real Estate"
+   ],
+   "unverified_figures": [
+    "0.25"
+   ],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-will-governor-sanjay-malhotra-deliver-50-bps-rate-hike-check-date-time-expectations-where-to-watch-11796290544164.html"
+    }
+   ]
+  },
+  {
+   "headline": "Sensex, Nifty slip for third day as banks drag ahead of RBI verdict",
+   "time": "2026-12-03T17:59:58+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Price and volume"
+   ],
+   "factor_ids": [
+    21,
+    27
+   ],
+   "summary": "Indian benchmark indices Nifty 50 and Sensex fell for the third day in a row. The Nifty 50 dropped 21.50 points to end at 25,648.50. The Sensex fell 263.32 points to close at 83,367.37, driven down mainly by banking stocks.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Ongoing price drops in large bank stocks can lower trader confidence across the broader market.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-slip-for-third-day-as-banks-drag-ahead-of-rbi-verdict/article71772949.ece"
+    }
+   ]
+  },
+  {
+   "headline": "RBI to conduct 3-day Variable Rate Repo (VRR) auction under LAF on December 04, 2026",
+   "time": "2026-12-03T19:05:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    12,
+    13
+   ],
+   "summary": "The Reserve Bank of India announced a 3-day cash auction of ₹75,000 crore on December 4, 2026. This auction offers short-term money to commercial banks. The measure aims to manage short-term cash needs in the financial system.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Providing short-term funds to banks helps them handle daily money needs smoothly without raising short-term interest rates.",
+   "lean": "up",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114"
+    }
+   ]
+  },
+  {
+   "headline": "Tata Sons creates a taskforce to list in the second half of 2027",
+   "time": "2026-12-03T20:32:59+05:30",
+   "factors": [
+    "Corporate events",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    31,
+    20
+   ],
+   "summary": "Tata Sons has formed a dedicated taskforce to prepare the company for a public stock market listing. The team is led by senior finance and strategy executives. The listing is planned for the second half of 2027.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: News of a major corporate group listing its main holding company can create excitement among long-term investors.",
+   "lean": "up",
+   "sectors": [
+    "Conglomerates",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/tata-sons-creates-a-taskforce-to-list-in-the-second-half-of-2027/article71773602.ece"
+    }
+   ]
+  },
+  {
+   "headline": "BEML bags ₹767 crore order for indigenous mine burier; stock up 75% from March lows — can the rally sustain?",
+   "time": "2026-12-03T19:45:54+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "BEML won a defense order worth ₹767.54 crore from the Ministry of Defence for self-propelled mine buriers. This order comes shortly after receiving a ₹320 crore contract from Coal India for heavy electric trucks.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Fresh government contracts increase business visibility and future income for manufacturing companies.",
+   "lean": "up",
+   "sectors": [
+    "Capital Goods",
+    "Defence"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/beml-bags-rs-767-crore-order-for-indigenous-mine-burier-stock-up-75-from-march-lows-can-the-rally-sustain-11796304276605.html"
+    }
+   ]
+  },
+  {
+   "headline": "RBI issues Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026 on Voluntary transition of Small Finance Banks to Universal Banks",
+   "time": "2026-12-03T18:35:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Regulation"
+   ],
+   "factor_ids": [
+    12,
+    17
+   ],
+   "summary": "The Reserve Bank of India issued updated guidelines for Small Finance Banks. The rules explain the steps needed for these smaller banks to apply for conversion into full universal banks. This updates previous guidance issued in 2024 and 2025.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Clear rules allow well-run smaller banks to grow bigger and offer a wider range of services.",
+   "lean": "up",
+   "sectors": [
+    "Banking"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112"
+    },
+    {
+     "name": "RBI notifications",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0"
+    }
+   ]
+  },
+  {
+   "headline": "BSE shares rise 3% after SEBI approval for MSCI India Index derivatives",
+   "time": "2026-12-03T16:09:58+05:30",
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "BSE received SEBI approval to launch cash-settled index futures and options based on the MSCI BSE India Index. BSE shares rose 3% following the news.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Launching new derivative products can bring extra trading activity and fee revenue to stock exchanges.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/bse-shares-rise-2-after-sebi-approval-for-msci-india-index-derivatives/article71771855.ece"
+    }
+   ]
+  },
+  {
+   "headline": "RBI drops $2 million threshold for forex risk reserve, exempts small firms",
+   "time": "2026-12-03T22:03:43+05:30",
+   "factors": [
+    "Rupee",
+    "Regulation"
+   ],
+   "factor_ids": [
+    7,
+    17
+   ],
+   "summary": "The Reserve Bank of India removed the $2 million threshold for foreign exchange risk reserves and exempted small companies from certain rules. State refiners were also allowed to buy half of their required US dollars from open markets.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Oil & Gas",
+    "Import/Export"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/rbi-drops-2-million-threshold-for-forex-risk-reserve-exempts-small-firms/article71774124.ece"
+    }
+   ]
+  },
+  {
+   "headline": "SEBI issues additional measures to strengthen business continuity and disaster recovery for market infrastructure institutions",
+   "time": "2026-12-03T18:49:22+05:30",
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "SEBI introduced extra rules to strengthen business continuity and disaster recovery for stock market infrastructure. The rules focus on quicker recovery of trade data and shorter emergency drill timings.",
+   "confirmation": "Official source",
+   "impact": "Little effect on Nifty: Operational safety rules help exchange stability but usually do not move daily share prices.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-issues-additional-measures-to-strengthen-business-continuity-and-disaster-recovery-for-market-infrastructure-institutions/article71773010.ece"
+    },
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "none",
+  "2": "none",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "found",
+  "8": "none",
+  "9": "unverified",
+  "10": "unverified",
+  "11": "found",
+  "12": "found",
+  "13": "found",
+  "14": "none",
+  "15": "unverified",
+  "16": "unverified",
+  "17": "found",
+  "18": "none",
+  "19": "none",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "found",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "found",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "Source unavailable: PIB (Govt of India)",
+  "Source unavailable: Business Standard Markets",
+  "SEBI: 30 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: RBI drops $2 million threshold for forex risk reserve, exemp",
+  "Check figures 0.25 (not found in the source text we read): RBI MPC meeting: Will Governor Sanjay Malhotra deliver 50 bp"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 3,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-03T19:05:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 2,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-03T18:35:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 30,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-02T02:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": false,
+   "error": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 14,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-04T07:49:13+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 30,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-04T08:20:35+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 22,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-04T07:29:12+05:30"
+  }
+ }
+}
