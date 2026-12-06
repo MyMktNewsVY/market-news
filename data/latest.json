@@ -1,259 +1,116 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 05 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-05T15:45:23.901007+05:30",
- "window_start": "2026-12-04T15:00:00+05:30",
- "cutoff": "2026-12-05T07:30:00+05:30",
- "quick_read": "Lower crude oil prices and simpler tax rules for foreign investors may support Indian shares. However, a sharp slide in global technology stocks and costlier bank loans could create nervousness. It is still unclear how bank profits will adjust as deposit costs rise alongside new bond borrowing rules.",
+ "title": "Indian Market News Brief — 06 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-06T15:26:03.141110+05:30",
+ "window_start": "2026-12-05T15:00:00+05:30",
+ "cutoff": "2026-12-06T07:30:00+05:30",
+ "quick_read": "Higher steel production and demand in India may give support to metal companies. On the other hand, margin demands on gold loans by banks could create trouble for lenders and borrowers. Meanwhile, global markets stay uncertain ahead of the upcoming US central bank meeting on interest rates.",
  "stories": [
   {
-   "headline": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-   "time": "2026-12-04T17:22:24+05:30",
+   "headline": "अप्रैल-नवंबर 2026 में इस्पात के उत्पादन और मांग में वृद्धि",
+   "time": null,
    "factors": [
-    "RBI monetary policy",
+    "Other commodities",
     "GDP and growth",
-    "Inflation and consumption",
-    "Foreign investment"
+    "Government policy"
    ],
    "factor_ids": [
-    12,
+    9,
     10,
-    11,
-    18
+    15
    ],
-   "summary": "The Reserve Bank of India raised its benchmark lending rate by 0.50 percentage points to 6%. The central bank increased its growth estimate for the Indian economy for financial year 2027. It also updated its estimates for inflation across the country. In addition, the central bank announced plans to help banks raise funds and allow foreign investors easier access to company debt.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Higher growth estimates and increased foreign interest in debt may support investor sentiment, although costlier loans could reduce spending.",
+   "summary": "Official data shows that steel production and demand in India increased during April to November 2026.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Steel making companies may benefit from higher demand and increased output in the country.",
    "lean": "up",
    "sectors": [
-    "Banks",
-    "Financial Services"
-   ],
-   "unverified_figures": [
-    "0.50",
-    "2027"
-   ],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-hikes-rates-opens-corporate-debt-market-to-fpis-7-big-takeaways-from-mpc/slideshow/136452982.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Nvidia, AMD, Broadcom, Intel shares tumble up to 14%: Why are AI chip stocks sinking again?",
-   "time": "2026-12-04T23:47:40+05:30",
-   "factors": [
-    "Global markets",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    1,
-    20
-   ],
-   "summary": "Major global chip companies Nvidia, Broadcom, and AMD fell by around 14% on Friday. The fall occurred after reports revealed that artificial intelligence firm OpenAI missed its revenue targets. Investors grew concerned about whether high spending on artificial intelligence will produce expected profits. The selloff led to a sharp drop across major United States stock indexes.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Indian software and technology exporters could face pressure if global investors keep selling computer and tech shares.",
-   "lean": "down",
-   "sectors": [
-    "Information Technology"
+    "Metals",
+    "Basic Materials"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/nvidia-amd-broadcom-intel-shares-tumble-up-to-14-why-are-ai-chip-stocks-sinking-again-11796407449682.html"
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346027"
     }
    ]
   },
   {
-   "headline": "Oil falls after US employment declines, crude inventories build",
-   "time": "2026-12-05T01:03:08+05:30",
+   "headline": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+   "time": "2026-12-05T20:28:24+05:30",
    "factors": [
-    "Crude oil",
-    "Global markets"
-   ],
-   "factor_ids": [
-    8,
-    1
-   ],
-   "summary": "Global crude oil prices declined during trade. The price drop followed reports that employment levels fell in the United States. At the same time, commercial crude oil stockpiles showed an increase. Traders reacted to concerns over potentially weaker fuel demand in the United States.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Lower crude oil prices reduce import costs for India, which may help paint, tyre, and transport firms save money.",
-   "lean": "up",
-   "sectors": [
-    "Oil & Gas",
-    "Paints",
-    "Automobiles"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/oil-falls-after-us-employment-declines-crude-inventories-build-11796412789256.html"
-    }
-   ]
-  },
-  {
-   "headline": "Dollar drops after jobs report but set for weekly gain",
-   "time": "2026-12-05T01:21:27+05:30",
-   "factors": [
-    "US dollar",
-    "US monetary policy",
-    "Global markets"
-   ],
-   "factor_ids": [
-    4,
-    2,
-    1
-   ],
-   "summary": "The United States dollar fell against major world currencies after a disappointing jobs report. American employment numbers showed weaker job creation than anticipated. The weaker data prompted traders to reduce expectations for aggressive future interest rate hikes in America. Despite the daily decline, the dollar still recorded an overall gain for the week.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: A weaker American dollar can ease downward pressure on the rupee and help draw foreign money back to emerging markets like India.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/dollar-drops-after-jobs-report-but-set-for-weekly-gain-11796413888411.html"
-    }
-   ]
-  },
-  {
-   "headline": "Tax dept issues uniform, clear procedures for foreign investors to claim tax treaty benefits",
-   "time": "2026-12-04T19:59:07+05:30",
-   "factors": [
-    "Foreign investment",
-    "Government policy",
-    "Regulation"
-   ],
-   "factor_ids": [
-    18,
-    15,
-    17
-   ],
-   "summary": "The Indian tax department announced a standard process for foreign investors to claim tax agreement benefits. A new rule named Rule 75 details the specific documents non-residents must provide. Investments made before April 1, 2017 will continue to receive existing tax protections. Tax officers can only verify residency claims under select conditions and with proper official approvals.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Clearer tax rules can give foreign funds peace of mind, which may encourage them to invest more money in Indian companies.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms"
-    }
-   ]
-  },
-  {
-   "headline": "RBI invites public comments on the draft Framework for Issuance of Bonds by banks",
-   "time": "2026-12-04T19:20:00+05:30",
-   "factors": [
-    "RBI monetary policy",
     "Banking and liquidity",
     "Regulation"
    ],
    "factor_ids": [
-    12,
     13,
     17
    ],
-   "summary": "The Reserve Bank of India asked for public comments on a new plan allowing banks to issue bonds. Existing rules restrict bank bond sales to regulatory capital, large infrastructure projects, and cheap housing. The proposed framework will allow banks to issue bonds for general business funding. The central bank wants to give lenders an additional route to raise long-term money.",
-   "confirmation": "Official source",
-   "impact": "May help Nifty: Lenders may benefit as they can collect long-term funding through bonds rather than relying solely on customer deposits.",
-   "lean": "up",
-   "sectors": [
-    "Banks",
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64132"
-    }
-   ]
-  },
-  {
-   "headline": "Tata Sons row: RBI lays out virtues of listing, says will enforce rules as per laid-out statutes",
-   "time": "2026-12-04T15:02:43+05:30",
-   "factors": [
-    "Regulation",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    17,
-    31
-   ],
-   "summary": "The Reserve Bank of India stated that large non-bank finance companies should list their shares on stock exchanges. The central bank governor said public listing improves management quality and company stability. The central bank confirmed it will strictly apply its regulations for these finance firms. These remarks came during ongoing discussions regarding the mandatory public listing of Tata Sons.",
+   "summary": "Lenders have asked gold loan borrowers to pay extra margin money after lower gold values breached loan limits. The central bank has advised lenders to treat borrowers with care and sell pledged gold only when all other options fail.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Large finance companies could face higher regulatory compliance and reorganization costs, though new stock listings could also attract fresh capital.",
+   "impact": "Explanation withheld.",
    "lean": "unclear",
    "sectors": [
-    "Financial Services"
+    "Banks",
+    "Finance"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/companies/tata-sons-row-rbi-lays-out-virtues-of-listing-says-will-enforce-rules-as-per-laid-out-statutes/article71776432.ece"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
     }
    ]
   },
   {
-   "headline": "Rupee falls 3 paise to close at 93 against US dollar after RBI policy decision",
-   "time": "2026-12-04T16:54:26+05:30",
+   "headline": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
+   "time": "2026-12-05T20:58:35+05:30",
    "factors": [
-    "Rupee",
-    "RBI monetary policy"
+    "US monetary policy",
+    "Other commodities"
    ],
    "factor_ids": [
-    7,
-    12
+    2,
+    9
    ],
-   "summary": "The Indian rupee weakened by 3 paise to settle at 93 against the United States dollar. The rupee had started the trading day at 92.95 against the dollar. During the session, the currency briefly touched an intraday high of 92.76. The final closing level followed the latest interest rate announcement by the Reserve Bank of India.",
+   "summary": "Gold and silver prices rose after weak US job data. Investors are waiting for the US central bank policy decision on December 8-9 and new US inflation figures.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: A weaker currency makes imported fuel and components more expensive, which could eat into the earnings of importing firms.",
-   "lean": "down",
+   "impact": "Unclear for Nifty: Indian stock markets may stay cautious until the US central bank gives clarity on future interest rates.",
+   "lean": "unclear",
    "sectors": [
-    "Oil & Gas",
-    "Consumer Goods"
+    "Global Markets",
+    "Finance"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-3-paise-to-close-at-93-against-us-dollar-after-rbi-policy-decision/article71776785.ece"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "found",
+  "1": "none",
   "2": "found",
   "3": "none",
-  "4": "found",
+  "4": "none",
   "5": "unverified",
   "6": "unverified",
-  "7": "found",
-  "8": "found",
-  "9": "unverified",
+  "7": "none",
+  "8": "none",
+  "9": "found",
   "10": "found",
-  "11": "found",
-  "12": "found",
+  "11": "none",
+  "12": "none",
   "13": "found",
   "14": "none",
   "15": "found",
   "16": "none",
   "17": "found",
-  "18": "found",
+  "18": "none",
   "19": "none",
-  "20": "found",
+  "20": "none",
   "21": "none",
   "22": "none",
   "23": "none",
@@ -264,7 +121,7 @@
   "28": "unverified",
   "29": "unverified",
   "30": "unverified",
-  "31": "found",
+  "31": "none",
   "32": "none",
   "33": "unverified",
   "34": "unverified",
@@ -277,13 +134,13 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Check figures 0.50, 2027 (not found in the source text we read): RBI hikes rates, opens corporate debt market to FPIs: 7 big "
+  "Removed AI text with trading language: Gold price fall: Banks seek sudden margin payments from gold"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 10,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-04T19:20:00+05:30"
@@ -291,7 +148,7 @@
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 3,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-04T17:40:00+05:30"
@@ -299,7 +156,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 5,
+   "in_window": 0,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -307,7 +164,7 @@
   "US Federal Reserve": {
    "ok": true,
    "total": 20,
-   "in_window": 1,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-05T03:00:00+05:30"
@@ -323,18 +180,18 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 19,
+   "in_window": 2,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-05T15:04:37+05:30"
+   "newest": "2026-12-06T14:19:50+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 18,
+   "in_window": 11,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-05T15:38:58+05:30"
+   "newest": "2026-12-06T14:24:59+05:30"
   },
   "Business Standard Markets": {
    "ok": false,
@@ -343,10 +200,10 @@
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 17,
+   "in_window": 6,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-05T13:38:04+05:30"
+   "newest": "2026-12-06T13:49:31+05:30"
   }
  }
 }

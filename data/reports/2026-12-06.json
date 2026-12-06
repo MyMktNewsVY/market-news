@@ -1,0 +1,209 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 06 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-06T15:26:03.141110+05:30",
+ "window_start": "2026-12-05T15:00:00+05:30",
+ "cutoff": "2026-12-06T07:30:00+05:30",
+ "quick_read": "Higher steel production and demand in India may give support to metal companies. On the other hand, margin demands on gold loans by banks could create trouble for lenders and borrowers. Meanwhile, global markets stay uncertain ahead of the upcoming US central bank meeting on interest rates.",
+ "stories": [
+  {
+   "headline": "अप्रैल-नवंबर 2026 में इस्पात के उत्पादन और मांग में वृद्धि",
+   "time": null,
+   "factors": [
+    "Other commodities",
+    "GDP and growth",
+    "Government policy"
+   ],
+   "factor_ids": [
+    9,
+    10,
+    15
+   ],
+   "summary": "Official data shows that steel production and demand in India increased during April to November 2026.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Steel making companies may benefit from higher demand and increased output in the country.",
+   "lean": "up",
+   "sectors": [
+    "Metals",
+    "Basic Materials"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346027"
+    }
+   ]
+  },
+  {
+   "headline": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
+   "time": "2026-12-05T20:28:24+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Regulation"
+   ],
+   "factor_ids": [
+    13,
+    17
+   ],
+   "summary": "Lenders have asked gold loan borrowers to pay extra margin money after lower gold values breached loan limits. The central bank has advised lenders to treat borrowers with care and sell pledged gold only when all other options fail.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Banks",
+    "Finance"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+    }
+   ]
+  },
+  {
+   "headline": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
+   "time": "2026-12-05T20:58:35+05:30",
+   "factors": [
+    "US monetary policy",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    2,
+    9
+   ],
+   "summary": "Gold and silver prices rose after weak US job data. Investors are waiting for the US central bank policy decision on December 8-9 and new US inflation figures.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Indian stock markets may stay cautious until the US central bank gives clarity on future interest rates.",
+   "lean": "unclear",
+   "sectors": [
+    "Global Markets",
+    "Finance"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "none",
+  "2": "found",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "none",
+  "8": "none",
+  "9": "found",
+  "10": "found",
+  "11": "none",
+  "12": "none",
+  "13": "found",
+  "14": "none",
+  "15": "found",
+  "16": "none",
+  "17": "found",
+  "18": "none",
+  "19": "none",
+  "20": "none",
+  "21": "none",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "none",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "Source unavailable: Business Standard Markets",
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: Gold price fall: Banks seek sudden margin payments from gold"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-04T19:20:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-04T17:40:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 0,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-05T03:00:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 2,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-06T14:19:50+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 11,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-06T14:24:59+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 6,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-06T13:49:31+05:30"
+  }
+ }
+}
