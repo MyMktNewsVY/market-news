@@ -1,127 +1,290 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 06 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-06T15:26:03.141110+05:30",
- "window_start": "2026-12-05T15:00:00+05:30",
- "cutoff": "2026-12-06T07:30:00+05:30",
- "quick_read": "Higher steel production and demand in India may give support to metal companies. On the other hand, margin demands on gold loans by banks could create trouble for lenders and borrowers. Meanwhile, global markets stay uncertain ahead of the upcoming US central bank meeting on interest rates.",
+ "title": "Indian Market News Brief — 07 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-07T11:47:37.899298+05:30",
+ "window_start": "2026-12-06T15:00:00+05:30",
+ "cutoff": "2026-12-07T07:30:00+05:30",
+ "quick_read": "Lower global crude oil prices and steady buying by local mutual funds may help Indian stocks. Weak cement demand and falling Asian stock markets due to US interest rate worries may hurt market sentiment. New stock market closing price rules starting December 7 make early trading outcomes unclear.",
  "stories": [
   {
-   "headline": "अप्रैल-नवंबर 2026 में इस्पात के उत्पादन और मांग में वृद्धि",
-   "time": null,
+   "headline": "Oil futures may stay under pressure next week amid geopolitical tensions: Analysts",
+   "time": "2026-12-06T16:43:30+05:30",
    "factors": [
-    "Other commodities",
-    "GDP and growth",
-    "Government policy"
+    "Crude oil"
    ],
    "factor_ids": [
-    9,
-    10,
-    15
+    8
    ],
-   "summary": "Official data shows that steel production and demand in India increased during April to November 2026.",
-   "confirmation": "Official source",
-   "impact": "May help Nifty: Steel making companies may benefit from higher demand and increased output in the country.",
+   "summary": "Global oil market moved into a supply surplus in October for the first time since the war started.\nCrude oil exports returned close to pre-war levels.\nThis extra supply puts downward pressure on prices of crude oil and fuel.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Lower oil prices reduce fuel import bills for India and help oil-using companies save money.",
    "lean": "up",
    "sectors": [
-    "Metals",
-    "Basic Materials"
+    "Oil & Gas",
+    "Paints",
+    "Aviation"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346027"
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/oil-futures-may-stay-under-pressure-next-week-amid-geopolitical-tensions-analysts/article71783532.ece"
     }
    ]
   },
   {
-   "headline": "Gold price fall: Banks seek sudden margin payments from gold loan borrowers as LTV limits breached",
-   "time": "2026-12-05T20:28:24+05:30",
+   "headline": "SEBI eases voting norms as private InvITs look to tap public markets",
+   "time": "2026-12-06T19:01:23+05:30",
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "Market regulator SEBI made voting rules easier for private infrastructure investment trusts.\nEarlier rules made converting into public trusts hard because very few voters participated.\nThe industry expects two to three trusts to make this change in coming months.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Easier rules may bring more infrastructure funds into the public stock market to raise fresh money.",
+   "lean": "up",
+   "sectors": [
+    "Infrastructure",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-eases-voting-norms-as-private-invits-look-to-tap-public-markets/article71783513.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Mutual Funds raise banking bets as credit growth, asset quality improve",
+   "time": "2026-12-06T21:38:56+05:30",
    "factors": [
     "Banking and liquidity",
-    "Regulation"
+    "Domestic investment",
+    "Heavyweight stocks"
    ],
    "factor_ids": [
     13,
-    17
+    19,
+    21
    ],
-   "summary": "Lenders have asked gold loan borrowers to pay extra margin money after lower gold values breached loan limits. The central bank has advised lenders to treat borrowers with care and sell pledged gold only when all other options fail.",
+   "summary": "Indian mutual funds increased their investment in bank stocks to 11.20 lakh crore rupees in October from 11.06 lakh crore rupees in September.\nThis increase happened because bank loan growth improved.\nBank debt quality also showed signs of improvement.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Continuous buying of bank shares by local funds provides strong support to major stock market indexes.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/mutual-funds-raise-banking-bets-as-credit-growth-asset-quality-improve/article71783409.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
+   "time": "2026-12-06T21:50:19+05:30",
+   "factors": [
+    "Regulation",
+    "Derivatives positioning",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    28,
+    30
+   ],
+   "summary": "Stock exchanges in India are changing rules for daily closing prices starting December 7.\nThe new system changes how final closing prices of stocks are calculated.\nIt also sets a separate method for settling expiring derivative contracts [agreements to trade stocks at a future date].",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: New trading rules may change how big orders are placed near market close, but overall market direction depends on economic trends.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/stock-market-changes-from-december-7-closing-auction-timings-derivatives-trading-and-f-o-settlement-explained-11796571856762.html"
+    }
+   ]
+  },
+  {
+   "headline": "FIIs unlikely to deepen underweight stance on India as crude eases, earnings improve: Madhu Nair",
+   "time": "2026-12-07T06:00:48+05:30",
+   "factors": [
+    "Crude oil",
+    "Foreign investment",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    8,
+    18,
+    20
+   ],
+   "summary": "Market expert Madhu Nair stated foreign investors are unlikely to sell more Indian stocks because oil prices are falling.\nCompany earnings are also improving across sectors.\nHowever, some non-banking finance companies noted stress and set aside extra money for bad loans in rural areas.",
    "confirmation": "Single source, not independently confirmed",
    "impact": "Explanation withheld.",
    "lean": "unclear",
    "sectors": [
     "Banks",
-    "Finance"
+    "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html"
+     "url": "https://www.livemint.com/market/fiis-unlikely-to-deepen-underweight-stance-on-india-as-crude-eases-earnings-improve-madhu-nair-11796533915044.html"
     }
    ]
   },
   {
-   "headline": "Gold, silver extend recovery from 15-month lows: Why the Fed’s next rate decision is crucial",
-   "time": "2026-12-05T20:58:35+05:30",
+   "headline": "Weak pricing power remains cement sector’s Achilles heel",
+   "time": "2026-12-07T06:15:30+05:30",
    "factors": [
-    "US monetary policy",
-    "Other commodities"
+    "Inflation and consumption",
+    "Corporate earnings"
    ],
    "factor_ids": [
-    2,
-    9
+    11,
+    20
    ],
-   "summary": "Gold and silver prices rose after weak US job data. Investors are waiting for the US central bank policy decision on December 8-9 and new US inflation figures.",
+   "summary": "Cement companies in India are struggling to maintain price increases because demand remains weak.\nConstruction work suffered due to shortage of workers and unseasonal rains.\nDelayed government projects also reduced demand for cement.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Indian stock markets may stay cautious until the US central bank gives clarity on future interest rates.",
-   "lean": "unclear",
+   "impact": "May hurt Nifty: Weak demand and low pricing power may lower profits for cement manufacturing companies.",
+   "lean": "down",
    "sectors": [
-    "Global Markets",
-    "Finance"
+    "Cement",
+    "Infrastructure"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/commodities/gold-silver-extend-recovery-from-15-month-lows-why-the-fed-s-next-rate-decision-is-crucial-11796477488744.html"
+     "url": "https://www.livemint.com/market/mark-to-market/cement-price-hikes-demand-in-india-11796538623074.html"
+    }
+   ]
+  },
+  {
+   "headline": "Global Market Today: Asian stocks erase early gains as investors assess AI bubble fears, Fed outlook",
+   "time": "2026-12-07T06:25:52+05:30",
+   "factors": [
+    "Global markets",
+    "US monetary policy"
+   ],
+   "factor_ids": [
+    1,
+    2
+   ],
+   "summary": "Asian stock markets fell slightly as investors worried about high stock prices in artificial intelligence companies.\nInvestors are also watching upcoming interest rate decisions by the US central bank.\nMajor US stock exchanges are starting extended trading hours.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Weak performance across Asian stock markets could make Indian stock traders cautious.",
+   "lean": "down",
+   "sectors": [
+    "IT",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-as-investors-assess-ai-bubble-fears-fed-outlook/articleshow/136511773.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Stocks in focus today: Aether, BASF, Acme Solar, Adani Ports, Dr Reddy’s Lab, Zydus, Brookfield REIT and more",
+   "time": "2026-12-07T06:52:12+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "US health regulators cleared biosimilar [copied biological] drugs made by Dr. Reddy's Laboratories.\nMeanwhile, airline SpiceJet is planning to pause some flights as its financial losses widen.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Good news for pharmaceutical firms helps health stocks, while financial troubles for airlines create mixed feelings across different sectors.",
+   "lean": "unclear",
+   "sectors": [
+    "Pharma",
+    "Aviation"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-today-aether-basf-acme-solar-adani-ports-dr-reddys-lab-zydus-brookfield-reit-and-more/article71785629.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Gift Nifty indicates a flat opening on Monday",
+   "time": "2026-12-07T07:25:36+05:30",
+   "factors": [
+    "Global markets",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    1,
+    18
+   ],
+   "summary": "GIFT Nifty signals a flat start for Indian stock trading on Monday.\nForeign portfolio investors slowed down their stock purchases in early December.\nThis comes after foreign investors made record stock purchases in November.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Slower foreign stock buying and a flat morning signal suggest the market may open without big price changes.",
+   "lean": "little",
+   "sectors": [
+    "Broad Market"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/gift-nifty-indicates-a-flat-opening-on-monday/article71785636.ece"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "none",
+  "1": "found",
   "2": "found",
   "3": "none",
   "4": "none",
   "5": "unverified",
   "6": "unverified",
   "7": "none",
-  "8": "none",
-  "9": "found",
-  "10": "found",
-  "11": "none",
+  "8": "found",
+  "9": "unverified",
+  "10": "none",
+  "11": "found",
   "12": "none",
   "13": "found",
   "14": "none",
-  "15": "found",
+  "15": "none",
   "16": "none",
   "17": "found",
-  "18": "none",
-  "19": "none",
-  "20": "none",
-  "21": "none",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
   "22": "none",
   "23": "none",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
   "27": "unverified",
-  "28": "unverified",
+  "28": "found",
   "29": "unverified",
-  "30": "unverified",
-  "31": "none",
+  "30": "found",
+  "31": "found",
   "32": "none",
   "33": "unverified",
   "34": "unverified",
@@ -134,7 +297,7 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Gold price fall: Banks seek sudden margin payments from gold"
+  "Removed AI text with trading language: FIIs unlikely to deepen underweight stance on India as crude"
  ],
  "sources_checked": {
   "RBI press releases": {
@@ -143,7 +306,7 @@
    "in_window": 0,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-04T19:20:00+05:30"
+   "newest": "2026-12-07T11:40:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
@@ -156,7 +319,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 0,
+   "in_window": 1,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -172,7 +335,7 @@
   "PIB (Govt of India)": {
    "ok": true,
    "total": 20,
-   "in_window": 20,
+   "in_window": 18,
    "no_time": 20,
    "fresh": true,
    "newest": null
@@ -183,15 +346,15 @@
    "in_window": 2,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-06T14:19:50+05:30"
+   "newest": "2026-12-07T11:24:36+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 11,
+   "in_window": 21,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-06T14:24:59+05:30"
+   "newest": "2026-12-07T11:42:16+05:30"
   },
   "Business Standard Markets": {
    "ok": false,
@@ -200,10 +363,10 @@
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 6,
+   "in_window": 9,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-06T13:49:31+05:30"
+   "newest": "2026-12-07T11:19:34+05:30"
   }
  }
 }
