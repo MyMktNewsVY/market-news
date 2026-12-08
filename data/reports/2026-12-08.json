@@ -1,0 +1,409 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 08 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-08T18:21:33.235746+05:30",
+ "window_start": "2026-12-07T15:00:00+05:30",
+ "cutoff": "2026-12-08T07:30:00+05:30",
+ "quick_read": "What may help: Tata Sons exploring an initial share sale involving group firms and the central bank injecting cash into commercial banks. What may hurt: Drops in major US technology shares and a decline in Indian fuel consumption. What is unclear: How newly introduced market closing rules and upcoming government bond auctions will shape trading.",
+ "stories": [
+  {
+   "headline": "Tata Sons said to seek stake sale by group firms in IPO plan",
+   "time": "2026-12-07T17:37:28+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Corporate events",
+    "Government policy"
+   ],
+   "factor_ids": [
+    21,
+    31,
+    15
+   ],
+   "summary": "Tata Sons is looking into an initial public offering (IPO) of its shares.\nThe plan may include a mix of new shares and stake sales by group companies.\nTata Steel, Tata Motors Passenger Vehicles, Tata Power, and Indian Hotels have been approached.\nShapoorji Pallonji Group may also be invited to sell part of its holding.\nThis could become one of the biggest share sales in India.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Automobiles",
+    "Metals",
+    "Power",
+    "Hotels"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/article71787077.ece"
+    }
+   ]
+  },
+  {
+   "headline": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
+   "time": "2026-12-07T20:08:55+05:30",
+   "factors": [
+    "Global markets",
+    "China and global growth",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    1,
+    5,
+    20
+   ],
+   "summary": "Major US stock benchmarks fell as technology companies faced selling pressure.\nNvidia shares fell after delays in financial filings and worries about artificial intelligence.\nTesla shares tumbled after talks to merge with SpaceX were called off over valuation issues.\nInvestors in global markets are also waiting for the upcoming US central bank interest rate decision.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A slump in major American tech companies could drag down Indian information technology stocks.",
+   "lean": "down",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms"
+    }
+   ]
+  },
+  {
+   "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+   "time": "2026-12-07T19:05:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    12,
+    13
+   ],
+   "summary": "The Reserve Bank of India decided to hold a 14-day cash auction on December 8, 2026.\nThe central bank will offer Rs 1,00,000 crore to commercial banks.\nThis auction is designed to help banks meet short-term cash needs.\nThe funds will be returned by banks on December 22, 2026.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Supplying short-term cash to banks can ease daily funding pressures and keep lending running smoothly.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145"
+    }
+   ]
+  },
+  {
+   "headline": "CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules: Can markets turn positive in 2026?",
+   "time": "2026-12-07T17:01:11+05:30",
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "Indian markets traded under modified closing auction rules set by market regulator SEBI.\nThe Nifty 50 rose 0.87% and the Sensex rose 0.81% in the first session under the system.\nThe framework changes auction timings and how closing reference prices are calculated.\nIt also adjusts settlement methods for exchange-traded contracts.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: While the index rose on the first day, it remains uncertain whether the new closing method will reduce or increase end-of-day price swings over time.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
+   "time": "2026-12-07T16:25:05+05:30",
+   "factors": [
+    "Rupee",
+    "US dollar",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    7,
+    4,
+    8
+   ],
+   "summary": "The Indian rupee gained 31 paise to close at 92.72 against the US dollar.\nThe currency was supported by a strong rally in local stock benchmarks.\nForeign portfolio investors bought domestic equities during December.\nHigher crude oil prices and a firm US dollar limited further gains for the rupee.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: A stabilizing rupee makes Indian shares more attractive to overseas investors and helps importers control costs.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Oil & Gas",
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms"
+    }
+   ]
+  },
+  {
+   "headline": "India's fuel demand falls 3.4% month-on-month in November",
+   "time": "2026-12-07T18:38:55+05:30",
+   "factors": [
+    "GDP and growth",
+    "Inflation and consumption"
+   ],
+   "factor_ids": [
+    10,
+    11
+   ],
+   "summary": "India's fuel consumption fell 3.4% in November compared to the previous month.\nThe fuel demand was down nearly 5% compared to the same month in the prior year.\nThe drop covers total demand for petroleum products across the country.\nThis follows general monthly changes in factory use and transport.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Lower fuel usage could signal a slowdown in transport and factory activity, which might hurt energy producers and transport firms.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Automobiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/economy/indias-fuel-demand-falls-34-month-on-month-in-november/article71787016.ece"
+    }
+   ]
+  },
+  {
+   "headline": "India to sell new 10-year security this week, cutoff seen at over four-year high",
+   "time": "2026-12-07T19:44:39+05:30",
+   "factors": [
+    "Indian bond market",
+    "Government policy"
+   ],
+   "factor_ids": [
+    14,
+    15
+   ],
+   "summary": "The Indian government plans to sell a new 10-year bond maturing in December 2036.\nThe government aims to raise Rs 34,000 crore through the auction on Friday.\nThe cutoff interest rate is expected to reach a four-year high.\nThe sale is part of the government's regular borrowing program.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/india-to-sell-new-10-year-security-this-week-cutoff-seen-at-over-four-year-high/article71787574.ece"
+    }
+   ]
+  },
+  {
+   "headline": "India's IT services firms sniff Y2K redux amid cybersecurity worries",
+   "time": "2026-12-08T05:30:12+05:30",
+   "factors": [
+    "Global markets",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    1,
+    20
+   ],
+   "summary": "Indian IT service companies see potential demand from new global cybersecurity requirements.\nA US government security advisory urged organizations to upgrade their encryption methods.\nThe new guidelines aim to protect sensitive systems against advanced computers.\nUpgrading major security setups requires large software services and system changes.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Large Indian software exporters could gain if foreign corporate clients increase spending on long-term security upgrade projects.",
+   "lean": "up",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/india-it-stocks-ai-bubble-cybersecurity-quantum-computing-cryptography-11796633137436.html"
+    }
+   ]
+  },
+  {
+   "headline": "India’s wheat planting trails 10% even as rabi sowing deficit narrows to 7%",
+   "time": "2026-12-07T21:57:44+05:30",
+   "factors": [
+    "GDP and growth",
+    "Inflation and consumption"
+   ],
+   "factor_ids": [
+    10,
+    11
+   ],
+   "summary": "Planting of wheat in India is running 10% behind schedule for the winter crop season.\nThe overall deficit in winter-sown crops narrowed to 7%.\nOilseed coverage improved due to higher mustard planting.\nMaize sowing has moved into positive territory compared to last year.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Slower wheat planting could eventually reduce food supply and push up food prices, which may hurt consumer goods companies.",
+   "lean": "down",
+   "sectors": [
+    "FMCG",
+    "Fertilizers"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-wheat-planting-trails-10-even-as-rabi-sowing-deficit-narrows-to-7/article71787750.ece"
+    }
+   ]
+  },
+  {
+   "headline": "AU Small Finance Bank launches up to ₹6,000 crore QIP; floor price set at ₹950",
+   "time": "2026-12-07T20:41:30+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    13,
+    31
+   ],
+   "summary": "AU Small Finance Bank launched a share sale to institutional investors to raise up to Rs 6,000 crore.\nThe bank set a floor price of Rs 950 per share.\nThe floor price is a 2.24% discount to the previous closing price of Rs 971.80.\nThe funds are intended to boost the bank's capital reserves.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: The bank is not a Nifty 50 component, though raising extra capital helps it grow its loan book safely.",
+   "lean": "little",
+   "sectors": [
+    "Banks"
+   ],
+   "unverified_figures": [
+    "50"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/au-small-finance-bank-launches-up-to-6000-crore-qip-floor-price-set-at-950/article71787738.ece"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "none",
+  "3": "none",
+  "4": "found",
+  "5": "found",
+  "6": "unverified",
+  "7": "found",
+  "8": "found",
+  "9": "unverified",
+  "10": "found",
+  "11": "found",
+  "12": "found",
+  "13": "found",
+  "14": "found",
+  "15": "found",
+  "16": "none",
+  "17": "found",
+  "18": "none",
+  "19": "none",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "found",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "Source unavailable: Business Standard Markets",
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: Tata Sons said to seek stake sale by group firms in IPO plan",
+  "Removed AI text with trading language: India to sell new 10-year security this week, cutoff seen at",
+  "Check figures 50 (not found in the source text we read): AU Small Finance Bank launches up to ₹6,000 crore QIP; floor"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 4,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-08T16:30:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-08T09:15:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 18,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-05T03:00:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 11,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-08T17:44:10+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-08T17:30:52+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 20,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-08T18:02:51+05:30"
+  }
+ }
+}
