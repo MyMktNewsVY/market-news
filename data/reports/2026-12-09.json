@@ -1,0 +1,496 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 09 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-09T09:45:40.442073+05:30",
+ "window_start": "2026-12-08T15:00:00+05:30",
+ "cutoff": "2026-12-09T07:30:00+05:30",
+ "quick_read": "What may help: Foreign buying, a stronger rupee, and lower crude oil prices are supporting Indian stocks. Big IT contracts like Infosys's AI deal also boost confidence. What may hurt: Large share sales in major stocks like Adani Power and expected interest rate hikes by the US Federal Reserve could create selling pressure. What is unclear: Market direction remains uncertain as traders wait for global central bank decisions, while retail demat account openings have slowed down.",
+ "stories": [
+  {
+   "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+   "time": "2026-12-08T16:16:35+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    21,
+    31
+   ],
+   "summary": "GQG Partners sold nearly 694 million shares of Adani Power for $1.35 billion. This large sale caused the company's stock price to fall by 5.5%. Despite the drop, the stock has risen more than three times since August 2023. Analysts expect higher electricity demand to support the business in the future.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "May hurt Nifty: Heavy selling by a major foreign investor in a prominent group stock can create selling pressure across power and group shares.",
+   "lean": "down",
+   "sectors": [
+    "Power",
+    "Utilities"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
+   "time": "2026-12-08T16:09:46+05:30",
+   "factors": [
+    "Rupee",
+    "Crude oil",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    7,
+    8,
+    18
+   ],
+   "summary": "The Indian rupee strengthened by 18 paise to close at 92.54 against the US dollar. The rise was backed by foreign investors buying local stocks and dollar sales by foreign banks. Crude oil prices also stayed below $90 per barrel, easing pressure on trade balances.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: A stronger currency combined with lower crude oil costs reduces expenses for Indian businesses and boosts market confidence.",
+   "lean": "up",
+   "sectors": [
+    "Financials",
+    "Oil & Gas",
+    "Automotive"
+   ],
+   "unverified_figures": [
+    "18",
+    "92.54"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms"
+    }
+   ]
+  },
+  {
+   "headline": "US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?",
+   "time": "2026-12-08T17:11:58+05:30",
+   "factors": [
+    "Global markets",
+    "US monetary policy",
+    "US dollar"
+   ],
+   "factor_ids": [
+    1,
+    2,
+    4
+   ],
+   "summary": "The US Federal Reserve is widely expected to increase interest rates by 0.25 percentage points at its final meeting of the year. Inflation in the United States remains above the central bank's target level. Higher US borrowing costs usually strengthen the US dollar and weigh on stock markets.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher US interest rates can make US investments more attractive, leading foreign investors to move money away from emerging markets like India.",
+   "lean": "down",
+   "sectors": [
+    "Information Technology",
+    "Financials"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html"
+    }
+   ]
+  },
+  {
+   "headline": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
+   "time": "2026-12-08T21:00:09+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    20,
+    21
+   ],
+   "summary": "Infosys announced a long-term technology partnership with TITAN Group to modernise its core systems and embed artificial intelligence. Following the announcement, Infosys American Depositary Receipts (ADRs) jumped over 4% in trading. The project will also establish a global digital capability hub.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong deal wins by a major market heavyweight can lift market sentiment for the entire technology sector.",
+   "lean": "up",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html"
+    }
+   ]
+  },
+  {
+   "headline": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+   "time": "2026-12-08T17:12:55+05:30",
+   "factors": [
+    "Rupee",
+    "RBI monetary policy"
+   ],
+   "factor_ids": [
+    7,
+    12
+   ],
+   "summary": "The Reserve Bank of India reduced its dollar-selling bets in the offshore currency market by up to $20 billion. This step was taken after the rupee recovered by around 3% during November. The currency was supported by foreign investment inflows and lower global oil prices.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Reduced RBI intervention shows confidence in currency stability, but leaves the rupee more exposed to global market shifts.",
+   "lean": "unclear",
+   "sectors": [
+    "Banking",
+    "Financials"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html"
+    }
+   ]
+  },
+  {
+   "headline": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "time": "2026-12-08T16:05:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity",
+    "Regulation"
+   ],
+   "factor_ids": [
+    12,
+    13,
+    17
+   ],
+   "summary": "The Reserve Bank of India released draft directions to review and standardise rules for disclosing interest rates on loans. The standard guidelines will apply to banks and microfinance (small loans to low-income earners) lenders. The move aims to bring uniformity to interest rate disclosures across all regulated lenders.",
+   "confirmation": "Official source",
+   "impact": "Unclear for Nifty: Standardised rules improve transparency for customers, but banks and loan companies may face stricter compliance requirements.",
+   "lean": "unclear",
+   "sectors": [
+    "Banking",
+    "NBFCs"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
+    }
+   ]
+  },
+  {
+   "headline": "Traders raise a toast to return of VWAP with sharply higher options transactions",
+   "time": "2026-12-08T19:31:27+05:30",
+   "factors": [
+    "Regulation",
+    "Derivatives positioning",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    28,
+    30
+   ],
+   "summary": "Regulators restored the Volume Weighted Average Price (VWAP, a benchmark trading average) method for settling derivatives on expiry days. Following this change, index options trading volume rose 32% above recent averages to reach 47.36 crore contracts. The cash market settlement method remains unchanged for 213 stocks.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Higher trading activity and clearer settlement methods can boost trading volumes and liquidity in derivative markets.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services",
+    "Capital Markets"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/traders-raise-a-toast-to-return-of-vwap-with-sharply-higher-options-transactions-11796732410642.html"
+    }
+   ]
+  },
+  {
+   "headline": "Demat account additions fall 23.6% in November despite market rally",
+   "time": "2026-12-08T22:08:54+05:30",
+   "factors": [
+    "Domestic investment",
+    "Investor psychology"
+   ],
+   "factor_ids": [
+    19,
+    36
+   ],
+   "summary": "New demat (stock trading) account additions dropped 23.6% in November compared to previous months, even as stock markets rallied. Brokerage platform Groww maintained its top position by adding 96,000 clients, taking its overall user base to nearly 1.38 crore.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Slower growth in new retail trading accounts could signal weaker buying support from individual small investors.",
+   "lean": "down",
+   "sectors": [
+    "Financial Services",
+    "Broking"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/demat-account-additions-fall-236-in-november-despite-market-rally/article71790598.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Cholamandalam plans $540 million share sale next week",
+   "time": "2026-12-08T15:51:40+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    13,
+    31
+   ],
+   "summary": "Cholamandalam plans to launch a $540 million share sale next week. The company is working with Kotak Mahindra Capital, HSBC Holdings, and IIFL Capital Services to execute the transaction.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Raising fresh money helps business expansion, but bringing a large supply of new shares may put short-term pressure on the stock price.",
+   "lean": "unclear",
+   "sectors": [
+    "NBFCs",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/cholamandalam-plans-540-million-share-sale-next-week/article71790792.ece"
+    }
+   ]
+  },
+  {
+   "headline": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
+   "time": "2026-12-09T07:05:04+05:30",
+   "factors": [
+    "Foreign investment",
+    "Domestic investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    19,
+    31
+   ],
+   "summary": "Sovereign wealth fund GIC and Life Insurance Corporation of India (LIC) are set to lead anchor investments in PRISM, the parent firm of Oyo. PRISM plans to raise ₹1,507 crore from anchor investors before opening its public share sale on December 11.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong commitment from large domestic and foreign funds for new listings reflects healthy investor appetite for Indian equities.",
+   "lean": "up",
+   "sectors": [
+    "Consumer Services",
+    "Hospitality"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo/article71792670.ece"
+    }
+   ]
+  },
+  {
+   "headline": "SCCL, Jindal Power secure blocks in 16th round of commercial coal mine auctions",
+   "time": "2026-12-08T20:49:36+05:30",
+   "factors": [
+    "Other commodities",
+    "Government policy"
+   ],
+   "factor_ids": [
+    9,
+    15
+   ],
+   "summary": "Companies including SCCL and Jindal Power won coal blocks in the 16th commercial coal mine auction. The seven auctioned mines hold combined reserves of over 3,359 million tonnes and a peak annual production capacity of 16.42 million tonnes.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Higher domestic coal production can secure raw material supplies and lower fuel costs for power and industrial companies.",
+   "lean": "up",
+   "sectors": [
+    "Metals & Mining",
+    "Power"
+   ],
+   "unverified_figures": [
+    "3359"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/sccl-jindal-power-secure-blocks-in-16th-round-of-commercial-coal-mine-auctions/article71792224.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Tata Steel's ₹16,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
+   "time": "2026-12-08T17:30:52+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Tata Steel announced a mandatory open offer to acquire a 26% stake in APL Apollo Tubes. The offer will open for shareholder participation on January 15, 2027, and close on January 29, 2027.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: This transaction involves specific companies and is unlikely to move the broader stock market index.",
+   "lean": "little",
+   "sectors": [
+    "Metals & Mining",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html"
+    }
+   ]
+  },
+  {
+   "headline": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+   "time": null,
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "Markets regulator SEBI and messaging platform WhatsApp joined hands to launch a feature called Scam Alert. The tool alerts users about potential investment frauds coming from unknown phone numbers, aiming to reduce financial scams.",
+   "confirmation": "Official source",
+   "impact": "Little effect on Nifty: Protecting retail investors from fraudulent schemes improves trust but has no direct financial impact on market earnings.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "found",
+  "3": "none",
+  "4": "found",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "found",
+  "8": "found",
+  "9": "found",
+  "10": "none",
+  "11": "none",
+  "12": "found",
+  "13": "found",
+  "14": "none",
+  "15": "found",
+  "16": "none",
+  "17": "found",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "found",
+  "29": "unverified",
+  "30": "found",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "found"
+ },
+ "gaps": [
+  "Source unavailable: Business Standard Markets",
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Check figures 18, 92.54 (not found in the source text we read): Rupee closes at one-week high on foreign inflows, exporter h",
+  "Check figures 3359 (not found in the source text we read): SCCL, Jindal Power secure blocks in 16th round of commercial"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 3,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-09T09:00:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-08T09:15:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 3,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-05T03:00:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 10,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-09T09:32:22+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 30,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-09T08:59:29+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 15,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-09T09:31:32+05:30"
+  }
+ }
+}

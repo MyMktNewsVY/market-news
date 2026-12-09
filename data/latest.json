@@ -1,267 +1,245 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 08 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-08T18:21:33.235746+05:30",
- "window_start": "2026-12-07T15:00:00+05:30",
- "cutoff": "2026-12-08T07:30:00+05:30",
- "quick_read": "What may help: Tata Sons exploring an initial share sale involving group firms and the central bank injecting cash into commercial banks. What may hurt: Drops in major US technology shares and a decline in Indian fuel consumption. What is unclear: How newly introduced market closing rules and upcoming government bond auctions will shape trading.",
+ "title": "Indian Market News Brief — 09 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-09T09:45:40.442073+05:30",
+ "window_start": "2026-12-08T15:00:00+05:30",
+ "cutoff": "2026-12-09T07:30:00+05:30",
+ "quick_read": "What may help: Foreign buying, a stronger rupee, and lower crude oil prices are supporting Indian stocks. Big IT contracts like Infosys's AI deal also boost confidence. What may hurt: Large share sales in major stocks like Adani Power and expected interest rate hikes by the US Federal Reserve could create selling pressure. What is unclear: Market direction remains uncertain as traders wait for global central bank decisions, while retail demat account openings have slowed down.",
  "stories": [
   {
-   "headline": "Tata Sons said to seek stake sale by group firms in IPO plan",
-   "time": "2026-12-07T17:37:28+05:30",
+   "headline": "GQG Partners likely offloads Adani Power shares worth $1.35 billion: Report",
+   "time": "2026-12-08T16:16:35+05:30",
    "factors": [
     "Heavyweight stocks",
-    "Corporate events",
-    "Government policy"
+    "Corporate events"
    ],
    "factor_ids": [
     21,
-    31,
-    15
+    31
    ],
-   "summary": "Tata Sons is looking into an initial public offering (IPO) of its shares.\nThe plan may include a mix of new shares and stake sales by group companies.\nTata Steel, Tata Motors Passenger Vehicles, Tata Power, and Indian Hotels have been approached.\nShapoorji Pallonji Group may also be invited to sell part of its holding.\nThis could become one of the biggest share sales in India.",
+   "summary": "GQG Partners sold nearly 694 million shares of Adani Power for $1.35 billion. This large sale caused the company's stock price to fall by 5.5%. Despite the drop, the stock has risen more than three times since August 2023. Analysts expect higher electricity demand to support the business in the future.",
    "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
+   "impact": "May hurt Nifty: Heavy selling by a major foreign investor in a prominent group stock can create selling pressure across power and group shares.",
+   "lean": "down",
    "sectors": [
-    "Automobiles",
-    "Metals",
     "Power",
-    "Hotels"
+    "Utilities"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/articleshow/136528351.cms"
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-likely-offloads-adani-power-shares-worth-1-35-billion-report/articleshow/136557400.cms"
     },
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan/article71787077.ece"
+     "url": "https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece"
     }
    ]
   },
   {
-   "headline": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
-   "time": "2026-12-07T20:08:55+05:30",
+   "headline": "Rupee closes at one-week high on foreign inflows, exporter hedging",
+   "time": "2026-12-08T16:09:46+05:30",
+   "factors": [
+    "Rupee",
+    "Crude oil",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    7,
+    8,
+    18
+   ],
+   "summary": "The Indian rupee strengthened by 18 paise to close at 92.54 against the US dollar. The rise was backed by foreign investors buying local stocks and dollar sales by foreign banks. Crude oil prices also stayed below $90 per barrel, easing pressure on trade balances.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: A stronger currency combined with lower crude oil costs reduces expenses for Indian businesses and boosts market confidence.",
+   "lean": "up",
+   "sectors": [
+    "Financials",
+    "Oil & Gas",
+    "Automotive"
+   ],
+   "unverified_figures": [
+    "18",
+    "92.54"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging/articleshow/136557366.cms"
+    }
+   ]
+  },
+  {
+   "headline": "US Fed meeting: Bets are high for a 25-bps rate hike! What does it mean for the US stock market, bonds and US dollar?",
+   "time": "2026-12-08T17:11:58+05:30",
    "factors": [
     "Global markets",
-    "China and global growth",
-    "Corporate earnings"
+    "US monetary policy",
+    "US dollar"
    ],
    "factor_ids": [
     1,
-    5,
-    20
+    2,
+    4
    ],
-   "summary": "Major US stock benchmarks fell as technology companies faced selling pressure.\nNvidia shares fell after delays in financial filings and worries about artificial intelligence.\nTesla shares tumbled after talks to merge with SpaceX were called off over valuation issues.\nInvestors in global markets are also waiting for the upcoming US central bank interest rate decision.",
+   "summary": "The US Federal Reserve is widely expected to increase interest rates by 0.25 percentage points at its final meeting of the year. Inflation in the United States remains above the central bank's target level. Higher US borrowing costs usually strengthen the US dollar and weigh on stock markets.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: A slump in major American tech companies could drag down Indian information technology stocks.",
+   "impact": "May hurt Nifty: Higher US interest rates can make US investments more attractive, leading foreign investors to move money away from emerging markets like India.",
    "lean": "down",
+   "sectors": [
+    "Information Technology",
+    "Financials"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-bets-are-high-for-a-25-bps-rate-hike-what-does-it-mean-for-the-us-stock-market-bonds-and-us-dollar-11796729401909.html"
+    }
+   ]
+  },
+  {
+   "headline": "Infosys ADRs jump over 4% after AI-led technology deal with TITAN: What does the partnership mean for the IT major?",
+   "time": "2026-12-08T21:00:09+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    20,
+    21
+   ],
+   "summary": "Infosys announced a long-term technology partnership with TITAN Group to modernise its core systems and embed artificial intelligence. Following the announcement, Infosys American Depositary Receipts (ADRs) jumped over 4% in trading. The project will also establish a global digital capability hub.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong deal wins by a major market heavyweight can lift market sentiment for the entire technology sector.",
+   "lean": "up",
    "sectors": [
     "Information Technology"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/infosys-adrs-jump-over-4-after-ai-led-technology-deal-with-titan-what-does-the-partnership-mean-for-the-it-major-11796739778758.html"
     }
    ]
   },
   {
-   "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
-   "time": "2026-12-07T19:05:00+05:30",
+   "headline": "RBI cuts offshore short dollar bets by up to $20 billion as rupee rebounds 3% in November",
+   "time": "2026-12-08T17:12:55+05:30",
+   "factors": [
+    "Rupee",
+    "RBI monetary policy"
+   ],
+   "factor_ids": [
+    7,
+    12
+   ],
+   "summary": "The Reserve Bank of India reduced its dollar-selling bets in the offshore currency market by up to $20 billion. This step was taken after the rupee recovered by around 3% during November. The currency was supported by foreign investment inflows and lower global oil prices.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Reduced RBI intervention shows confidence in currency stability, but leaves the rupee more exposed to global market shifts.",
+   "lean": "unclear",
+   "sectors": [
+    "Banking",
+    "Financials"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/rbi-cuts-offshore-short-dollar-bets-by-up-to-20-billion-as-rupee-rebounds-3-in-november-11796727050701.html"
+    }
+   ]
+  },
+  {
+   "headline": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "time": "2026-12-08T16:05:00+05:30",
    "factors": [
     "RBI monetary policy",
-    "Banking and liquidity"
+    "Banking and liquidity",
+    "Regulation"
    ],
    "factor_ids": [
     12,
-    13
+    13,
+    17
    ],
-   "summary": "The Reserve Bank of India decided to hold a 14-day cash auction on December 8, 2026.\nThe central bank will offer Rs 1,00,000 crore to commercial banks.\nThis auction is designed to help banks meet short-term cash needs.\nThe funds will be returned by banks on December 22, 2026.",
+   "summary": "The Reserve Bank of India released draft directions to review and standardise rules for disclosing interest rates on loans. The standard guidelines will apply to banks and microfinance (small loans to low-income earners) lenders. The move aims to bring uniformity to interest rate disclosures across all regulated lenders.",
    "confirmation": "Official source",
-   "impact": "May help Nifty: Supplying short-term cash to banks can ease daily funding pressures and keep lending running smoothly.",
-   "lean": "up",
+   "impact": "Unclear for Nifty: Standardised rules improve transparency for customers, but banks and loan companies may face stricter compliance requirements.",
+   "lean": "unclear",
    "sectors": [
-    "Banks",
-    "Financial Services"
+    "Banking",
+    "NBFCs"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145"
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150"
     }
    ]
   },
   {
-   "headline": "CAS impact: Sensex, Nifty jump over 0.8% on 1st day of revised closing auction rules: Can markets turn positive in 2026?",
-   "time": "2026-12-07T17:01:11+05:30",
+   "headline": "Traders raise a toast to return of VWAP with sharply higher options transactions",
+   "time": "2026-12-08T19:31:27+05:30",
    "factors": [
     "Regulation",
+    "Derivatives positioning",
     "Market structure"
    ],
    "factor_ids": [
     17,
+    28,
     30
    ],
-   "summary": "Indian markets traded under modified closing auction rules set by market regulator SEBI.\nThe Nifty 50 rose 0.87% and the Sensex rose 0.81% in the first session under the system.\nThe framework changes auction timings and how closing reference prices are calculated.\nIt also adjusts settlement methods for exchange-traded contracts.",
+   "summary": "Regulators restored the Volume Weighted Average Price (VWAP, a benchmark trading average) method for settling derivatives on expiry days. Following this change, index options trading volume rose 32% above recent averages to reach 47.36 crore contracts. The cash market settlement method remains unchanged for 213 stocks.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: While the index rose on the first day, it remains uncertain whether the new closing method will reduce or increase end-of-day price swings over time.",
-   "lean": "unclear",
+   "impact": "May help Nifty: Higher trading activity and clearer settlement methods can boost trading volumes and liquidity in derivative markets.",
+   "lean": "up",
    "sectors": [
-    "Financial Services"
+    "Financial Services",
+    "Capital Markets"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/cas-impact-sensex-nifty-jump-over-0-8-on-1st-day-of-revised-closing-auction-rules-can-markets-turn-positive-in-2026-11796640127319.html"
+     "url": "https://www.livemint.com/market/traders-raise-a-toast-to-return-of-vwap-with-sharply-higher-options-transactions-11796732410642.html"
     }
    ]
   },
   {
-   "headline": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-   "time": "2026-12-07T16:25:05+05:30",
+   "headline": "Demat account additions fall 23.6% in November despite market rally",
+   "time": "2026-12-08T22:08:54+05:30",
    "factors": [
-    "Rupee",
-    "US dollar",
-    "Crude oil"
+    "Domestic investment",
+    "Investor psychology"
    ],
    "factor_ids": [
-    7,
-    4,
-    8
+    19,
+    36
    ],
-   "summary": "The Indian rupee gained 31 paise to close at 92.72 against the US dollar.\nThe currency was supported by a strong rally in local stock benchmarks.\nForeign portfolio investors bought domestic equities during December.\nHigher crude oil prices and a firm US dollar limited further gains for the rupee.",
+   "summary": "New demat (stock trading) account additions dropped 23.6% in November compared to previous months, even as stock markets rallied. Brokerage platform Groww maintained its top position by adding 96,000 clients, taking its overall user base to nearly 1.38 crore.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: A stabilizing rupee makes Indian shares more attractive to overseas investors and helps importers control costs.",
-   "lean": "up",
-   "sectors": [
-    "Banks",
-    "Oil & Gas",
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms"
-    }
-   ]
-  },
-  {
-   "headline": "India's fuel demand falls 3.4% month-on-month in November",
-   "time": "2026-12-07T18:38:55+05:30",
-   "factors": [
-    "GDP and growth",
-    "Inflation and consumption"
-   ],
-   "factor_ids": [
-    10,
-    11
-   ],
-   "summary": "India's fuel consumption fell 3.4% in November compared to the previous month.\nThe fuel demand was down nearly 5% compared to the same month in the prior year.\nThe drop covers total demand for petroleum products across the country.\nThis follows general monthly changes in factory use and transport.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Lower fuel usage could signal a slowdown in transport and factory activity, which might hurt energy producers and transport firms.",
+   "impact": "May hurt Nifty: Slower growth in new retail trading accounts could signal weaker buying support from individual small investors.",
    "lean": "down",
    "sectors": [
-    "Oil & Gas",
-    "Automobiles"
+    "Financial Services",
+    "Broking"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/economy/indias-fuel-demand-falls-34-month-on-month-in-november/article71787016.ece"
+     "url": "https://www.thehindubusinessline.com/markets/demat-account-additions-fall-236-in-november-despite-market-rally/article71790598.ece"
     }
    ]
   },
   {
-   "headline": "India to sell new 10-year security this week, cutoff seen at over four-year high",
-   "time": "2026-12-07T19:44:39+05:30",
-   "factors": [
-    "Indian bond market",
-    "Government policy"
-   ],
-   "factor_ids": [
-    14,
-    15
-   ],
-   "summary": "The Indian government plans to sell a new 10-year bond maturing in December 2036.\nThe government aims to raise Rs 34,000 crore through the auction on Friday.\nThe cutoff interest rate is expected to reach a four-year high.\nThe sale is part of the government's regular borrowing program.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Banks",
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/india-to-sell-new-10-year-security-this-week-cutoff-seen-at-over-four-year-high/article71787574.ece"
-    }
-   ]
-  },
-  {
-   "headline": "India's IT services firms sniff Y2K redux amid cybersecurity worries",
-   "time": "2026-12-08T05:30:12+05:30",
-   "factors": [
-    "Global markets",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    1,
-    20
-   ],
-   "summary": "Indian IT service companies see potential demand from new global cybersecurity requirements.\nA US government security advisory urged organizations to upgrade their encryption methods.\nThe new guidelines aim to protect sensitive systems against advanced computers.\nUpgrading major security setups requires large software services and system changes.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Large Indian software exporters could gain if foreign corporate clients increase spending on long-term security upgrade projects.",
-   "lean": "up",
-   "sectors": [
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/india-it-stocks-ai-bubble-cybersecurity-quantum-computing-cryptography-11796633137436.html"
-    }
-   ]
-  },
-  {
-   "headline": "India’s wheat planting trails 10% even as rabi sowing deficit narrows to 7%",
-   "time": "2026-12-07T21:57:44+05:30",
-   "factors": [
-    "GDP and growth",
-    "Inflation and consumption"
-   ],
-   "factor_ids": [
-    10,
-    11
-   ],
-   "summary": "Planting of wheat in India is running 10% behind schedule for the winter crop season.\nThe overall deficit in winter-sown crops narrowed to 7%.\nOilseed coverage improved due to higher mustard planting.\nMaize sowing has moved into positive territory compared to last year.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Slower wheat planting could eventually reduce food supply and push up food prices, which may hurt consumer goods companies.",
-   "lean": "down",
-   "sectors": [
-    "FMCG",
-    "Fertilizers"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-wheat-planting-trails-10-even-as-rabi-sowing-deficit-narrows-to-7/article71787750.ece"
-    }
-   ]
-  },
-  {
-   "headline": "AU Small Finance Bank launches up to ₹6,000 crore QIP; floor price set at ₹950",
-   "time": "2026-12-07T20:41:30+05:30",
+   "headline": "Cholamandalam plans $540 million share sale next week",
+   "time": "2026-12-08T15:51:40+05:30",
    "factors": [
     "Banking and liquidity",
     "Corporate events"
@@ -270,44 +248,154 @@
     13,
     31
    ],
-   "summary": "AU Small Finance Bank launched a share sale to institutional investors to raise up to Rs 6,000 crore.\nThe bank set a floor price of Rs 950 per share.\nThe floor price is a 2.24% discount to the previous closing price of Rs 971.80.\nThe funds are intended to boost the bank's capital reserves.",
+   "summary": "Cholamandalam plans to launch a $540 million share sale next week. The company is working with Kotak Mahindra Capital, HSBC Holdings, and IIFL Capital Services to execute the transaction.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: The bank is not a Nifty 50 component, though raising extra capital helps it grow its loan book safely.",
-   "lean": "little",
+   "impact": "Unclear for Nifty: Raising fresh money helps business expansion, but bringing a large supply of new shares may put short-term pressure on the stock price.",
+   "lean": "unclear",
    "sectors": [
-    "Banks"
+    "NBFCs",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/cholamandalam-plans-540-million-share-sale-next-week/article71790792.ece"
+    }
+   ]
+  },
+  {
+   "headline": "GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO",
+   "time": "2026-12-09T07:05:04+05:30",
+   "factors": [
+    "Foreign investment",
+    "Domestic investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    19,
+    31
+   ],
+   "summary": "Sovereign wealth fund GIC and Life Insurance Corporation of India (LIC) are set to lead anchor investments in PRISM, the parent firm of Oyo. PRISM plans to raise ₹1,507 crore from anchor investors before opening its public share sale on December 11.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong commitment from large domestic and foreign funds for new listings reflects healthy investor appetite for Indian equities.",
+   "lean": "up",
+   "sectors": [
+    "Consumer Services",
+    "Hospitality"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo/article71792670.ece"
+    }
+   ]
+  },
+  {
+   "headline": "SCCL, Jindal Power secure blocks in 16th round of commercial coal mine auctions",
+   "time": "2026-12-08T20:49:36+05:30",
+   "factors": [
+    "Other commodities",
+    "Government policy"
+   ],
+   "factor_ids": [
+    9,
+    15
+   ],
+   "summary": "Companies including SCCL and Jindal Power won coal blocks in the 16th commercial coal mine auction. The seven auctioned mines hold combined reserves of over 3,359 million tonnes and a peak annual production capacity of 16.42 million tonnes.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Higher domestic coal production can secure raw material supplies and lower fuel costs for power and industrial companies.",
+   "lean": "up",
+   "sectors": [
+    "Metals & Mining",
+    "Power"
    ],
    "unverified_figures": [
-    "50"
+    "3359"
    ],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/au-small-finance-bank-launches-up-to-6000-crore-qip-floor-price-set-at-950/article71787738.ece"
+     "url": "https://www.thehindubusinessline.com/markets/commodities/sccl-jindal-power-secure-blocks-in-16th-round-of-commercial-coal-mine-auctions/article71792224.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Tata Steel's ₹16,756 crore open offer for APL Apollo: Check dates, price and other key details, should you participate?",
+   "time": "2026-12-08T17:30:52+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Tata Steel announced a mandatory open offer to acquire a 26% stake in APL Apollo Tubes. The offer will open for shareholder participation on January 15, 2027, and close on January 29, 2027.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: This transaction involves specific companies and is unlikely to move the broader stock market index.",
+   "lean": "little",
+   "sectors": [
+    "Metals & Mining",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/tata-steels-16-756-crore-open-offer-for-apl-apollo-check-dates-price-and-other-key-details-should-you-participate-11796725657691.html"
+    }
+   ]
+  },
+  {
+   "headline": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+   "time": null,
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "Markets regulator SEBI and messaging platform WhatsApp joined hands to launch a feature called Scam Alert. The tool alerts users about potential investment frauds coming from unknown phone numbers, aiming to reduce financial scams.",
+   "confirmation": "Official source",
+   "impact": "Little effect on Nifty: Protecting retail investors from fraudulent schemes improves trust but has no direct financial impact on market earnings.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html"
     }
    ]
   }
  ],
  "factor_status": {
   "1": "found",
-  "2": "none",
+  "2": "found",
   "3": "none",
   "4": "found",
-  "5": "found",
+  "5": "unverified",
   "6": "unverified",
   "7": "found",
   "8": "found",
-  "9": "unverified",
-  "10": "found",
-  "11": "found",
+  "9": "found",
+  "10": "none",
+  "11": "none",
   "12": "found",
   "13": "found",
-  "14": "found",
+  "14": "none",
   "15": "found",
   "16": "none",
   "17": "found",
-  "18": "none",
-  "19": "none",
+  "18": "found",
+  "19": "found",
   "20": "found",
   "21": "found",
   "22": "none",
@@ -316,7 +404,7 @@
   "25": "unverified",
   "26": "unverified",
   "27": "unverified",
-  "28": "unverified",
+  "28": "found",
   "29": "unverified",
   "30": "found",
   "31": "found",
@@ -324,7 +412,7 @@
   "33": "unverified",
   "34": "unverified",
   "35": "unverified",
-  "36": "none"
+  "36": "found"
  },
  "gaps": [
   "Source unavailable: Business Standard Markets",
@@ -332,18 +420,17 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Tata Sons said to seek stake sale by group firms in IPO plan",
-  "Removed AI text with trading language: India to sell new 10-year security this week, cutoff seen at",
-  "Check figures 50 (not found in the source text we read): AU Small Finance Bank launches up to ₹6,000 crore QIP; floor"
+  "Check figures 18, 92.54 (not found in the source text we read): Rupee closes at one-week high on foreign inflows, exporter h",
+  "Check figures 3359 (not found in the source text we read): SCCL, Jindal Power secure blocks in 16th round of commercial"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 4,
+   "in_window": 3,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-08T16:30:00+05:30"
+   "newest": "2026-12-09T09:00:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
@@ -356,7 +443,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 18,
+   "in_window": 3,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -380,18 +467,18 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 11,
+   "in_window": 10,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-08T17:44:10+05:30"
+   "newest": "2026-12-09T09:32:22+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 0,
+   "in_window": 30,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-08T17:30:52+05:30"
+   "newest": "2026-12-09T08:59:29+05:30"
   },
   "Business Standard Markets": {
    "ok": false,
@@ -400,10 +487,10 @@
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 20,
+   "in_window": 15,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-08T18:02:51+05:30"
+   "newest": "2026-12-09T09:31:32+05:30"
   }
  }
 }
