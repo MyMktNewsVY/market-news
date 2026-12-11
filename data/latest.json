@@ -1,241 +1,317 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 11 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-11T08:16:39.626916+05:30",
- "window_start": "2026-12-10T15:00:00+05:30",
- "cutoff": "2026-12-11T07:30:00+05:30",
- "quick_read": "Higher interest rates in the US and falling tech shares abroad may weigh on Indian stock markets. Heavy selling in mutual funds by domestic investors and a weaker Rupee could also create pressure. On the positive side, simpler rules for foreign investors and news of company listings like Tata Sons could support market sentiment.",
+ "title": "Indian Market News Brief — 12 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-12T00:08:23.623356+05:30",
+ "window_start": "2026-12-11T15:00:00+05:30",
+ "cutoff": "2026-12-12T07:30:00+05:30",
+ "quick_read": "Lower crude oil prices and a stronger rupee helped Indian benchmark indices gain nearly one percent. Positive company announcements like stock splits and status upgrades provided extra support to specific stocks. However, selling by foreign institutional investors in select power stocks and regulatory halts on troubled firms created localized pressure. Overall short-term market direction remains balanced as Nifty faces resistance near key psychological levels.",
  "stories": [
   {
-   "headline": "Sensex today | Stock Market Highlights: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs",
-   "time": "2026-12-10T16:33:10+05:30",
+   "headline": "Sensex today | Stock Market Highlights: Sensex up 765 pts, Nifty up 202 pts on easing oil",
+   "time": "2026-12-11T17:15:26+05:30",
    "factors": [
     "Global markets",
-    "US monetary policy",
-    "Heavyweight stocks"
+    "Rupee",
+    "Crude oil",
+    "Price and volume"
    ],
    "factor_ids": [
     1,
-    2,
-    21
+    7,
+    8,
+    27
    ],
-   "summary": "The US Federal Reserve raised interest rates.\nFollowing this move, stock markets in the US and Asia fell due to worries over tech company funding.\nIn India, benchmark stock indices Sensex and Nifty fell nearly 1 percent.\nHeavyweight stocks, especially in the IT sector, faced heavy selling.",
+   "summary": "The Indian stock market closed higher with the Sensex rising 765 points to 84,605.19.\nThe Nifty 50 gained 202 points to end at 25,921.80.\nFalling crude oil prices helped boost overall market confidence.\nThe Indian rupee also strengthened to 92.42 against the US dollar.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Shares of IT companies and large heavyweight firms may face pressure as higher foreign interest rates reduce demand for risky investments.",
-   "lean": "down",
-   "sectors": [
-    "Information Technology",
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-10-december-2026/article71795276.ece"
-    }
-   ]
-  },
-  {
-   "headline": "Tata Sons submits IPO roadmap to RBI",
-   "time": "2026-12-10T21:44:21+05:30",
-   "factors": [
-    "Government policy",
-    "Corporate events",
-    "Heavyweight stocks"
-   ],
-   "factor_ids": [
-    15,
-    31,
-    21
-   ],
-   "summary": "Tata Sons has sent a letter and roadmap to the Reserve Bank of India regarding its listing plan.\nThe company board voted to list the firm within 180 days after getting shareholder approval.\nThis decision comes after a resolution passed by its board on November 30.\nThe final move depends on shareholder approval and the outcome of a court case.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Shares of various Tata Group companies could see buying interest as investors prepare for the holding firm's public listing.",
+   "impact": "May help Nifty: Cheaper crude oil lowers input expenses for many Indian companies, which can boost profits and support share prices.",
    "lean": "up",
    "sectors": [
-    "Holding Companies",
-    "Diversified"
+    "Oil & Gas",
+    "Automobiles",
+    "Paints"
    ],
    "unverified_figures": [
-    "180",
-    "30"
+    "92.42"
    ],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece"
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-11-december-2026/article71799429.ece"
     }
    ]
   },
   {
-   "headline": "Equity MF inflows fall 79% to 42-month low as redemptions hit record high",
-   "time": "2026-12-10T17:58:29+05:30",
+   "headline": "IRFC gets its Maharatna crown! Railway PSU secures coveted status in record time; stock in focus on Monday",
+   "time": "2026-12-11T21:11:02+05:30",
    "factors": [
-    "Domestic investment",
-    "Inflation and consumption"
-   ],
-   "factor_ids": [
-    19,
-    11
-   ],
-   "summary": "Investments into Indian equity mutual funds dropped by 79 percent to 6,929 crore rupees in November.\nThis is the lowest level of monthly inflows in 42 months.\nFresh investments into funds fell by 14 percent during the month.\nAt the same time, money taken out by investors reached a record high of 49,156 crore rupees.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services",
-    "Asset Management"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/mutual-fund/equity-mf-inflows-fall-79-to-42-month-low-as-redemptions-hit-record-high-126121001030_1.html"
-    }
-   ]
-  },
-  {
-   "headline": "Global industry bodies back Sebi's plan to scrap FPI disclosure norms",
-   "time": "2026-12-10T15:10:13+05:30",
-   "factors": [
-    "Regulation",
-    "Foreign investment"
-   ],
-   "factor_ids": [
-    17,
-    18
-   ],
-   "summary": "Global industry bodies FIA and AAMG backed a proposal by market regulator SEBI.\nThe proposal aims to remove extra disclosure rules for Foreign Portfolio Investors (FPIs) [foreign institutions investing in Indian stocks].\nIndustry groups said this change will lower regulatory costs.\nIt is expected to make it easier for foreign capital to enter Indian markets.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Foreign investors may find it easier and cheaper to invest in Indian stocks, which could bring more foreign money into the market.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/news/sebi-fpi-additional-disclosure-framework-removal-global-industry-bodies-fia-aamg-126121000692_1.html"
-    }
-   ]
-  },
-  {
-   "headline": "Rupee falls 17 paise to close at 92.75 against US dollar",
-   "time": "2026-12-10T16:20:49+05:30",
-   "factors": [
-    "US dollar",
-    "Rupee"
-   ],
-   "factor_ids": [
-    4,
-    7
-   ],
-   "summary": "The Indian Rupee fell by 17 paise against the US dollar to close at 92.75.\nDuring the trading session, the local currency hit a low of 92.81.\nTraders reported strong buying of US dollars by a large state-run bank.\nForeign banks also turned buyers of dollars in the second half of the session.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: A weaker rupee makes imports costlier for Indian companies and can lead foreign investors to take money out of the country.",
-   "lean": "down",
-   "sectors": [
-    "Foreign Exchange",
-    "Import Heavy Sectors"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799333.ece"
-    }
-   ]
-  },
-  {
-   "headline": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
-   "time": "2026-12-10T23:06:57+05:30",
-   "factors": [
-    "Banking and liquidity",
     "Corporate earnings",
     "Corporate events"
    ],
    "factor_ids": [
-    13,
     20,
     31
    ],
-   "summary": "AU Small Finance Bank completed a share sale to institutional investors raising 6,000 crore rupees.\nThe bank initially aimed to raise 4,000 crore rupees but increased the size due to strong demand.\nBoth foreign and domestic big investors participated in the fundraise.\nThe shares were issued at a price of 960 rupees per share.",
+   "summary": "Indian Railway Finance Corporation received the coveted Maharatna status.\nIt is the first railway public sector company and 15th central firm to get this tag.\nThe company moved from Miniratna to Maharatna in 21 months.\nThis is the fastest promotion for any central public sector enterprise since 2010.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Banking stocks may gain confidence as big investors show strong demand to put fresh money into Indian lenders.",
+   "impact": "May help Nifty: Higher official classification allows the company greater financial independence, which could increase investor interest in railway state-owned firms.",
    "lean": "up",
    "sectors": [
-    "Banks"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Sebi proposes easing ESG rating norms, allowing entry of global players",
-   "time": "2026-12-10T18:03:25+05:30",
-   "factors": [
-    "Regulation"
-   ],
-   "factor_ids": [
-    17
-   ],
-   "summary": "Market regulator SEBI has proposed new, simpler rules for ESG rating providers [firms that rate companies on environmental, social, and governance standards].\nThe proposal includes creating a single category framework and lower net worth requirements.\nIt also offers greater flexibility in business models.\nThe move aims to lower entry barriers and allow global rating firms to enter India.",
-   "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "Unclear for Nifty: Clearer rating rules may help foreign funds invest in top-rated Indian firms, but immediate market impact is uncertain.",
-   "lean": "unclear",
-   "sectors": [
+    "Railways",
     "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html"
-    },
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/irfc-gets-its-maharatna-crown-railway-psu-secures-coveted-status-in-record-time-stock-in-focus-on-monday-11797002644755.html"
+    }
+   ]
+  },
+  {
+   "headline": "Tata Sons IPO news: Rahul Gandhi calls listing a ‘coerced transfer of control’ as company commits to 180-day timeline",
+   "time": "2026-12-11T18:42:37+05:30",
+   "factors": [
+    "Regulation",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    17,
+    31
+   ],
+   "summary": "Tata Sons told the Reserve Bank of India it will meet the IPO listing mandate.\nThe company plans to complete the listing within 180 days of shareholder approval.\nPolitical leaders have called the forced listing a coerced transfer of control.\nTata Trusts leadership has voiced opposition to the public listing plan.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: A giant conglomerate listing creates large market interest, but internal disagreements make the final path unpredictable.",
+   "lean": "unclear",
+   "sectors": [
+    "Conglomerates",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-easing-esg-rating-norms-entry-of-global-players/article71800103.ece"
-    },
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/tata-sons-ipo-news-rahul-gandhi-calls-its-coerced-transfer-of-control-as-company-commits-to-180-day-listing-timeline-11796992756608.html"
+    }
+   ]
+  },
+  {
+   "headline": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+   "time": "2026-12-11T20:12:25+05:30",
+   "factors": [
+    "Foreign investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    31
+   ],
+   "summary": "Investment firm GQG Partners sold a 0.84% stake in JSW Energy for ₹713 crore.\nThis sale cut the fund's total holding in JSW Energy down to 0.84%.\nThis follows a previous stake sale of ₹10,153 crore in Adani Power by the same firm.\nThe move signals ongoing reduction of holdings in Indian power companies.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Large stock sales by major foreign investors can create temporary selling pressure on energy sector shares.",
+   "lean": "down",
+   "sectors": [
+    "Power",
+    "Utilities"
+   ],
+   "unverified_figures": [],
+   "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms"
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
+    }
+   ]
+  },
+  {
+   "headline": "93% rally in 2026 so far! Navin Fluorine International announces stock split | Check ratio, record date, other details",
+   "time": "2026-12-11T15:06:45+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Navin Fluorine International board approved a stock split in a 1:2 ratio.\nThe face value of each share will be reduced from ₹2 to Re 1.\nThe exact record date will be decided after getting shareholder approval.\nThe company stock has gained nearly 93% in 2026 so far.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Reducing share prices through a split makes stock buying more affordable for retail investors, boosting trading interest.",
+   "lean": "up",
+   "sectors": [
+    "Chemicals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/93-rally-in-2026-so-far-navin-fluorine-international-announces-stock-split-check-ratio-record-date-other-details-11796980568146.html"
+    }
+   ]
+  },
+  {
+   "headline": "Motherson completes majority stake buy in China’s Autocruis",
+   "time": "2026-12-11T15:49:43+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Motherson completed buying a majority stake in China-based company Autocruis.\nAutocruis will now perform an equity share buy-back.\nAfter the buy-back finishes, Motherson's unit SMR Langfang will hold 67.78%.\nThis move strengthens the company's manufacturing foot-print overseas.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Automobiles",
+    "Auto Components"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/motherson-completes-majority-stake-buy-in-chinas-autocruis/article71803541.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Crompton powers into industrial motors with energion range; stock up 4%",
+   "time": "2026-12-11T15:27:37+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Crompton Greaves Consumer Electricals entered the industrial motor market.\nIt launched its new range of industrial products under the 'Energion' brand.\nFollowing the news, its stock price rose over 4% on the stock exchange.\nThe stock closed trading at ₹201.40 per share.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Entering new business areas opens up extra sales channels, which can improve future company growth.",
+   "lean": "up",
+   "sectors": [
+    "Consumer Durables",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/crompton-powers-into-industrial-motors-with-energion-range-stock-up-4/article71803514.ece"
+    }
+   ]
+  },
+  {
+   "headline": "India bonds notch first weekly gain in three as oil, US yields slide",
+   "time": "2026-12-11T17:47:59+05:30",
+   "factors": [
+    "Global bond yields",
+    "Crude oil",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    3,
+    8,
+    14
+   ],
+   "summary": "Indian government bonds recorded their first weekly gain in three weeks.\nBond prices were supported by falling global crude oil prices.\nA decline in US government bond yields also boosted domestic bond markets.\nThis marks a recovery after two consecutive weeks of losses.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Falling interest rates in the bond market lower funding costs for companies, encouraging business expansion.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms"
+    }
+   ]
+  },
+  {
+   "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+   "time": "2026-12-11T19:10:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    12,
+    13
+   ],
+   "summary": "The Reserve Bank of India will conduct a 14-day repo auction on December 14, 2026.\nThis operation allows commercial banks to borrow money directly from the RBI.\nThe central bank conducts these actions after reviewing short-term cash needs in the banking system.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Injecting short-term cash into banks helps them maintain adequate funding for daily business loans.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189"
+    }
+   ]
+  },
+  {
+   "headline": "SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next?",
+   "time": "2026-12-11T17:25:21+05:30",
+   "factors": [
+    "Regulation",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    17,
+    31
+   ],
+   "summary": "BSE suspended stock trading in airline company SpiceJet.\nThe trading ban affects over 4.3 lakh individual shareholders.\nShareholders are currently unable to sell their demat shares through normal exchange platforms.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Aviation"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms"
     }
    ]
   }
  ],
  "factor_status": {
   "1": "found",
-  "2": "found",
-  "3": "none",
-  "4": "found",
+  "2": "none",
+  "3": "found",
+  "4": "none",
   "5": "unverified",
   "6": "unverified",
   "7": "found",
-  "8": "none",
+  "8": "found",
   "9": "unverified",
   "10": "none",
-  "11": "found",
-  "12": "none",
+  "11": "none",
+  "12": "found",
   "13": "found",
-  "14": "none",
-  "15": "found",
+  "14": "found",
+  "15": "none",
   "16": "none",
   "17": "found",
   "18": "found",
-  "19": "found",
+  "19": "none",
   "20": "found",
-  "21": "found",
+  "21": "none",
   "22": "none",
   "23": "none",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
-  "27": "unverified",
+  "27": "found",
   "28": "unverified",
   "29": "unverified",
   "30": "unverified",
@@ -251,22 +327,23 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Equity MF inflows fall 79% to 42-month low as redemptions hi",
-  "Check figures 180, 30 (not found in the source text we read): Tata Sons submits IPO roadmap to RBI"
+  "Removed AI text with trading language: Motherson completes majority stake buy in China’s Autocruis",
+  "Removed AI text with trading language: SpiceJet trading suspension puts 4 lakh shareholders in a fi",
+  "Check figures 92.42 (not found in the source text we read): Sensex today | Stock Market Highlights: Sensex up 765 pts, N"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 6,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T18:25:00+05:30"
+   "newest": "2026-11-23T18:10:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 4,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-10T18:00:00+05:30"
@@ -274,7 +351,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 11,
+   "in_window": 14,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -285,7 +362,7 @@
    "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T22:15:00+05:30"
+   "newest": "2026-12-11T21:30:00+05:30"
   },
   "PIB (Govt of India)": {
    "ok": true,
@@ -298,34 +375,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 17,
+   "in_window": 9,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-11T08:00:57+05:30"
+   "newest": "2026-12-11T20:12:25+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 26,
+   "in_window": 12,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-11T08:03:28+05:30"
+   "newest": "2026-12-12T00:05:01+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 10,
+   "in_window": 5,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-11T08:01:54+05:30"
+   "newest": "2026-12-11T22:52:28+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 20,
+   "in_window": 16,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-11T07:35:34+05:30"
+   "newest": "2026-12-11T22:04:13+05:30"
   }
  }
 }
