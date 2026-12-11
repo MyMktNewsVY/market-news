@@ -1,200 +1,113 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 10 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-10T09:43:02.154003+05:30",
- "window_start": "2026-12-09T15:00:00+05:30",
- "cutoff": "2026-12-10T07:30:00+05:30",
- "quick_read": "The US central bank raised interest rates by 0.25 percentage points, which may keep foreign investors cautious. Government approval for major port projects and a drop in crude oil prices may support certain domestic sectors. However, large share sales by major investors in steel and technology companies could limit market gains.",
+ "title": "Indian Market News Brief — 11 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-11T08:16:39.626916+05:30",
+ "window_start": "2026-12-10T15:00:00+05:30",
+ "cutoff": "2026-12-11T07:30:00+05:30",
+ "quick_read": "Higher interest rates in the US and falling tech shares abroad may weigh on Indian stock markets. Heavy selling in mutual funds by domestic investors and a weaker Rupee could also create pressure. On the positive side, simpler rules for foreign investors and news of company listings like Tata Sons could support market sentiment.",
  "stories": [
   {
-   "headline": "US Fed rate hike meeting outcome announced after FOMC deliberations; decision for 25 bps - What Kevin Warsh said",
-   "time": "2026-12-10T00:47:34+05:30",
+   "headline": "Sensex today | Stock Market Highlights: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs",
+   "time": "2026-12-10T16:33:10+05:30",
    "factors": [
-    "US monetary policy",
     "Global markets",
-    "US dollar"
+    "US monetary policy",
+    "Heavyweight stocks"
    ],
    "factor_ids": [
-    2,
     1,
-    4
+    2,
+    21
    ],
-   "summary": "The US Federal Reserve raised its benchmark interest rate by 0.25 percentage points to a range of 4% to 4.25%.\nThe decision was unanimous among its policy committee members.\nThe US central bank indicated that at least two more rate increases could follow in 2027.\nUS inflation remains persistent while economic data remains strong.",
+   "summary": "The US Federal Reserve raised interest rates.\nFollowing this move, stock markets in the US and Asia fell due to worries over tech company funding.\nIn India, benchmark stock indices Sensex and Nifty fell nearly 1 percent.\nHeavyweight stocks, especially in the IT sector, faced heavy selling.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Higher interest rates in the US could encourage foreign investors to move money out of Indian stock markets.",
+   "impact": "May hurt Nifty: Shares of IT companies and large heavyweight firms may face pressure as higher foreign interest rates reduce demand for risky investments.",
    "lean": "down",
    "sectors": [
-    "IT",
-    "Banking"
-   ],
-   "unverified_figures": [
-    "0.25",
-    "4.25"
-   ],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-meeting-outcome-announced-after-fomc-deliberations-decision-for-25-bps-what-kevin-warsh-said-11796837991597.html"
-    }
-   ]
-  },
-  {
-   "headline": "केंद्रीय मंत्रिमंडल ने बंदरगाह आधारित विकास और समुद्री अवसंरचना को बढ़ावा देने के लिए 8,872.85 करोड़ रुपये के परिव्यय के साथ सागरमाला 2.0 को मंजूरी दी",
-   "time": null,
-   "factors": [
-    "Government policy",
-    "GDP and growth"
-   ],
-   "factor_ids": [
-    15,
-    10
-   ],
-   "summary": "The Indian cabinet approved the Sagarmala 2.0 scheme with a budget of 8,872.85 crore rupees.\nThe scheme aims to boost port-based development and maritime infrastructure across the nation.\nIt focuses on improving shipping networks, logistics, and coastal facilities.",
-   "confirmation": "Official source",
-   "impact": "May help Nifty: Increased government spending on port projects could boost revenues for shipping, logistics, and infrastructure companies.",
-   "lean": "up",
-   "sectors": [
-    "Infrastructure",
-    "Shipping",
-    "Logistics"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2347684"
-    }
-   ]
-  },
-  {
-   "headline": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
-   "time": "2026-12-09T20:12:13+05:30",
-   "factors": [
-    "Government policy",
-    "Corporate events",
-    "Heavyweight stocks"
-   ],
-   "factor_ids": [
-    15,
-    31,
-    21
-   ],
-   "summary": "The Indian government plans to sell a stake in Steel Authority of India (SAIL) worth up to 4,279 crore rupees.\nThe sale will be conducted through an offer for sale route.\nThe floor price for the transaction is set at 148 rupees per share.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Metals",
-    "Steel"
-   ],
-   "unverified_figures": [
-    "4279"
-   ],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Blackstone to sell up to ₹4,159 crore of Mphasis stake in block deal",
-   "time": "2026-12-09T20:07:03+05:30",
-   "factors": [
-    "Corporate events",
-    "Foreign investment",
-    "Heavyweight stocks"
-   ],
-   "factor_ids": [
-    31,
-    18,
-    21
-   ],
-   "summary": "Private equity firm Blackstone plans to sell shares worth up to 4,159 crore rupees in Mphasis.\nThe transaction will take place via a block deal representing about 9% of the company.\nThe floor price is fixed at 2,390 rupees per share, a 5.3% discount to the previous closing price.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "IT"
+    "Information Technology",
+    "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/blackstone-to-sell-up-to-4159-crore-of-mphasis-stake-in-block-deal/article71795570.ece"
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-10-december-2026/article71795276.ece"
     }
    ]
   },
   {
-   "headline": "Tata Investment, Tata Chemicals shares in focus; Tata Sons plans IPO within 6 months of shareholder nod, says report",
-   "time": "2026-12-09T19:50:56+05:30",
+   "headline": "Tata Sons submits IPO roadmap to RBI",
+   "time": "2026-12-10T21:44:21+05:30",
    "factors": [
+    "Government policy",
     "Corporate events",
-    "Heavyweight stocks",
-    "Regulation"
+    "Heavyweight stocks"
    ],
    "factor_ids": [
+    15,
     31,
-    21,
-    17
+    21
    ],
-   "summary": "Tata Sons plans to inform the Reserve Bank of India that it intends to list its shares on stock exchanges.\nThe public listing is expected within six months of obtaining shareholder approval.\nThe move is aimed at fulfilling regulatory requirements for large core investment firms.",
+   "summary": "Tata Sons has sent a letter and roadmap to the Reserve Bank of India regarding its listing plan.\nThe company board voted to list the firm within 180 days after getting shareholder approval.\nThis decision comes after a resolution passed by its board on November 30.\nThe final move depends on shareholder approval and the outcome of a court case.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: News of a potential public offer by the parent company could boost investor interest in listed group companies.",
+   "impact": "May help Nifty: Shares of various Tata Group companies could see buying interest as investors prepare for the holding firm's public listing.",
    "lean": "up",
    "sectors": [
-    "Conglomerates",
-    "Finance"
+    "Holding Companies",
+    "Diversified"
+   ],
+   "unverified_figures": [
+    "180",
+    "30"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Equity MF inflows fall 79% to 42-month low as redemptions hit record high",
+   "time": "2026-12-10T17:58:29+05:30",
+   "factors": [
+    "Domestic investment",
+    "Inflation and consumption"
+   ],
+   "factor_ids": [
+    19,
+    11
+   ],
+   "summary": "Investments into Indian equity mutual funds dropped by 79 percent to 6,929 crore rupees in November.\nThis is the lowest level of monthly inflows in 42 months.\nFresh investments into funds fell by 14 percent during the month.\nAt the same time, money taken out by investors reached a record high of 49,156 crore rupees.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services",
+    "Asset Management"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/tata-investment-tata-chemicals-shares-in-focus-tata-sons-plans-ipo-within-6-months-of-shareholder-nod-says-report-11796824772413.html"
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/mutual-fund/equity-mf-inflows-fall-79-to-42-month-low-as-redemptions-hit-record-high-126121001030_1.html"
     }
    ]
   },
   {
-   "headline": "TPG sells nearly 2% stake in Aster DM for ₹1,215 crore",
-   "time": "2026-12-09T16:05:01+05:30",
+   "headline": "Global industry bodies back Sebi's plan to scrap FPI disclosure norms",
+   "time": "2026-12-10T15:10:13+05:30",
    "factors": [
-    "Corporate events",
+    "Regulation",
     "Foreign investment"
    ],
    "factor_ids": [
-    31,
+    17,
     18
    ],
-   "summary": "Investment firm TPG sold nearly 2% of its stake in Aster DM Healthcare for 1,215 crore rupees.\nThe shares were sold in the market at an average price of 767 rupees per share.",
+   "summary": "Global industry bodies FIA and AAMG backed a proposal by market regulator SEBI.\nThe proposal aims to remove extra disclosure rules for Foreign Portfolio Investors (FPIs) [foreign institutions investing in Indian stocks].\nIndustry groups said this change will lower regulatory costs.\nIt is expected to make it easier for foreign capital to enter Indian markets.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Prominent investor exits can cause temporary price movement, but overall market impact depends on who bought the shares.",
-   "lean": "unclear",
-   "sectors": [
-    "Healthcare",
-    "Hospitals"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/tpg-sells-nearly-2-stake-in-aster-dm-for-1215-crore/article71794710.ece"
-    }
-   ]
-  },
-  {
-   "headline": "NSE to introduce F&O contracts on seven individual securities from December 30",
-   "time": "2026-12-09T21:01:44+05:30",
-   "factors": [
-    "Market structure",
-    "Regulation"
-   ],
-   "factor_ids": [
-    30,
-    17
-   ],
-   "summary": "National Stock Exchange will introduce futures and options (derivatives trading contracts) on seven individual stocks.\nThe new contracts will start trading from December 30, 2026.\nThe inclusion depends on stocks meeting eligibility standards in the quarterly review.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Adding derivative contracts usually increases trading activity and institutional interest in the selected stocks.",
+   "impact": "May help Nifty: Foreign investors may find it easier and cheaper to invest in Indian stocks, which could bring more foreign money into the market.",
    "lean": "up",
    "sectors": [
     "Financial Services"
@@ -202,36 +115,95 @@
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-to-introduce-fo-contracts-on-seven-individual-securities-from-december-30/articleshow/136598014.cms"
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-fpi-additional-disclosure-framework-removal-global-industry-bodies-fia-aamg-126121000692_1.html"
     }
    ]
   },
   {
-   "headline": "Oil falls on larger-than-expected build in US crude stockpiles",
-   "time": "2026-12-10T00:17:33+05:30",
+   "headline": "Rupee falls 17 paise to close at 92.75 against US dollar",
+   "time": "2026-12-10T16:20:49+05:30",
    "factors": [
-    "Crude oil",
-    "Other commodities"
+    "US dollar",
+    "Rupee"
    ],
    "factor_ids": [
-    8,
-    9
+    4,
+    7
    ],
-   "summary": "Crude oil prices fell in global markets.\nThe drop followed official data showing a larger-than-expected rise in US crude oil stockpiles.",
+   "summary": "The Indian Rupee fell by 17 paise against the US dollar to close at 92.75.\nDuring the trading session, the local currency hit a low of 92.81.\nTraders reported strong buying of US dollars by a large state-run bank.\nForeign banks also turned buyers of dollars in the second half of the session.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Lower oil prices help reduce import costs for Indian fuel refining, paint, and lubricant manufacturers.",
-   "lean": "up",
+   "impact": "May hurt Nifty: A weaker rupee makes imports costlier for Indian companies and can lead foreign investors to take money out of the country.",
+   "lean": "down",
    "sectors": [
-    "Oil & Gas",
-    "Paints",
-    "Chemicals"
+    "Foreign Exchange",
+    "Import Heavy Sectors"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/oil-falls-on-larger-than-expected-build-in-us-crude-stockpiles-11796842053832.html"
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799333.ece"
+    }
+   ]
+  },
+  {
+   "headline": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+   "time": "2026-12-10T23:06:57+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    13,
+    20,
+    31
+   ],
+   "summary": "AU Small Finance Bank completed a share sale to institutional investors raising 6,000 crore rupees.\nThe bank initially aimed to raise 4,000 crore rupees but increased the size due to strong demand.\nBoth foreign and domestic big investors participated in the fundraise.\nThe shares were issued at a price of 960 rupees per share.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Banking stocks may gain confidence as big investors show strong demand to put fresh money into Indian lenders.",
+   "lean": "up",
+   "sectors": [
+    "Banks"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi proposes easing ESG rating norms, allowing entry of global players",
+   "time": "2026-12-10T18:03:25+05:30",
+   "factors": [
+    "Regulation"
+   ],
+   "factor_ids": [
+    17
+   ],
+   "summary": "Market regulator SEBI has proposed new, simpler rules for ESG rating providers [firms that rate companies on environmental, social, and governance standards].\nThe proposal includes creating a single category framework and lower net worth requirements.\nIt also offers greater flexibility in business models.\nThe move aims to lower entry barriers and allow global rating firms to enter India.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "Unclear for Nifty: Clearer rating rules may help foreign funds invest in top-rated Indian firms, but immediate market impact is uncertain.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-easing-esg-rating-norms-entry-of-global-players/article71800103.ece"
+    },
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms"
     }
    ]
   }
@@ -243,20 +215,20 @@
   "4": "found",
   "5": "unverified",
   "6": "unverified",
-  "7": "none",
-  "8": "found",
-  "9": "found",
-  "10": "found",
-  "11": "none",
+  "7": "found",
+  "8": "none",
+  "9": "unverified",
+  "10": "none",
+  "11": "found",
   "12": "none",
-  "13": "none",
+  "13": "found",
   "14": "none",
   "15": "found",
   "16": "none",
   "17": "found",
   "18": "found",
-  "19": "none",
-  "20": "none",
+  "19": "found",
+  "20": "found",
   "21": "found",
   "22": "none",
   "23": "none",
@@ -266,7 +238,7 @@
   "27": "unverified",
   "28": "unverified",
   "29": "unverified",
-  "30": "found",
+  "30": "unverified",
   "31": "found",
   "32": "none",
   "33": "unverified",
@@ -275,15 +247,12 @@
   "36": "none"
  },
  "gaps": [
-  "Source unavailable: Business Standard Markets",
   "SEBI: 30 items skipped because no publish time was given",
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Govt to sell SAIL stake worth up to $462 million via OFS: Re",
-  "Removed AI text with trading language: Blackstone to sell up to ₹4,159 crore of Mphasis stake in bl",
-  "Check figures 0.25, 4.25 (not found in the source text we read): US Fed rate hike meeting outcome announced after FOMC delibe",
-  "Check figures 4279 (not found in the source text we read): Govt to sell SAIL stake worth up to $462 million via OFS: Re"
+  "Removed AI text with trading language: Equity MF inflows fall 79% to 42-month low as redemptions hi",
+  "Check figures 180, 30 (not found in the source text we read): Tata Sons submits IPO roadmap to RBI"
  ],
  "sources_checked": {
   "RBI press releases": {
@@ -292,20 +261,20 @@
    "in_window": 6,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T09:00:00+05:30"
+   "newest": "2026-12-10T18:25:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 0,
+   "in_window": 4,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-08T09:15:00+05:30"
+   "newest": "2026-12-10T18:00:00+05:30"
   },
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 4,
+   "in_window": 11,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -313,10 +282,10 @@
   "US Federal Reserve": {
    "ok": true,
    "total": 20,
-   "in_window": 2,
+   "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T00:30:00+05:30"
+   "newest": "2026-12-10T22:15:00+05:30"
   },
   "PIB (Govt of India)": {
    "ok": true,
@@ -332,27 +301,31 @@
    "in_window": 17,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T09:19:25+05:30"
+   "newest": "2026-12-11T08:00:57+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 28,
+   "in_window": 26,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T09:31:04+05:30"
+   "newest": "2026-12-11T08:03:28+05:30"
   },
   "Business Standard Markets": {
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "total": 35,
+   "in_window": 10,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T08:01:54+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 17,
+   "in_window": 20,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T09:40:09+05:30"
+   "newest": "2026-12-11T07:35:34+05:30"
   }
  }
 }

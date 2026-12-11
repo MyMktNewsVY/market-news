@@ -1,0 +1,331 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 11 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-11T08:16:39.626916+05:30",
+ "window_start": "2026-12-10T15:00:00+05:30",
+ "cutoff": "2026-12-11T07:30:00+05:30",
+ "quick_read": "Higher interest rates in the US and falling tech shares abroad may weigh on Indian stock markets. Heavy selling in mutual funds by domestic investors and a weaker Rupee could also create pressure. On the positive side, simpler rules for foreign investors and news of company listings like Tata Sons could support market sentiment.",
+ "stories": [
+  {
+   "headline": "Sensex today | Stock Market Highlights: Sensex tumbles 673 points, Nifty snaps 4-day rally as Fed's hawkish stance weighs",
+   "time": "2026-12-10T16:33:10+05:30",
+   "factors": [
+    "Global markets",
+    "US monetary policy",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    1,
+    2,
+    21
+   ],
+   "summary": "The US Federal Reserve raised interest rates.\nFollowing this move, stock markets in the US and Asia fell due to worries over tech company funding.\nIn India, benchmark stock indices Sensex and Nifty fell nearly 1 percent.\nHeavyweight stocks, especially in the IT sector, faced heavy selling.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Shares of IT companies and large heavyweight firms may face pressure as higher foreign interest rates reduce demand for risky investments.",
+   "lean": "down",
+   "sectors": [
+    "Information Technology",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-10-december-2026/article71795276.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Tata Sons submits IPO roadmap to RBI",
+   "time": "2026-12-10T21:44:21+05:30",
+   "factors": [
+    "Government policy",
+    "Corporate events",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    15,
+    31,
+    21
+   ],
+   "summary": "Tata Sons has sent a letter and roadmap to the Reserve Bank of India regarding its listing plan.\nThe company board voted to list the firm within 180 days after getting shareholder approval.\nThis decision comes after a resolution passed by its board on November 30.\nThe final move depends on shareholder approval and the outcome of a court case.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Shares of various Tata Group companies could see buying interest as investors prepare for the holding firm's public listing.",
+   "lean": "up",
+   "sectors": [
+    "Holding Companies",
+    "Diversified"
+   ],
+   "unverified_figures": [
+    "180",
+    "30"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Equity MF inflows fall 79% to 42-month low as redemptions hit record high",
+   "time": "2026-12-10T17:58:29+05:30",
+   "factors": [
+    "Domestic investment",
+    "Inflation and consumption"
+   ],
+   "factor_ids": [
+    19,
+    11
+   ],
+   "summary": "Investments into Indian equity mutual funds dropped by 79 percent to 6,929 crore rupees in November.\nThis is the lowest level of monthly inflows in 42 months.\nFresh investments into funds fell by 14 percent during the month.\nAt the same time, money taken out by investors reached a record high of 49,156 crore rupees.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services",
+    "Asset Management"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/mutual-fund/equity-mf-inflows-fall-79-to-42-month-low-as-redemptions-hit-record-high-126121001030_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "Global industry bodies back Sebi's plan to scrap FPI disclosure norms",
+   "time": "2026-12-10T15:10:13+05:30",
+   "factors": [
+    "Regulation",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    17,
+    18
+   ],
+   "summary": "Global industry bodies FIA and AAMG backed a proposal by market regulator SEBI.\nThe proposal aims to remove extra disclosure rules for Foreign Portfolio Investors (FPIs) [foreign institutions investing in Indian stocks].\nIndustry groups said this change will lower regulatory costs.\nIt is expected to make it easier for foreign capital to enter Indian markets.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Foreign investors may find it easier and cheaper to invest in Indian stocks, which could bring more foreign money into the market.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-fpi-additional-disclosure-framework-removal-global-industry-bodies-fia-aamg-126121000692_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee falls 17 paise to close at 92.75 against US dollar",
+   "time": "2026-12-10T16:20:49+05:30",
+   "factors": [
+    "US dollar",
+    "Rupee"
+   ],
+   "factor_ids": [
+    4,
+    7
+   ],
+   "summary": "The Indian Rupee fell by 17 paise against the US dollar to close at 92.75.\nDuring the trading session, the local currency hit a low of 92.81.\nTraders reported strong buying of US dollars by a large state-run bank.\nForeign banks also turned buyers of dollars in the second half of the session.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker rupee makes imports costlier for Indian companies and can lead foreign investors to take money out of the country.",
+   "lean": "down",
+   "sectors": [
+    "Foreign Exchange",
+    "Import Heavy Sectors"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-17-paise-to-close-at-9275-against-us-dollar/article71799333.ece"
+    }
+   ]
+  },
+  {
+   "headline": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+   "time": "2026-12-10T23:06:57+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    13,
+    20,
+    31
+   ],
+   "summary": "AU Small Finance Bank completed a share sale to institutional investors raising 6,000 crore rupees.\nThe bank initially aimed to raise 4,000 crore rupees but increased the size due to strong demand.\nBoth foreign and domestic big investors participated in the fundraise.\nThe shares were issued at a price of 960 rupees per share.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Banking stocks may gain confidence as big investors show strong demand to put fresh money into Indian lenders.",
+   "lean": "up",
+   "sectors": [
+    "Banks"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi proposes easing ESG rating norms, allowing entry of global players",
+   "time": "2026-12-10T18:03:25+05:30",
+   "factors": [
+    "Regulation"
+   ],
+   "factor_ids": [
+    17
+   ],
+   "summary": "Market regulator SEBI has proposed new, simpler rules for ESG rating providers [firms that rate companies on environmental, social, and governance standards].\nThe proposal includes creating a single category framework and lower net worth requirements.\nIt also offers greater flexibility in business models.\nThe move aims to lower entry barriers and allow global rating firms to enter India.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "Unclear for Nifty: Clearer rating rules may help foreign funds invest in top-rated Indian firms, but immediate market impact is uncertain.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-easing-esg-rating-norms-entry-of-global-players/article71800103.ece"
+    },
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-new-esg-rating-framework-seeks-to-lower-entry-barriers/articleshow/136629114.cms"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "found",
+  "3": "none",
+  "4": "found",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "found",
+  "8": "none",
+  "9": "unverified",
+  "10": "none",
+  "11": "found",
+  "12": "none",
+  "13": "found",
+  "14": "none",
+  "15": "found",
+  "16": "none",
+  "17": "found",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: Equity MF inflows fall 79% to 42-month low as redemptions hi",
+  "Check figures 180, 30 (not found in the source text we read): Tata Sons submits IPO roadmap to RBI"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 6,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-10T18:25:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 4,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-10T18:00:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 11,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 1,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-10T22:15:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 17,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T08:00:57+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 26,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T08:03:28+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 10,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T08:01:54+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 20,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T07:35:34+05:30"
+  }
+ }
+}
