@@ -1,0 +1,316 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 13 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-13T21:05:34.929943+05:30",
+ "window_start": "2026-12-12T15:00:00+05:30",
+ "cutoff": "2026-12-13T07:30:00+05:30",
+ "quick_read": "Lower crude oil prices and an upcoming trade pact with Canada may help Indian companies lower costs and export more. Slumping US stock markets and forecasts of a weaker rupee may hurt investor confidence and push up import bills. How quickly rural spending and corporate profit growth recover remains unclear.",
+ "stories": [
+  {
+   "headline": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27",
+   "time": "2026-12-12T15:38:42+05:30",
+   "factors": [
+    "US monetary policy",
+    "Rupee",
+    "RBI monetary policy"
+   ],
+   "factor_ids": [
+    2,
+    7,
+    12
+   ],
+   "summary": "This report notes concerns over high interest rates in the United States.\nState Bank of India expects the Indian rupee may weaken to between 90 and 92 per US dollar.\nIt also predicts the Reserve Bank of India will keep domestic interest rates unchanged in financial year 2027.\nThe report states that tight money policies in the US could create wider uncertainty in financial markets.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker rupee and higher US interest rates may raise import expenses and lead foreign funds to withdraw money from Indian stocks.",
+   "lean": "down",
+   "sectors": [
+    "Banks",
+    "IT"
+   ],
+   "unverified_figures": [
+    "2027"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/economy/hawkish-us-fed-clouds-global-outlook-sbi-sees-rupee-at-90-92-rbi-pause-in-fy27/article71807377.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Titan Company to raise Rs 2,500 crore through NCDs",
+   "time": "2026-12-12T17:43:14+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    21,
+    31
+   ],
+   "summary": "Titan Company decided to raise 2,500 crore rupees by selling bonds to selected investors.\nThe plan involves 250,000 bonds priced at one lakh rupees each across three series.\nThe first two bond sets mature in two years, while the third matures in three years.\nAll bonds have a start date of December 14, 2026, and pay yearly interest.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Titan secures fresh cash to fund its operations, but taking on more debt will add to its regular interest costs.",
+   "lean": "unclear",
+   "sectors": [
+    "Consumer Discretionary"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/titan-company-to-raise-rs-2500-crore-through-ncds/articleshow/136680354.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Crude Check: Breakdown favours bears",
+   "time": "2026-12-12T22:08:57+05:30",
+   "factors": [
+    "Crude oil"
+   ],
+   "factor_ids": [
+    8
+   ],
+   "summary": "A technical market report indicates that crude oil prices have broken below key price marks.\nThe text notes that lower oil prices are likely to continue.\nNo target numbers or detailed explanations are given in the report.\nThe note focuses entirely on the downward trend in oil rates.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Lower oil prices may reduce raw material costs for paint, tyre, and transport companies, helping their profits.",
+   "lean": "up",
+   "sectors": [
+    "Oil & Gas",
+    "Paints",
+    "Automobiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbreakdown-favours-bears/article71807019.ece"
+    }
+   ]
+  },
+  {
+   "headline": "US Market Outlook: Indices resume slide",
+   "time": "2026-12-12T22:11:03+05:30",
+   "factors": [
+    "Global markets"
+   ],
+   "factor_ids": [
+    1
+   ],
+   "summary": "A market report notes that US stock market indices have started falling again.\nThe note expects that American share prices could slide further.\nNo specific dates or index numbers are provided in the brief note.\nThe observation focuses on general price weakness across US exchanges.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Weak US markets can make global investors cautious and may trigger selling in Indian software exporters.",
+   "lean": "down",
+   "sectors": [
+    "IT"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/portfolio/technical-analysis/us-market-outlook-indices-resume-slide/article71806913.ece"
+    }
+   ]
+  },
+  {
+   "headline": "After 58% wealth erosion in 2026 YTD: BofA Securities downgrades PI Industries | Check share price target, rationale",
+   "time": "2026-12-12T15:40:04+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Sector rotation"
+   ],
+   "factor_ids": [
+    20,
+    23
+   ],
+   "summary": "Brokerage BofA Securities lowered its rating on PI Industries to Underperform.\nIt reduced its share price target by 37 percent to 1,520 rupees.\nThe report cited weaker farmer income, cheaper competition from China, and delayed recovery for crop chemicals.\nIt also warned that company profits face further downward risks.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Agrochemical and fertilizer makers may suffer if poor farm incomes and cheap Chinese imports hurt their sales and selling prices.",
+   "lean": "down",
+   "sectors": [
+    "Agrochemicals",
+    "Chemicals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html"
+    }
+   ]
+  },
+  {
+   "headline": "भारत और कनाडा ने व्यापक आर्थिक साझेदारी समझौते (सीईपीए) के लिए सफलतापूर्वक वार्ता संपन्न की",
+   "time": null,
+   "factors": [
+    "Geopolitics and trade",
+    "Government policy"
+   ],
+   "factor_ids": [
+    6,
+    15
+   ],
+   "summary": "This item is only a headline published by the government press bureau.\nIndia and Canada have completed negotiations for a broad economic partnership trade agreement.\nThe text does not provide terms, dates, or specific product duty changes.\nNo further details were released in the item text.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: A trade agreement may open new export opportunities for Indian textile, pharmaceutical, and service companies.",
+   "lean": "up",
+   "sectors": [
+    "Textiles",
+    "Pharma",
+    "IT"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349028"
+    }
+   ]
+  },
+  {
+   "headline": "रक्षा मंत्री और उत्तर प्रदेश के मुख्यमंत्री ने आईआईटी कानपुर में 500 करोड़ रुपये के प्रारंभिक रक्षा निधि के साथ राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ किया",
+   "time": null,
+   "factors": [
+    "Government policy"
+   ],
+   "factor_ids": [
+    15
+   ],
+   "summary": "This item is only a headline from an official government announcement.\nThe Defence Minister and Uttar Pradesh Chief Minister launched a National Military Drone Technology Centre at IIT Kanpur.\nThe project is backed by an initial defence fund of 500 crore rupees.\nNo further operational details are mentioned in the headline.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Defence manufacturers and drone component makers could see more business from new domestic technology projects.",
+   "lean": "up",
+   "sectors": [
+    "Defence",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349082"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "found",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "found",
+  "7": "found",
+  "8": "found",
+  "9": "unverified",
+  "10": "none",
+  "11": "none",
+  "12": "found",
+  "13": "none",
+  "14": "none",
+  "15": "found",
+  "16": "none",
+  "17": "none",
+  "18": "none",
+  "19": "none",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "found",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Check figures 2027 (not found in the source text we read): Hawkish US Fed clouds global outlook; SBI sees rupee at 90-9"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-11-23T18:10:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-10T18:00:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 0,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T21:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 5,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-13T15:08:31+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 9,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-13T19:12:03+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-13T19:44:10+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 9,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-13T18:26:45+05:30"
+  }
+ }
+}
