@@ -1,31 +1,153 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 14 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-14T10:43:32.155707+05:30",
- "window_start": "2026-12-13T15:00:00+05:30",
- "cutoff": "2026-12-14T07:30:00+05:30",
- "quick_read": "Asian markets rose on Monday following US gains, which may give initial support to local stocks. A sharp drop in gold prices could hurt gold loan companies by reducing the value of pledged jewellery. A trade deal with Canada and an end to RBI interest rate hikes may help select export sectors and general market mood.",
+ "title": "Indian Market News Brief — 16 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-16T02:44:43.630273+05:30",
+ "window_start": "2026-12-15T15:00:00+05:30",
+ "cutoff": "2026-12-16T07:30:00+05:30",
+ "quick_read": "Lower crude oil prices and new trade pacts with the US and Europe may help Indian exporters and reduce fuel bills. At the same time, high domestic inflation and further interest rate hikes in the US could keep borrowing costs elevated. Unclear global market trends and doubts around technology spending continue to make foreign investors cautious.",
  "stories": [
   {
-   "headline": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
-   "time": "2026-12-14T06:21:09+05:30",
+   "headline": "India-US trade deal: 30 stocks in focus as 15 sectors eye export gains from lower tariffs;who benefits? Experts weigh in",
+   "time": "2026-12-15T16:38:50+05:30",
    "factors": [
-    "Global markets",
+    "Geopolitics and trade",
+    "Government policy",
+    "GDP and growth"
+   ],
+   "factor_ids": [
+    6,
+    15,
+    10
+   ],
+   "summary": "India and the United States announced an interim trade agreement.\nThe deal proposes a 17 percent tax on eligible Indian products.\nMore than 1,850 product categories will receive exemptions from extra duties.\nSectors covered include textiles, jewellery, pharmaceuticals, engineering goods, and car parts.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Exporters of garments, medicines, and auto components may see higher sales abroad because their goods will face lower tax barriers.",
+   "lean": "up",
+   "sectors": [
+    "Textiles",
+    "Pharmaceuticals",
+    "Automobiles",
+    "Metals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-30-stocks-in-focus-as-15-sectors-eye-export-gains-from-lower-tariffs-who-benefits-experts-weigh-in-11797325598132.html"
+    }
+   ]
+  },
+  {
+   "headline": "India-EU FTA: Can textile, IT, pharma and chemical stocks emerge as big gainers from landmark trade agreement? Analysis",
+   "time": "2026-12-15T21:12:27+05:30",
+   "factors": [
+    "Geopolitics and trade",
+    "Government policy",
+    "GDP and growth"
+   ],
+   "factor_ids": [
+    6,
+    15,
+    10
+   ],
+   "summary": "India and the European Union have finalised a major trade agreement.\nThe agreement is expected to take effect in the year 2027.\nIt aims to boost trade between the partners and support Indian export shipments.\nIndia will also gradually reduce import taxes on European cars, machinery, and medicines.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Indian makers of textiles, software, and chemicals may gain wider access to European buyers, though domestic car makers could face more competition.",
+   "lean": "up",
+   "sectors": [
+    "Textiles",
+    "IT",
+    "Pharmaceuticals",
+    "Automobiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/indiaeu-fta-can-textile-it-pharma-and-chemical-stocks-emerge-as-big-gainers-from-landmark-trade-agreement-analysis-11797346457865.html"
+    }
+   ]
+  },
+  {
+   "headline": "India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields",
+   "time": "2026-12-15T18:02:19+05:30",
+   "factors": [
+    "Inflation and consumption",
+    "Crude oil",
+    "Indian bond market",
+    "Rupee"
+   ],
+   "factor_ids": [
+    11,
+    8,
+    14,
+    7
+   ],
+   "summary": "The Indian 10-year government bond rate dropped to a three-week low of 7.1934 percent.\nBenchmark bond rates dropped by 0.06 percentage points following softer oil prices.\nNovember retail inflation rose to 6.17 percent, crossing the Reserve Bank of India upper tolerance limit.\nCrude oil prices fell as markets expect excess global supply.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Lower oil and borrowing costs can support corporate profits, but inflation above 6 percent may prevent the central bank from cutting interest rates soon.",
+   "lean": "unclear",
+   "sectors": [
+    "Banks",
+    "Oil & Gas"
+   ],
+   "unverified_figures": [
+    "0.06"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-10-year-bond-yield-at-3-week-low-on-lower-oil-prices-steady-treasury-yields/articleshow/136759062.cms"
+    }
+   ]
+  },
+  {
+   "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+   "time": "2026-12-15T19:00:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    12,
+    13
+   ],
+   "summary": "The Reserve Bank of India announced a 14-day loan auction for banks on December 16, 2026.\nThe central bank will offer up to 2,00,000 crore rupees to commercial banks.\nThe bidding window will operate from 9:30 AM to 10:00 AM.\nBanks are scheduled to return the borrowed money on December 30, 2026.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Large private and state-run banks will have easier access to short-term funds, helping them keep lending smoothly to businesses.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200"
+    }
+   ]
+  },
+  {
+   "headline": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+   "time": "2026-12-15T18:25:07+05:30",
+   "factors": [
     "US monetary policy",
+    "Global markets",
     "US dollar"
    ],
    "factor_ids": [
-    1,
     2,
+    1,
     4
    ],
-   "summary": "Asian shares gained on Monday following advances in US equity markets.\nInvestors are watching upcoming interest rate decisions from major global central banks.\nThree central banks are expected to increase interest rates by 0.25 percentage points.\nUS dollar remained strong while crude oil prices stayed steady after earlier declines.",
+   "summary": "The US central bank raised its key interest rate by 0.25 percentage points.\nIt also signaled two additional rate hikes during 2027.\nThe rate moves are aimed at reducing persistent price rise in the US.\nHigher US interest rates pushed the US dollar higher and put downward pressure on commodities.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Asian market gains could lift local share prices at the open, though rising interest rates abroad might make investors cautious.",
-   "lean": "up",
+   "impact": "May hurt Nifty: Higher US interest rates can tempt foreign funds to keep money in the US, making foreign money flows into Indian shares slower.",
+   "lean": "down",
    "sectors": [
-    "Information Technology",
-    "Banking"
+    "Financial Services",
+    "IT"
    ],
    "unverified_figures": [
     "0.25"
@@ -33,43 +155,41 @@
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms"
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/fed-rate-hike-casts-a-shadow-on-commodities-what-it-means-for-commodities-in-2027/articleshow/136759615.cms"
     }
    ]
   },
   {
-   "headline": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
-   "time": "2026-12-14T07:25:13+05:30",
+   "headline": "Oil Extends Decline as Crude Flows Hold Strength in Trading Lull",
+   "time": "2026-12-16T02:01:31+05:30",
    "factors": [
-    "RBI monetary policy",
-    "Banking and liquidity",
-    "Indian bond market"
+    "Crude oil",
+    "Other commodities"
    ],
    "factor_ids": [
-    12,
-    13,
-    14
+    8,
+    9
    ],
-   "summary": "Traders in the interest rate swap market believe the RBI has finished raising rates.\nThis expectation follows a recent interest rate increase that was larger than expected.\nPolicymakers have still kept the option open for future interest rate increases.\nSwaps track future interest rate expectations in Indian debt markets.",
+   "summary": "Crude oil prices dropped to a four-month low.\nOil shipments through the Strait of Hormuz continued steadily despite attacks on tankers.\nOverall trading activity remained quiet in global energy markets.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: If loan costs do not rise further, banks and businesses may see lower borrowing expenses and better credit growth.",
+   "impact": "May help Nifty: Lower crude prices help India reduce its import bill, which may lower fuel expenses for transport companies, paint makers, and tyre manufacturers.",
    "lean": "up",
    "sectors": [
-    "Banks",
-    "Automobiles",
-    "Real Estate"
+    "Oil & Gas",
+    "Paints",
+    "Automobiles"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle-11797213313944.html"
+     "url": "https://www.livemint.com/market/oil-extends-decline-as-crude-flows-hold-strength-in-trading-lull-11797366691531.html"
     }
    ]
   },
   {
-   "headline": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
-   "time": "2026-12-13T18:14:21+05:30",
+   "headline": "अमेरिका भारत की जेनेरिक दवाओं और फार्मास्यूटिकल सामग्रियों को टैरिफ-मुक्त पहुँच की सुविधा जारी रखेगा",
+   "time": null,
    "factors": [
     "Geopolitics and trade",
     "Government policy"
@@ -78,238 +198,216 @@
     6,
     15
    ],
-   "summary": "India and Canada are linked to a 50 billion dollar trade deal.\nKey sectors expected to gain include textiles and clothing, gems and jewellery, and leather goods.\nFootwear, furniture, handicrafts, and medicines are also in focus under the deal.\nThe development highlights potential export trade benefits for Indian manufacturers.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Export-focused firms in clothing, gems, and pharmaceuticals could see higher overseas sales.",
+   "summary": "The United States will continue allowing tariff-free entry for Indian generic medicines.\nRaw pharmaceutical ingredients from India will also maintain this zero-tax benefit.\nThe announcement was released through an official government press note.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Major Indian pharmaceutical manufacturers may gain because their medicine exports to the US will remain competitive without extra duty costs.",
    "lean": "up",
    "sectors": [
-    "Textiles",
-    "Gems and Jewellery",
     "Pharmaceuticals"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html"
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350020"
     }
    ]
   },
   {
-   "headline": "Falling gold price opens a Pandora’s box for lenders",
-   "time": "2026-12-14T07:00:53+05:30",
-   "factors": [
-    "Other commodities",
-    "Banking and liquidity"
-   ],
-   "factor_ids": [
-    9,
-    13
-   ],
-   "summary": "Gold prices have dropped by 28 percent from their peak levels.\nThe fall reduces the safety margin on gold kept as security for loans.\nLenders face risks of slower new customer additions and tougher repayment problems.\nIncreased competition among lenders is also affecting overall loan business.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Gold-focused lending companies and banks may suffer if borrowers default and the pledged gold is worth less.",
-   "lean": "down",
-   "sectors": [
-    "Non-Banking Financial Companies (NBFCs)",
-    "Banks"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/mark-to-market/falling-gold-prices-market-recover-11797150363184.html"
-    }
-   ]
-  },
-  {
-   "headline": "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
-   "time": "2026-12-13T15:42:17+05:30",
-   "factors": [
-    "Inflation and consumption",
-    "Government policy"
-   ],
-   "factor_ids": [
-    11,
-    15
-   ],
-   "summary": "The Indian government extended duty-free imports of raw sugar until July 2027.\nImport restrictions were relaxed to increase local supplies and keep prices low.\nThe move aims to stop shortages and sharp swings in domestic sugar prices.\nHigher foreign imports could increase competition for domestic sugar producers.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Sugar manufacturing companies may face margin pressure because cheaper imports could keep local selling prices down.",
-   "lean": "down",
-   "sectors": [
-    "Sugar",
-    "FMCG"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/sugar-stocks-in-focus-india-extends-duty-free-imports-should-investors-watch-balrampur-chini-eid-parry-on-monday-11797155929468.html"
-    }
-   ]
-  },
-  {
-   "headline": "Nifty 50 hovers at 26,000: Can the benchmark reclaim its record high next week? Key resistance and support levels",
-   "time": "2026-12-13T19:06:08+05:30",
-   "factors": [
-    "Technical trends",
-    "Price and volume"
-   ],
-   "factor_ids": [
-    24,
-    27
-   ],
-   "summary": "The Nifty 50 index rose almost 1 percent last week to finish at 25,921.80.\nThis marked the second week in a row that the index closed higher.\nAnalysts point out that buying interest has improved across technical markers.\nA clean rise above the 26,000 level is needed to confirm further upward strength.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Continued weekly gains could encourage more buying if the index crosses the 26,000 mark.",
-   "lean": "up",
-   "sectors": [
-    "All Sectors"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/nifty-50-hovers-at-26-000-can-the-benchmark-reclaim-its-record-high-next-week-key-resistance-and-support-levels-11797168538312.html"
-    }
-   ]
-  },
-  {
-   "headline": "RBI's rupee measures dominate Malhotra's 2-year governorship",
-   "time": "2026-12-13T16:39:26+05:30",
+   "headline": "Rupee ticks up as inflows, US trade deal solidify appreciation tilt",
+   "time": "2026-12-15T15:55:58+05:30",
    "factors": [
     "Rupee",
-    "RBI monetary policy"
+    "Geopolitics and trade"
    ],
    "factor_ids": [
     7,
-    12
+    6
    ],
-   "summary": "The Indian rupee has weakened by about 9.21 percent over a two-year period.\nIt traded near 84.84 per US dollar when the RBI Governor took charge in December 2024.\nActions to manage the rupee have been a central focus for the central bank.\nThe dollar has stayed firm as foreign investors put money into the US economy.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: A weaker currency hurts importers like oil companies by raising costs, but it helps exporters earn more in rupees.",
-   "lean": "unclear",
-   "sectors": [
-    "Oil and Gas",
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rbis-rupee-measures-dominate-malhotras-2-year-governorship/article71810479.ece"
-    }
-   ]
-  },
-  {
-   "headline": "8 IPOs to hit primary market next week; Carlsberg India, SvatantraMicrofin among key issues",
-   "time": "2026-12-13T15:27:21+05:30",
-   "factors": [
-    "Domestic investment",
-    "Market structure"
-   ],
-   "factor_ids": [
-    19,
-    30
-   ],
-   "summary": "Eight new public share issues are scheduled to open for subscription this week.\nOfferings include Carlsberg India and micro-lender Svatantra Microfin.\nThe companies represent brewing, financial services, medicines, and hotels.\nThe primary market has already seen 24 public issues launched this month.",
+   "summary": "The Indian rupee strengthened to 91.99 against the US dollar.\nThe domestic currency rose by 0.2 percent from its previous close of 92.18.\nCurrency strength was supported by incoming foreign funds.\nOptimism around the interim India-US trade deal also helped the currency rise.",
    "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "Unclear for Nifty: Active public issues show investor interest, but they can draw money away from shares already trading on the main exchange.",
-   "lean": "unclear",
+   "impact": "May help Nifty: A firmer rupee lowers the cost of importing crude oil and raw materials, though it can slightly reduce earnings for software exporters.",
+   "lean": "up",
    "sectors": [
-    "Financial Services",
-    "Breweries",
-    "Pharmaceuticals"
+    "Banks",
+    "IT",
+    "Oil & Gas"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/8-ipos-to-hit-primary-market-next-week-carlsberg-india-svatantramicrofin-among-key-issues/article71810397.ece"
+     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/article71817649.ece"
     },
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html"
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ticks-up-as-inflows-us-trade-deal-solidify-appreciation-tilt/articleshow/136755626.cms"
     }
    ]
   },
   {
-   "headline": "Tata Group stock: No return in 3 years, still LIC raises stake by 2%; should you buy shares? What market experts say",
-   "time": "2026-12-13T17:30:06+05:30",
-   "factors": [
-    "Domestic investment",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    19,
-    31
-   ],
-   "summary": "State-owned insurer LIC increased its shareholding in Tata Power by over 2 percent.\nLIC is the largest domestic institutional investor in the Indian market.\nWith this fresh purchase, LIC now holds more than 7 percent in Tata Power.\nThe stock had stayed flat without giving returns over the past three years.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: Strong backing from India's largest domestic investor could support Tata Power shares.",
-   "lean": "little",
-   "sectors": [
-    "Power",
-    "Utilities"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/tata-group-stock-no-return-in-3-years-still-lic-raises-stake-by-2-should-you-buy-shares-what-market-experts-say-11797162624139.html"
-    }
-   ]
-  },
-  {
-   "headline": "US stock market this week: Oracle, Micron earnings, retail sales, producer inflation, manufacturing data in focus",
-   "time": "2026-12-14T00:00:35+05:30",
+   "headline": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+   "time": "2026-12-15T23:07:25+05:30",
    "factors": [
     "Global markets",
-    "Corporate earnings"
+    "US monetary policy"
    ],
    "factor_ids": [
     1,
-    20
+    2
    ],
-   "summary": "US markets are tracking quarterly earnings from technology companies Oracle and Micron.\nBoth companies provide key technology infrastructure for artificial intelligence systems.\nUS retail sales data, factory output, and factory gate inflation are also due this week.\nThese reports help investors assess corporate spending and overall technology earnings.",
+   "summary": "Brokerages JP Morgan and Jefferies cut their end-2027 targets for the US S&P 500 index.\nThe reductions were caused by uncertainty around US central bank rate decisions.\nThe firms also highlighted spending risks in artificial intelligence projects.\nConcerns over elevated stock price levels also contributed to the lowered outlook.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Results from US tech firms could influence local software services shares that depend on American client spending.",
-   "lean": "unclear",
-   "sectors": [
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-this-week-oracle-micron-earnings-retail-sales-producer-inflation-manufacturing-data-in-focus-11797178728150.html"
-    }
-   ]
-  },
-  {
-   "headline": "Stock Market Live Updates: Sensex falls over 100 points, Nifty below 25,900; PSU bank stocks fall",
-   "time": "2026-12-14T07:09:21+05:30",
-   "factors": [
-    "Heavyweight stocks",
-    "Technical trends"
-   ],
-   "factor_ids": [
-    21,
-    24
-   ],
-   "summary": "This item has only a headline.\nThe headline reports that Sensex fell over 100 points and Nifty slipped below 25,900.\nIt also states that public sector bank shares witnessed declines.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Weakness in state-run banks could pull the broader market lower.",
+   "impact": "May hurt Nifty: Slower confidence in American technology and equity markets could spill over and make global investors cautious about Indian shares.",
    "lean": "down",
    "sectors": [
-    "Public Sector Banks"
+    "IT",
+    "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-wipro-glenmark-pharma-share-price-14-december-2026/liveblog/136713293.cms"
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms"
+    }
+   ]
+  },
+  {
+   "headline": "BlackRock fund to invest additional $162.7 million in India's Aditya Birla Renewables",
+   "time": "2026-12-15T18:05:18+05:30",
+   "factors": [
+    "Foreign investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    31
+   ],
+   "summary": "BlackRock infrastructure fund will invest an additional 15 billion rupees in Aditya Birla Renewables.\nGrasim Industries will invest another 6 billion rupees into the renewable company.\nThis comes on top of a 20-billion-rupee investment by BlackRock last year.\nAditya Birla Renewables has also agreed to buy Shell unit Sprng Energy.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Power",
+    "Commodities"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/blackrock-fund-to-invest-additional-162-7-million-in-indias-aditya-birla-renewables/articleshow/136759136.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Gold loan worries hit bank stocks: 360 ONE Capital lists 2 banking stocks to buy - Karur Vysya Bank, City Union Bank",
+   "time": "2026-12-15T18:04:11+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    13,
+    9
+   ],
+   "summary": "Gold prices have dropped 29 percent from their peak level seen in January 2026.\nThe drop has created concern regarding the value of gold pledged by borrowers.\nA brokerage firm noted that certain private lenders maintain safe loan limits against gold.\nThe report also stated that loan defaults among these lenders remain low.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Banks and gold-loan finance firms could face slower loan growth or need extra security from borrowers if gold values fall further.",
+   "lean": "down",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/gold-loan-worries-hit-bank-stocks-360-one-capital-lists-2-banking-stocks-to-buy-karur-vysya-bank-city-union-bank-11797325032940.html"
+    }
+   ]
+  },
+  {
+   "headline": "भारत सरकार और एडीबी ने कर्नाटक में ग्रामीण सड़कों में सुधार और त्रिपुरा में किफायती स्वच्छ बिजली उपलब्ध कराने के लिए 51.683 करोड़ डॉलर के ऋण समझौतों पर हस्ताक्षर किए",
+   "time": null,
+   "factors": [
+    "Government policy",
+    "GDP and growth"
+   ],
+   "factor_ids": [
+    15,
+    10
+   ],
+   "summary": "The Indian government signed loan agreements worth 516.83 million dollars with the Asian Development Bank.\nThe funds will be used to improve rural road networks across Karnataka.\nA portion of the loan will also provide affordable clean electricity in Tripura.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Road construction and power equipment companies may benefit from government contracts backed by development bank funding.",
+   "lean": "up",
+   "sectors": [
+    "Infrastructure",
+    "Power"
+   ],
+   "unverified_figures": [
+    "516.83"
+   ],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2349994"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+   "time": "2026-12-15T18:59:01+05:30",
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "Regulator SEBI proposed increasing the dormancy period for share accounts from 12 to 24 months.\nDebit transactions may be blocked only after five years of no activity.\nCredits will remain permitted, and account holders will receive advance notice.\nZero-balance accounts inactive for seven years without linked trading accounts could be closed.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "Little effect on Nifty: This proposal simplifies account rules for small retail investors, but it has no direct financial effect on the index.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms"
+    },
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-proposes-uniform-dormancy-rules-for-demat-and-trading-accounts-126121501554_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "सीसीआई ने एनबी होल्डिंग्स कॉर्पोरेशन द्वारा जियो क्रेडिट लिमिटेड में 49.90% तक शेयरधारिता के अधिग्रहण को प्रतिभूतियों की सदस्यता के माध्यम से स्वीकृति दी",
+   "time": null,
+   "factors": [
+    "Regulation",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    17,
+    31
+   ],
+   "summary": "The Competition Commission of India cleared an investment in Jio Credit Limited.\nNB Holdings Corporation received approval to acquire up to 49.90 percent of the firm.\nThe transaction will occur through subscription to securities.",
+   "confirmation": "Official source",
+   "impact": "Little effect on Nifty: While this allows a large retail loan platform to grow its business, the immediate impact on benchmark stock levels is very small.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2350017"
     }
    ]
   }
@@ -322,26 +420,26 @@
   "5": "unverified",
   "6": "found",
   "7": "found",
-  "8": "none",
+  "8": "found",
   "9": "found",
-  "10": "none",
+  "10": "found",
   "11": "found",
   "12": "found",
   "13": "found",
   "14": "found",
   "15": "found",
   "16": "none",
-  "17": "none",
-  "18": "none",
-  "19": "found",
-  "20": "found",
-  "21": "found",
+  "17": "found",
+  "18": "found",
+  "19": "none",
+  "20": "none",
+  "21": "none",
   "22": "none",
   "23": "none",
-  "24": "found",
+  "24": "unverified",
   "25": "unverified",
   "26": "unverified",
-  "27": "found",
+  "27": "unverified",
   "28": "unverified",
   "29": "unverified",
   "30": "found",
@@ -357,29 +455,32 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Check figures 0.25 (not found in the source text we read): Global Market Today: Asian stocks bounce, eyes on central ba"
+  "Removed AI text with trading language: BlackRock fund to invest additional $162.7 million in India'",
+  "Check figures 0.06 (not found in the source text we read): India 10-year bond yield at 3-week low on lower oil prices, ",
+  "Check figures 0.25 (not found in the source text we read): Fed Rate Hike Casts a Shadow on Commodities: What It Means f",
+  "Check figures 516.83 (not found in the source text we read): भारत सरकार और एडीबी ने कर्नाटक में ग्रामीण सड़कों में सुधार "
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 0,
+   "in_window": 5,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-14T10:30:00+05:30"
+   "newest": "2026-12-15T19:20:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 0,
+   "in_window": 8,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-10T18:00:00+05:30"
+   "newest": "2026-12-15T19:20:00+05:30"
   },
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 0,
+   "in_window": 8,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -395,7 +496,7 @@
   "PIB (Govt of India)": {
    "ok": true,
    "total": 20,
-   "in_window": 7,
+   "in_window": 20,
    "no_time": 20,
    "fresh": true,
    "newest": null
@@ -403,34 +504,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 5,
+   "in_window": 12,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-14T09:56:04+05:30"
+   "newest": "2026-12-15T23:07:25+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 23,
+   "in_window": 26,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-14T10:24:25+05:30"
+   "newest": "2026-12-16T02:01:31+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 3,
+   "in_window": 5,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-14T10:36:20+05:30"
+   "newest": "2026-12-15T22:53:00+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 9,
+   "in_window": 17,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-14T10:23:25+05:30"
+   "newest": "2026-12-15T21:13:36+05:30"
   }
  }
 }
