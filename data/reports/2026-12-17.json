@@ -1,0 +1,366 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 17 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-17T08:11:04.078086+05:30",
+ "window_start": "2026-12-16T15:00:00+05:30",
+ "cutoff": "2026-12-17T07:30:00+05:30",
+ "quick_read": "Fears of tighter money rules in the US and stress in microfinance loans dragged down Indian markets. Weakness in the rupee and rising oil prices also created pressure on domestic shares. On the positive side, regulatory changes to attract foreign investors and corporate expansion plans provide some selective support. Slower domestic mutual fund inflows may limit quick market recovery.",
+ "stories": [
+  {
+   "headline": "Sensex today | Stock Market Highlights: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+   "time": "2026-12-16T16:19:34+05:30",
+   "factors": [
+    "US monetary policy",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    2,
+    13
+   ],
+   "summary": "Indian benchmark indices dropped significantly on Wednesday.\nThe Sensex fell 922 points and Nifty closed at 25,666.\nConcerns about tighter US central bank policy and stress in microfinance loans drove the market down.\nTechnology and financial shares faced heavy selling pressure during the session.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Shares of IT companies and banks may stay under pressure if foreign investors move money out due to global interest rate fears.",
+   "lean": "down",
+   "sectors": [
+    "Information Technology",
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-16-december-2026/article71818164.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee sheds 12 paise to settle at 92.11 against US dollar",
+   "time": "2026-12-16T16:39:39+05:30",
+   "factors": [
+    "Rupee",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    7,
+    8
+   ],
+   "summary": "The Indian rupee fell by 12 paise to close at 92.11 against the US dollar.\nRising crude oil prices and a stronger US dollar index increased pressure on the rupee.\nBrent crude oil price rose by 0.85 percent during trading.\nForeign investor buying helped soften the fall in the local currency.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker rupee makes crude oil imports costlier for Indian companies, which can hurt company profits.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Automobile",
+    "Foreign Exchange"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-sheds-12-paise-to-settle-at-92-11-against-us-dollar/articleshow/136788176.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
+   "time": "2026-12-16T20:01:35+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Government policy"
+   ],
+   "factor_ids": [
+    13,
+    15
+   ],
+   "summary": "The Nifty PSU Bank index fell nearly 3.8 percent in a single trading day.\nAnalysts raised concerns over unpaid loans and extra pension costs for state-owned banks.\nThe state farm relief package in Maharashtra increased worries about loan repayments.\nProvisioning needs for banks are expected to increase as a result.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: State-owned banks may see their profits fall if farm loans face repayment delays, pulling down banking indices.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Public Sector Undertakings"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "Tata Motors PV shares in focus as company to invest ₹4,000 crore in new plant; stock down 30% in 2026",
+   "time": "2026-12-16T16:07:49+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    21,
+    31
+   ],
+   "summary": "Tata Motors Passenger Vehicles signed an agreement with the Gujarat government.\nThe company plans to invest around 4,000 crore rupees in a new plant at Sanand.\nVehicle production at the new facility is expected to begin in 2028.\nThe project aims to raise total annual capacity to 1.3 million vehicles by 2031.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Large investment plans show strong business growth, which can build investor confidence in auto stocks.",
+   "lean": "up",
+   "sectors": [
+    "Automobile"
+   ],
+   "unverified_figures": [
+    "2031"
+   ],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html"
+    }
+   ]
+  },
+  {
+   "headline": "How Sebi is rewriting market rules to attract foreign investors",
+   "time": "2026-12-16T17:25:35+05:30",
+   "factors": [
+    "Regulation",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    17,
+    18
+   ],
+   "summary": "Market regulator SEBI is introducing new rules to attract more foreign investors.\nThe changes include faster registration for foreign portfolio investors.\nSEBI is also relaxing trade settlement rules and simplifying onboarding steps.\nInvestment access to Indian markets will be expanded under the new framework.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Simpler rules make it easier for foreign funds to bring fresh money into Indian stock markets.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-sebi-is-rewriting-market-rules-to-attract-foreign-investors/slideshow/136790084.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Patanjali Foods shares in focus: What investors need to know about the ₹965 crore buyback at ₹400 per share",
+   "time": "2026-12-16T23:43:31+05:30",
+   "factors": [
+    "Corporate events"
+   ],
+   "factor_ids": [
+    31
+   ],
+   "summary": "Patanjali Foods board approved a share buyback worth up to 965 crore rupees.\nThe maximum buyback price is set at 400 rupees per share through the open market.\nPromoters and related parties are excluded from participating in this buyback.\nThe company may buy back up to 2.41 crore shares from public investors.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "FMCG"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-what-investors-need-to-know-about-the-rs-965-crore-buyback-at-rs-400-per-share-11797443288839.html"
+    }
+   ]
+  },
+  {
+   "headline": "India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities",
+   "time": "2026-12-16T18:58:42+05:30",
+   "factors": [
+    "Indian bond market",
+    "Government policy"
+   ],
+   "factor_ids": [
+    14,
+    15
+   ],
+   "summary": "The Indian government completed a bond switch transaction worth 1.25 trillion rupees with the RBI.\nIt bought back shorter bonds maturing in 2027-28 from the Reserve Bank of India.\nIt issued new longer-term securities maturing in 2036 and 2039 in return.\nThe transaction helps spread out government loan repayment dates over a longer period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Spreading out government debt repayments helps manage public finances smoothly without disturbing stock markets.",
+   "lean": "little",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms"
+    }
+   ]
+  },
+  {
+   "headline": "India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test",
+   "time": "2026-12-17T06:57:49+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    20,
+    21
+   ],
+   "summary": "Indian technology stocks have performed strongly compared to Asian peers this quarter.\nGlobal IT major Accenture is set to announce its quarterly financial results this week.\nInvestors will check Accenture's performance to gauge global corporate IT spending.\nThe results will signal whether client spending is enough to sustain the IT stock rally.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Strong revenue growth by Accenture could boost Indian IT stocks, but weak tech spending guidance may lead to selling.",
+   "lean": "unclear",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test-11797470869798.html"
+    }
+   ]
+  },
+  {
+   "headline": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+   "time": "2026-12-16T16:29:46+05:30",
+   "factors": [
+    "Domestic investment"
+   ],
+   "factor_ids": [
+    19
+   ],
+   "summary": "Total mutual fund assets under management grew 6.6 percent to 88.9 lakh crore rupees in November.\nHowever, net equity mutual fund inflows dropped to a 42-month low during the month.\nBanking stocks like HDFC Bank, ICICI Bank, and SBI were top value gainers for funds.\nAuto and pipe manufacturing stocks saw declines in mutual fund portfolio value.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "none",
+  "2": "found",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "found",
+  "8": "found",
+  "9": "unverified",
+  "10": "unverified",
+  "11": "unverified",
+  "12": "none",
+  "13": "found",
+  "14": "found",
+  "15": "found",
+  "16": "unverified",
+  "17": "found",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "Source unavailable: PIB (Govt of India)",
+  "SEBI: 30 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: Patanjali Foods shares in focus: What investors need to know",
+  "Removed AI text with trading language: HDFC Bank, SBI emerge as top mutual fund value gainers in No",
+  "Check figures 2031 (not found in the source text we read): Tata Motors PV shares in focus as company to invest ₹4,000 c"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 1,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-16T17:40:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-15T19:20:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 4,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-11T21:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": false,
+   "error": "feed unreadable"
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 21,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-17T07:59:30+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 32,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-17T08:07:15+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 7,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-17T08:03:03+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 15,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-17T07:40:30+05:30"
+  }
+ }
+}
