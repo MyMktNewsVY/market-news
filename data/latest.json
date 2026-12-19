@@ -1,266 +1,188 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 18 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-18T07:51:50.046322+05:30",
- "window_start": "2026-12-17T15:00:00+05:30",
- "cutoff": "2026-12-18T07:30:00+05:30",
- "quick_read": "Strong gains in US technology shares and a major trade deal between India and Europe may support the market. On the other hand, rising crude oil prices and a weaker rupee could hurt companies that depend on imported fuel. Meanwhile, interest rate changes in Europe leave the outlook for global growth unclear.",
+ "title": "Indian Market News Brief — 19 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-19T12:59:18.797759+05:30",
+ "window_start": "2026-12-18T15:00:00+05:30",
+ "cutoff": "2026-12-19T07:30:00+05:30",
+ "quick_read": "Higher crude oil prices and inflation worries may put pressure on Indian shares, while solar energy stocks face selling after reports of government portal pauses. Permission for Kotak Mahindra Bank to buy a large stake in IndusInd Bank and strength in government bank stocks may support the market. Meanwhile, the rupee fell against the US dollar.",
  "stories": [
   {
-   "headline": "India-EU FTA: Key concessions, safeguards & opportunities for India from the ‘mother of all trade deals’",
-   "time": "2026-12-17T18:35:08+05:30",
+   "headline": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+   "time": "2026-12-18T23:17:33+05:30",
    "factors": [
-    "Geopolitics and trade",
-    "Government policy"
+    "Banking and liquidity",
+    "Regulation",
+    "Corporate events"
    ],
    "factor_ids": [
-    6,
-    15
+    13,
+    17,
+    31
    ],
-   "summary": "India and the European Union signed a landmark free trade agreement. The agreement provides special low-tax access for 97 percent of Indian product categories. It eliminates taxes completely on 91 percent of Indian exports right from the start. The pact opens fresh opportunities for Indian manufacturing, farming, and service businesses.",
+   "summary": "The Reserve Bank of India approved Kotak Mahindra Bank's plan to buy up to a 9.99% stake in IndusInd Bank.\nKotak must complete the purchase within one year.\nIf Kotak's shareholding falls below 5%, it will need fresh central bank approval to raise it back up.\nThe approval covers both paid-up share capital and voting rights.",
    "confirmation": "Single source, not independently confirmed",
    "impact": "Explanation withheld.",
    "lean": "unclear",
    "sectors": [
-    "Textiles",
-    "Agriculture",
-    "Manufacturing"
+    "Banks"
    ],
    "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Accenture Q1 results out! Earnings beat Wall Street estimates; consulting revenue rose 5% to $9.82 billion - Details",
-   "time": "2026-12-17T17:57:50+05:30",
-   "factors": [
-    "Global markets",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    1,
-    20
-   ],
-   "summary": "Global IT services company Accenture reported first-quarter revenue of 19.44 billion dollars, beating market expectations. Revenue from its business consulting unit grew 5 percent to 9.82 billion dollars. The company's shares jumped 7 percent in pre-market trade in the US. The results showed stronger demand from clients for technology consulting work.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Major Indian software exporters may gain because healthy spending on consulting hints at steady demand for technology projects.",
-   "lean": "up",
-   "sectors": [
-    "Information Technology"
-   ],
-   "unverified_figures": [
-    "19.44"
-   ],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/accenture-q1-results-out-earnings-beat-wall-street-estimates-consulting-revenue-rose-5-to-9-82-billion-details-11797509415239.html"
+     "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
     }
    ]
   },
   {
-   "headline": "Why US stocks are rising: Nasdaq, S&P surge over 2% as chip stocks extend rally",
-   "time": "2026-12-17T20:09:21+05:30",
+   "headline": "India bonds end week flat as oil spike spooks bulls",
+   "time": "2026-12-18T18:21:28+05:30",
    "factors": [
-    "Global markets"
-   ],
-   "factor_ids": [
-    1
-   ],
-   "summary": "US share markets rallied sharply on Thursday, with the S&P 500 and Nasdaq indexes climbing more than 2 percent. Shares of computer chip maker Nvidia surged 8.5 percent. US officials gave reassuring statements regarding chip exports to China. Shares of vaccine maker Moderna also jumped after positive test results for a cancer medicine.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Local computer software companies may rise as investors cheer the strong rebound in American technology shares.",
-   "lean": "up",
-   "sectors": [
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Rupee edges down, volatility expectations dampen",
-   "time": "2026-12-17T16:40:59+05:30",
-   "factors": [
-    "Rupee",
     "Crude oil",
-    "US dollar"
+    "Inflation and consumption",
+    "Indian bond market"
    ],
    "factor_ids": [
-    7,
     8,
-    4
+    11,
+    14
    ],
-   "summary": "The Indian rupee fell 0.2 percent to finish at 92.2925 against the US dollar. Brent crude oil prices rose 2 percent to 87.8 dollars per barrel. Oil prices went up after a ship fire was reported near the Strait of Hormuz. High corporate demand for US dollars also kept the domestic currency weak.",
+   "summary": "Brent crude oil prices rose 4.9% due to attacks on ships in the Middle East.\nIndia's retail inflation reached 6.17% in November, staying above the central bank's target band.\nCommercial banks faced a cash deficit of over 3 trillion rupees, prompting ongoing central bank funding auctions.\nIndian government bond prices lost their early gains as rising oil prices renewed inflation concerns.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Oil refiners, paint makers, and airlines may suffer because costlier crude oil and a weaker rupee raise their purchase costs.",
+   "impact": "May hurt Nifty: Rising crude oil prices and high inflation could increase costs for Indian companies and reduce consumer spending.",
    "lean": "down",
    "sectors": [
     "Oil & Gas",
-    "Paints",
-    "Aviation"
+    "Consumer Goods",
+    "Bonds"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-edges-down-volatility-expectations-dampen/articleshow/136819057.cms"
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
     }
    ]
   },
   {
-   "headline": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-   "time": "2026-12-17T21:18:47+05:30",
-   "factors": [
-    "Global markets",
-    "Global bond yields"
-   ],
-   "factor_ids": [
-    1,
-    3
-   ],
-   "summary": "The European Central Bank raised its benchmark interest rate by 0.25 percentage points to 2.75 percent. High energy prices caused by conflict in the Middle East pushed European consumer prices up 3.7 percent in November. The bank's target is to keep price increases at 2 percent. Bank leaders stated that future rate decisions will depend on upcoming economic data.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Exporters selling to Europe could lose sales if higher interest rates slow down business and consumer spending there.",
-   "lean": "down",
-   "sectors": [
-    "Information Technology",
-    "Textiles"
-   ],
-   "unverified_figures": [
-    "0.25"
-   ],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Bank of England keeps main interest rate at 4% after a sharp retreat in energy prices",
-   "time": "2026-12-17T17:47:53+05:30",
-   "factors": [
-    "Global markets"
-   ],
-   "factor_ids": [
-    1
-   ],
-   "summary": "The Bank of England held its main borrowing rate steady at 4 percent. This decision surprised many economists who had expected a rate hike. A sharp fall in local fuel costs helped cool worries about rising living expenses. However, bank officials remain watchful due to ongoing global political tensions.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Pausing rate hikes could protect consumer spending in the UK, but broader economic activity across the region remains slow.",
-   "lean": "unclear",
-   "sectors": [
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/articleshow/136821212.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Indian govt asks industry to import as much sugar as possible to check price surge",
-   "time": "2026-12-17T21:58:45+05:30",
+   "headline": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
+   "time": "2026-12-18T15:01:16+05:30",
    "factors": [
     "Government policy",
-    "Other commodities",
-    "Inflation and consumption"
+    "Corporate earnings"
    ],
    "factor_ids": [
     15,
-    9,
-    11
+    20
    ],
-   "summary": "The Indian government asked the sugar industry to import as much sugar as possible to stop retail prices from rising. Domestic sugar output is expected to fall below total consumption in the upcoming year. The government is also ready to allow imports of refined sugar if raw shipments face delays.",
+   "summary": "Share prices of Waaree Energies, Premier, and Emmvee Photovoltaic dropped up to 12% in a single day.\nReports indicated that the government portal for the PM Surya Ghar solar scheme stopped accepting new applications.\nWaaree Energies stock fell 8.36% and reached a new 52-week low price.\nSolar companies are also facing challenges from high module supply and falling domestic panel prices.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Sugar producing companies may see lower profit margins if a large flow of overseas sugar pushes domestic selling prices down.",
+   "impact": "May hurt Nifty: Renewable energy and solar equipment makers may see lower profits if government scheme sign-ups remain paused.",
    "lean": "down",
    "sectors": [
-    "FMCG",
-    "Sugar"
+    "Renewable Energy",
+    "Capital Goods"
+   ],
+   "unverified_figures": [
+    "52",
+    "8.36"
+   ],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "BSE shares surge over 9% as brokerages raise targets after fee hike",
+   "time": "2026-12-18T20:25:50+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Market structure"
+   ],
+   "factor_ids": [
+    20,
+    30
+   ],
+   "summary": "BSE shares jumped more than 9% in a single trading session.\nBrokerage firms raised their profit and earnings estimates for the stock exchange.\nThis move followed BSE's decision to align its options trading fees with the National Stock Exchange.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "May help Nifty: Stock exchange shares may stay supported as higher options fee income boosts overall corporate earnings.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Vedanta Aluminium joins FTSE index; Nuvama sees $320 million inflow",
+   "time": "2026-12-18T16:55:04+05:30",
+   "factors": [
+    "Foreign investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    31
+   ],
+   "summary": "Vedanta Aluminium has been added to the FTSE global index.\nMarket research firm Nuvama estimates this inclusion will bring 320 million dollars in foreign fund buying.\nThe addition happens six months after the company was listed separately following a demerger from parent company Vedanta.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Metals & Mining"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-govt-asks-industry-to-import-as-much-sugar-as-possible-to-check-price-surge/article71827504.ece"
+     "url": "https://www.thehindubusinessline.com/markets/vedanta-aluminium-joins-ftse-index-nuvama-sees-320-million-inflow/article71830898.ece"
     }
    ]
   },
   {
-   "headline": "Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?",
-   "time": "2026-12-17T15:09:23+05:30",
+   "headline": "PSU banks lead late rally as Nifty ends above 25,700",
+   "time": "2026-12-18T18:36:07+05:30",
    "factors": [
-    "Corporate earnings",
+    "Banking and liquidity",
     "Heavyweight stocks",
-    "Crude oil"
+    "Sector rotation"
    ],
    "factor_ids": [
-    20,
+    13,
     21,
-    8
+    23
    ],
-   "summary": "Shares of Reliance Industries have dropped nearly 10 percent over the past month. The stock has fallen 21.4 percent overall during the year 2026. The company recently entered into a new crude oil sourcing arrangement with Venezuela. Market participants are watching to see if this deal can revive interest in the stock.",
+   "summary": "Government-owned bank shares rose over 2.8% in late trading.\nThe Bank Nifty index gained 0.52% to close near the 63,900 level.\nThe benchmark Nifty 50 index also ended higher, closing above 25,700 points.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: As the heaviest stock in the index, a rebound in Reliance could lift the market, but continuing drops would pull the index down.",
-   "lean": "unclear",
+   "impact": "May help Nifty: Strong buying in public sector banks could boost the broader financial sector and main stock market indices.",
+   "lean": "up",
    "sectors": [
-    "Oil & Gas",
-    "Conglomerates"
-   ],
-   "unverified_figures": [
-    "21.4"
-   ],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/reliance-industries-stock-falls-10-in-a-month-will-venezuela-oil-deal-revive-investor-interest-buy-11797495643465.html"
-    }
-   ]
-  },
-  {
-   "headline": "Paytm shares in focus: Allahabad HC stays ₹704 crore GST demand against subsidiary; here's what investors should know",
-   "time": "2026-12-18T00:14:58+05:30",
-   "factors": [
-    "Regulation",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    17,
-    31
-   ],
-   "summary": "The Allahabad High Court stayed a tax demand of 703.66 crore rupees against Paytm's joint venture, First Games Technology. The goods and services tax notice covered the period between April 2018 and March 2023. The tax demand also included equivalent penalty charges and interest fees.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: While this order gives relief to Paytm, the stock is not part of the Nifty 50 index and will not change its direction.",
-   "lean": "little",
-   "sectors": [
-    "Financial Services",
-    "Technology"
+    "Banks"
    ],
    "unverified_figures": [
     "50"
    ],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/paytm-shares-in-focus-allahabad-hc-stays-rs-704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know-11797531126085.html"
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece"
     }
    ]
   },
   {
-   "headline": "BSE raises options transaction fees to match NSE, cuts cash segment charges",
-   "time": "2026-12-17T19:45:52+05:30",
+   "headline": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
+   "time": "2026-12-18T19:56:55+05:30",
    "factors": [
     "Regulation",
     "Market structure"
@@ -269,72 +191,125 @@
     17,
     30
    ],
-   "summary": "BSE decided to raise transaction fees on its Sensex and Bankex options contracts by 9.2 percent starting January 1, 2027. This move aligns BSE options fees with those charged by the National Stock Exchange. In the same notice, BSE announced a 20 percent cut in fees for trading regular company shares.",
+   "summary": "Market regulator SEBI released a common rulebook for financial advertisements.\nRegulated firms must get prior approval before using celebrities in promotional campaigns.\nCelebrities must clearly state that they are promoting a brand rather than offering direct investment advice.\nAdvertisements must display standard risk warnings and visible text disclaimers.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: Share brokers and exchanges will see changes in their business costs, but benchmark index stocks are unlikely to be moved.",
-   "lean": "little",
+   "impact": "Unclear for Nifty: Stricter promotional rules could slow down marketing for investment products but offer better protection to retail buyers.",
+   "lean": "unclear",
    "sectors": [
     "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/news/bse-raises-options-transaction-fees-to-match-nse-cuts-cash-segment-charges-126121701188_1.html"
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms"
     }
    ]
   },
   {
-   "headline": "BSE, NSE set SOP to suspend trading in companies with fundamental governance lapses",
-   "time": "2026-12-17T19:13:07+05:30",
+   "headline": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida",
+   "time": "2026-12-18T20:32:20+05:30",
    "factors": [
-    "Regulation"
+    "Corporate earnings",
+    "Corporate events"
    ],
    "factor_ids": [
-    17
+    20,
+    31
    ],
-   "summary": "Indian stock exchanges BSE and NSE formed a standard set of rules to halt trading in poorly run companies. The rules apply to firms that have untraceable office addresses. They also cover companies that fail to provide genuine ownership records or cannot prove that real business activities are taking place.",
+   "summary": "Birla Estates partnered with Shipra Group to develop a residential project in Noida Sector 43.\nThe project covers 10.17 acres with 2.2 million square feet of saleable area.\nThe estimated revenue potential from this housing project is 5,300 crore rupees.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: Small companies with poor governance may face suspensions, but well-monitored Nifty 50 companies will not be affected.",
-   "lean": "little",
+   "impact": "May help Nifty: Real estate companies expanding their housing project pipeline may see improved long-term earnings visibility.",
+   "lean": "up",
    "sectors": [
-    "Financial Services"
+    "Realty"
    ],
-   "unverified_figures": [
-    "50"
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms"
+    }
+   ]
+  },
+  {
+   "headline": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+   "time": "2026-12-18T19:05:00+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity"
    ],
+   "factor_ids": [
+    12,
+    13
+   ],
+   "summary": "The Reserve Bank of India announced a 28-day auction to lend 1,00,000 crore rupees to commercial banks.\nThe auction is scheduled for December 21, 2026.\nThis short-term loan money will be returned by banks on January 18, 2027.",
+   "confirmation": "Official source",
+   "impact": "May help Nifty: Short-term money supplied by the central bank helps commercial banks fulfill daily funding requirements with ease.",
+   "lean": "up",
+   "sectors": [
+    "Banks"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee falls 8 paise to close at 92.35 against US dollar",
+   "time": "2026-12-18T16:21:01+05:30",
+   "factors": [
+    "US dollar",
+    "Rupee"
+   ],
+   "factor_ids": [
+    4,
+    7
+   ],
+   "summary": "The Indian rupee fell by 8 paise to end at 92.35 against the US dollar.\nDuring the trading day, the currency touched a high of 92.15 and a low of 92.49.\nThe decline occurred alongside a general rise in the US dollar index.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker domestic currency increases import costs for Indian companies, which can lower corporate profit margins.",
+   "lean": "down",
+   "sectors": [
+    "Forex",
+    "Imports"
+   ],
+   "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/bse-nse-set-sop-to-suspend-trading-in-companies-with-fundamental-governance-lapses/article71827183.ece"
+     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "found",
+  "1": "none",
   "2": "none",
-  "3": "found",
+  "3": "none",
   "4": "found",
   "5": "unverified",
-  "6": "found",
+  "6": "unverified",
   "7": "found",
   "8": "found",
-  "9": "found",
+  "9": "unverified",
   "10": "none",
   "11": "found",
-  "12": "none",
-  "13": "none",
-  "14": "none",
+  "12": "found",
+  "13": "found",
+  "14": "found",
   "15": "found",
   "16": "none",
   "17": "found",
-  "18": "none",
+  "18": "found",
   "19": "none",
   "20": "found",
   "21": "found",
   "22": "none",
-  "23": "none",
+  "23": "found",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
@@ -354,21 +329,19 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: India-EU FTA: Key concessions, safeguards & opportunities fo",
-  "Check figures 19.44 (not found in the source text we read): Accenture Q1 results out! Earnings beat Wall Street estimate",
-  "Check figures 0.25 (not found in the source text we read): European Central Bank raises rates by a quarter point to con",
-  "Check figures 21.4 (not found in the source text we read): Reliance Industries stock falls 10% in a month; Will Venezue",
-  "Check figures 50 (not found in the source text we read): Paytm shares in focus: Allahabad HC stays ₹704 crore GST dem",
-  "Check figures 50 (not found in the source text we read): BSE, NSE set SOP to suspend trading in companies with fundam"
+  "Removed AI text with trading language: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stak",
+  "Removed AI text with trading language: Vedanta Aluminium joins FTSE index; Nuvama sees $320 million",
+  "Check figures 52, 8.36 (not found in the source text we read): Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%",
+  "Check figures 50 (not found in the source text we read): PSU banks lead late rally as Nifty ends above 25,700"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 3,
+   "in_window": 6,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-17T19:00:00+05:30"
+   "newest": "2026-12-18T19:05:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
@@ -381,7 +354,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 14,
+   "in_window": 15,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -389,7 +362,7 @@
   "US Federal Reserve": {
    "ok": true,
    "total": 20,
-   "in_window": 3,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-18T02:00:00+05:30"
@@ -405,34 +378,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 16,
+   "in_window": 8,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-18T07:38:05+05:30"
+   "newest": "2026-12-19T12:24:04+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 35,
+   "in_window": 26,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-18T07:05:24+05:30"
+   "newest": "2026-12-19T11:53:15+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 4,
+   "in_window": 5,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-18T07:30:57+05:30"
+   "newest": "2026-12-19T09:06:54+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 17,
+   "in_window": 18,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-18T07:19:52+05:30"
+   "newest": "2026-12-19T12:03:09+05:30"
   }
  }
 }
