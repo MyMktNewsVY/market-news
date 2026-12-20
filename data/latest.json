@@ -1,113 +1,182 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 19 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-19T12:59:18.797759+05:30",
- "window_start": "2026-12-18T15:00:00+05:30",
- "cutoff": "2026-12-19T07:30:00+05:30",
- "quick_read": "Higher crude oil prices and inflation worries may put pressure on Indian shares, while solar energy stocks face selling after reports of government portal pauses. Permission for Kotak Mahindra Bank to buy a large stake in IndusInd Bank and strength in government bank stocks may support the market. Meanwhile, the rupee fell against the US dollar.",
+ "title": "Indian Market News Brief — 20 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-20T13:08:19.249288+05:30",
+ "window_start": "2026-12-19T15:00:00+05:30",
+ "cutoff": "2026-12-20T07:30:00+05:30",
+ "quick_read": "More local savers joining the market and dividend talks by state firms may offer steady support to share prices. High returns near 5 percent on safe US government bonds and lower sales forecasts by global chip makers may hurt sentiment. The Nifty remains stuck in a tight band as buyers and sellers wait for clear signs before making big moves.",
  "stories": [
   {
-   "headline": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
-   "time": "2026-12-18T23:17:33+05:30",
+   "headline": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
+   "time": "2026-12-19T16:06:33+05:30",
    "factors": [
-    "Banking and liquidity",
-    "Regulation",
-    "Corporate events"
+    "US monetary policy",
+    "Global markets"
    ],
    "factor_ids": [
-    13,
-    17,
-    31
+    2,
+    1
    ],
-   "summary": "The Reserve Bank of India approved Kotak Mahindra Bank's plan to buy up to a 9.99% stake in IndusInd Bank.\nKotak must complete the purchase within one year.\nIf Kotak's shareholding falls below 5%, it will need fresh central bank approval to raise it back up.\nThe approval covers both paid-up share capital and voting rights.",
+   "summary": "Jefferies warned that the US central bank may keep interest rates high in 2027.\nThe US Federal Reserve may focus on stubborn price rise instead of supporting falling stocks.\nHigher borrowing costs in the US and large national debt could prevent quick rate reductions.\nThis warning cautions investors against expecting prompt help from the US central bank.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
+   "impact": "May hurt Nifty: High interest rates in the US can pull foreign money away from Indian shares into safe US assets.",
+   "lean": "down",
    "sectors": [
-    "Banks"
+    "All"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+     "url": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html"
     }
    ]
   },
   {
-   "headline": "India bonds end week flat as oil spike spooks bulls",
-   "time": "2026-12-18T18:21:28+05:30",
+   "headline": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
+   "time": "2026-12-19T15:02:09+05:30",
    "factors": [
-    "Crude oil",
-    "Inflation and consumption",
-    "Indian bond market"
+    "Global bond yields",
+    "US dollar"
    ],
    "factor_ids": [
-    8,
-    11,
-    14
+    3,
+    4
    ],
-   "summary": "Brent crude oil prices rose 4.9% due to attacks on ships in the Middle East.\nIndia's retail inflation reached 6.17% in November, staying above the central bank's target band.\nCommercial banks faced a cash deficit of over 3 trillion rupees, prompting ongoing central bank funding auctions.\nIndian government bond prices lost their early gains as rising oil prices renewed inflation concerns.",
+   "summary": "Safe US government bonds are now offering returns of nearly 5 percent.\nA stronger US dollar and high bond returns are pulling money toward safe investments.\nDigital assets like Bitcoin are seeing falling prices and lower demand from big institutions.\nInvestors are shifting money toward income-paying debt rather than risky assets.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Rising crude oil prices and high inflation could increase costs for Indian companies and reduce consumer spending.",
+   "impact": "May hurt Nifty: Attractive 5 percent returns on safe US government debt can encourage foreign investors to pull funds from Indian stocks.",
    "lean": "down",
    "sectors": [
-    "Oil & Gas",
-    "Consumer Goods",
-    "Bonds"
+    "All"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms"
+     "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms"
     }
    ]
   },
   {
-   "headline": "Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%; here's why",
-   "time": "2026-12-18T15:01:16+05:30",
+   "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
+   "time": "2026-12-19T15:17:47+05:30",
    "factors": [
-    "Government policy",
+    "Technical trends",
+    "Price and volume"
+   ],
+   "factor_ids": [
+    24,
+    27
+   ],
+   "summary": "The Nifty index fell 0.75 percent over the week.\nIt stayed within a trading zone between 25,000 and 26,100 points.\nFinancial services, computer software, and state-owned banks showed better strength than other sectors.\nChart patterns show market steadiness without a clear move above or below this zone.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Staying inside a narrow trading band shows that neither buyers nor sellers are in full control.",
+   "lean": "unclear",
+   "sectors": [
+    "Banks",
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
+    }
+   ]
+  },
+  {
+   "headline": "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility",
+   "time": "2026-12-19T16:28:38+05:30",
+   "factors": [
+    "Global markets",
     "Corporate earnings"
    ],
    "factor_ids": [
-    15,
+    1,
     20
    ],
-   "summary": "Share prices of Waaree Energies, Premier, and Emmvee Photovoltaic dropped up to 12% in a single day.\nReports indicated that the government portal for the PM Surya Ghar solar scheme stopped accepting new applications.\nWaaree Energies stock fell 8.36% and reached a new 52-week low price.\nSolar companies are also facing challenges from high module supply and falling domestic panel prices.",
+   "summary": "US computer chip company Micron Technology reported sales of 63.61 billion dollars.\nThe company made an adjusted profit of 39.93 dollars per share.\nHowever, it gave a weaker forecast for future sales.\nIts shares dropped 6.22 percent after the cautious outlook.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Renewable energy and solar equipment makers may see lower profits if government scheme sign-ups remain paused.",
+   "impact": "May hurt Nifty: Lower sales forecasts from major foreign tech firms could make investors hesitant about Indian software and technology stocks.",
    "lean": "down",
    "sectors": [
-    "Renewable Energy",
-    "Capital Goods"
+    "Information Technology"
    ],
-   "unverified_figures": [
-    "52",
-    "8.36"
-   ],
+   "unverified_figures": [],
    "sources": [
     {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/news/premier-waaree-energies-emmvee-photovoltaic-tank-up-to-12-here-s-why-126121800554_1.html"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
     }
    ]
   },
   {
-   "headline": "BSE shares surge over 9% as brokerages raise targets after fee hike",
-   "time": "2026-12-18T20:25:50+05:30",
+   "headline": "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
+   "time": "2026-12-19T16:44:35+05:30",
+   "factors": [
+    "Corporate events",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    31,
+    20
+   ],
+   "summary": "Patanjali Foods has put its 965-crore rupee share buyback offer on hold.\nThe company board will reconsider the terms of the planned buyback.\nThe company's share price fell around 44 percent during 2026.\nManagement cited sharp price swings and spending rules as reasons to pause the offer.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Cancelling the share repurchase plan could disappoint shareholders who were expecting cash returns from the company.",
+   "lean": "down",
+   "sectors": [
+    "FMCG"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html"
+    }
+   ]
+  },
+  {
+   "headline": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
+   "time": "2026-12-19T15:08:14+05:30",
    "factors": [
     "Corporate earnings",
-    "Market structure"
+    "Corporate events"
    ],
    "factor_ids": [
     20,
-    30
+    31
    ],
-   "summary": "BSE shares jumped more than 9% in a single trading session.\nBrokerage firms raised their profit and earnings estimates for the stock exchange.\nThis move followed BSE's decision to align its options trading fees with the National Stock Exchange.",
-   "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "May help Nifty: Stock exchange shares may stay supported as higher options fee income boosts overall corporate earnings.",
+   "summary": "Indian Oil Corporation announced its board will meet next week to consider an interim dividend.\nThe company will also fix the record date to decide which shareholders receive the payout.\nOver the past year, the company paid 3.25 rupees per share in dividends.\nThat past payout was equal to a 2.24 percent annual return at the stated share price.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Steady dividend cash payouts from large government companies can attract steady buyers to oil shares.",
+   "lean": "up",
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html"
+    }
+   ]
+  },
+  {
+   "headline": "NSE investor base crosses 14 crore as one crore join in eight months",
+   "time": "2026-12-19T20:55:30+05:30",
+   "factors": [
+    "Domestic investment",
+    "Investor psychology"
+   ],
+   "factor_ids": [
+    19,
+    36
+   ],
+   "summary": "The total number of registered investors on the National Stock Exchange crossed 14 crore.\nAbout one crore new investors registered in the last eight months.\nParticipation is expanding into smaller cities across India.\nYoung people under the age of 30 make up 37.6 percent of the total investor group.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: A larger pool of everyday Indian savers investing in shares can provide steady buying support.",
    "lean": "up",
    "sectors": [
     "Financial Services"
@@ -115,233 +184,140 @@
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
-    },
-    {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece"
+     "url": "https://www.thehindubusinessline.com/markets/nse-investor-base-crosses-14-crore-as-one-crore-join-in-eight-months/article71835539.ece"
     }
    ]
   },
   {
-   "headline": "Vedanta Aluminium joins FTSE index; Nuvama sees $320 million inflow",
-   "time": "2026-12-18T16:55:04+05:30",
+   "headline": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
+   "time": "2026-12-19T20:11:42+05:30",
    "factors": [
-    "Foreign investment",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    18,
-    31
-   ],
-   "summary": "Vedanta Aluminium has been added to the FTSE global index.\nMarket research firm Nuvama estimates this inclusion will bring 320 million dollars in foreign fund buying.\nThe addition happens six months after the company was listed separately following a demerger from parent company Vedanta.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Metals & Mining"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/vedanta-aluminium-joins-ftse-index-nuvama-sees-320-million-inflow/article71830898.ece"
-    }
-   ]
-  },
-  {
-   "headline": "PSU banks lead late rally as Nifty ends above 25,700",
-   "time": "2026-12-18T18:36:07+05:30",
-   "factors": [
-    "Banking and liquidity",
     "Heavyweight stocks",
-    "Sector rotation"
+    "Corporate earnings"
    ],
    "factor_ids": [
-    13,
     21,
-    23
+    20
    ],
-   "summary": "Government-owned bank shares rose over 2.8% in late trading.\nThe Bank Nifty index gained 0.52% to close near the 63,900 level.\nThe benchmark Nifty 50 index also ended higher, closing above 25,700 points.",
+   "summary": "Tech Mahindra passed Wipro in total market value.\nTech Mahindra ended with a market value of 1.88 lakh crore rupees.\nWipro ended with a market value of 1.85 lakh crore rupees.\nTech Mahindra shares have performed better than Wipro shares over the past year.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Strong buying in public sector banks could boost the broader financial sector and main stock market indices.",
-   "lean": "up",
+   "impact": "Little effect on Nifty: A small shift in size between two software giants changes their index share slightly but does not move the broader market.",
+   "lean": "little",
    "sectors": [
-    "Banks"
-   ],
-   "unverified_figures": [
-    "50"
-   ],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/psu-banks-lead-late-rally-as-nifty-ends-above-25700/article71830767.ece"
-    }
-   ]
-  },
-  {
-   "headline": "Celebrity endorsements in financial ads to require prior approval under Sebi's common code",
-   "time": "2026-12-18T19:56:55+05:30",
-   "factors": [
-    "Regulation",
-    "Market structure"
-   ],
-   "factor_ids": [
-    17,
-    30
-   ],
-   "summary": "Market regulator SEBI released a common rulebook for financial advertisements.\nRegulated firms must get prior approval before using celebrities in promotional campaigns.\nCelebrities must clearly state that they are promoting a brand rather than offering direct investment advice.\nAdvertisements must display standard risk warnings and visible text disclaimers.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Stricter promotional rules could slow down marketing for investment products but offer better protection to retail buyers.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services"
+    "Information Technology"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
     }
    ]
   },
   {
-   "headline": "Aditya Birla Real Estate partners with Shipra Group to build Rs 5,300 cr housing project in Noida",
-   "time": "2026-12-18T20:32:20+05:30",
+   "headline": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
+   "time": null,
    "factors": [
-    "Corporate earnings",
-    "Corporate events"
+    "Government policy",
+    "Geopolitics and trade"
    ],
    "factor_ids": [
-    20,
-    31
+    15,
+    6
    ],
-   "summary": "Birla Estates partnered with Shipra Group to develop a residential project in Noida Sector 43.\nThe project covers 10.17 acres with 2.2 million square feet of saleable area.\nThe estimated revenue potential from this housing project is 5,300 crore rupees.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Real estate companies expanding their housing project pipeline may see improved long-term earnings visibility.",
-   "lean": "up",
-   "sectors": [
-    "Realty"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms"
-    }
-   ]
-  },
-  {
-   "headline": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
-   "time": "2026-12-18T19:05:00+05:30",
-   "factors": [
-    "RBI monetary policy",
-    "Banking and liquidity"
-   ],
-   "factor_ids": [
-    12,
-    13
-   ],
-   "summary": "The Reserve Bank of India announced a 28-day auction to lend 1,00,000 crore rupees to commercial banks.\nThe auction is scheduled for December 21, 2026.\nThis short-term loan money will be returned by banks on January 18, 2027.",
+   "summary": "This item has only an official headline from the government press office.\nThe government is stepping up efforts to increase export loans.\nThe purpose is to encourage faster growth in outbound trade.\nThe release did not share detailed numbers or specific loan targets.",
    "confirmation": "Official source",
-   "impact": "May help Nifty: Short-term money supplied by the central bank helps commercial banks fulfill daily funding requirements with ease.",
+   "impact": "May help Nifty: Better access to cheaper loans could help export-focused companies increase their sales abroad.",
    "lean": "up",
    "sectors": [
-    "Banks"
+    "All"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890"
     }
    ]
   },
   {
-   "headline": "Rupee falls 8 paise to close at 92.35 against US dollar",
-   "time": "2026-12-18T16:21:01+05:30",
+   "headline": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
+   "time": "2026-12-19T19:02:15+05:30",
    "factors": [
-    "US dollar",
-    "Rupee"
+    "Event calendar"
    ],
    "factor_ids": [
-    4,
-    7
+    35
    ],
-   "summary": "The Indian rupee fell by 8 paise to end at 92.35 against the US dollar.\nDuring the trading day, the currency touched a high of 92.15 and a low of 92.49.\nThe decline occurred alongside a general rise in the US dollar index.",
+   "summary": "Indian stock exchanges will be closed on Friday, December 25, 2026.\nThe trading holiday is on account of Christmas Day.\nTrading in shares, stock futures, and currencies will remain shut for the day.\nThe commodity exchange MCX will also remain closed for all trading sessions.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: A weaker domestic currency increases import costs for Indian companies, which can lower corporate profit margins.",
-   "lean": "down",
+   "impact": "Little effect on Nifty: A planned public holiday only cuts the number of trading days in the week and slows daily trade volume.",
+   "lean": "little",
    "sectors": [
-    "Forex",
-    "Imports"
+    "All"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830764.ece"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "none",
-  "2": "none",
-  "3": "none",
+  "1": "found",
+  "2": "found",
+  "3": "found",
   "4": "found",
   "5": "unverified",
-  "6": "unverified",
-  "7": "found",
-  "8": "found",
+  "6": "found",
+  "7": "none",
+  "8": "none",
   "9": "unverified",
   "10": "none",
-  "11": "found",
-  "12": "found",
-  "13": "found",
-  "14": "found",
+  "11": "none",
+  "12": "none",
+  "13": "none",
+  "14": "none",
   "15": "found",
   "16": "none",
-  "17": "found",
-  "18": "found",
-  "19": "none",
+  "17": "none",
+  "18": "none",
+  "19": "found",
   "20": "found",
   "21": "found",
   "22": "none",
-  "23": "found",
-  "24": "unverified",
+  "23": "none",
+  "24": "found",
   "25": "unverified",
   "26": "unverified",
-  "27": "unverified",
+  "27": "found",
   "28": "unverified",
   "29": "unverified",
-  "30": "found",
+  "30": "unverified",
   "31": "found",
   "32": "none",
   "33": "unverified",
   "34": "unverified",
-  "35": "unverified",
-  "36": "none"
+  "35": "found",
+  "36": "found"
  },
  "gaps": [
   "SEBI: 30 items skipped because no publish time was given",
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
-  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stak",
-  "Removed AI text with trading language: Vedanta Aluminium joins FTSE index; Nuvama sees $320 million",
-  "Check figures 52, 8.36 (not found in the source text we read): Premier, Waaree Energies, Emmvee Photovoltaic tank up to 12%",
-  "Check figures 50 (not found in the source text we read): PSU banks lead late rally as Nifty ends above 25,700"
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar."
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 6,
+   "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-18T19:05:00+05:30"
+   "newest": "2026-12-19T17:25:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
@@ -354,7 +330,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 15,
+   "in_window": 0,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -378,34 +354,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 8,
+   "in_window": 3,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-19T12:24:04+05:30"
+   "newest": "2026-12-20T11:28:53+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 26,
+   "in_window": 15,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-19T11:53:15+05:30"
+   "newest": "2026-12-20T11:22:28+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 5,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-19T09:06:54+05:30"
+   "newest": "2026-12-20T12:00:40+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 18,
+   "in_window": 8,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-19T12:03:09+05:30"
+   "newest": "2026-12-20T12:01:19+05:30"
   }
  }
 }

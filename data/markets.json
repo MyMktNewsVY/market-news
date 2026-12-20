@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:02:31.150940+05:30",
+ "updated": "2026-12-20T13:09:23.480224+05:30",
  "source": "Yahoo Finance daily data (free, unofficial, may be delayed)",
  "groups": [
   {
@@ -70,7 +70,7 @@
      "symbol": "INR=X",
      "ok": true,
      "last": 92.31,
-     "date": "2026-12-19",
+     "date": "2026-12-20",
      "d1": 0.02,
      "d5": -0.08,
      "unit": "%",
@@ -584,16 +584,16 @@
      "name": "US dollar index",
      "symbol": "DX-Y.NYB",
      "ok": true,
-     "last": 106.29,
-     "date": "2026-12-18",
-     "d1": 0.23,
-     "d5": 0.74,
+     "last": 106.05,
+     "date": "2026-12-17",
+     "d1": -0.53,
+     "d5": 0.36,
      "unit": "%",
      "sessions": 5,
      "trend": "little changed",
      "live": false,
      "asof": null,
-     "prev_date": "2026-12-17"
+     "prev_date": "2026-12-16"
     },
     {
      "name": "US 10-year yield",
