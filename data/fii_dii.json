@@ -1,27 +1,18 @@
 {
  "reported": [
   {
-   "who": "FII",
-   "direction": "bought",
-   "amount": 84291.0,
-   "headline": "FPIs pour record ₹84K cr in 1st half of Nov; financials, auto rake in most",
-   "outlet": "Business Standard Markets",
-   "url": "https://www.business-standard.com/markets/news/fpis-pour-record-84k-cr-in-1st-half-of-nov-financials-auto-rake-in-most-126111901252_1.html",
-   "published": "2026-11-19T20:19:33+05:30"
-  },
-  {
-   "who": "FII",
-   "direction": "bought",
-   "amount": 45960.0,
-   "headline": "FPIs buy ₹45,960 crore in a week, surpassing October’s total equity outflows",
+   "who": "DII",
+   "direction": "sold",
+   "amount": 890.0,
+   "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
    "outlet": "BusinessLine Markets",
-   "url": "https://www.thehindubusinessline.com/markets/fpis-buy-45960-crore-in-a-week-surpassing-octobers-total-equity-outflows/article71719365.ece",
-   "published": "2026-11-19T15:19:11+05:30"
+   "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece",
+   "published": "2026-12-20T15:20:22+05:30"
   }
  ],
  "status": "not_verified",
  "source": "NSE provisional cash market (Rs crore)",
- "updated": "2026-12-20T13:09:19.249116+05:30",
+ "updated": "2026-12-21T08:29:57.607785+05:30",
  "latest": null,
  "history": [],
  "note": "NSE data could not be retrieved this run (HTTP Error 403: Forbidden)."

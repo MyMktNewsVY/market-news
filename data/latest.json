@@ -1,182 +1,53 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 20 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-20T13:08:19.249288+05:30",
- "window_start": "2026-12-19T15:00:00+05:30",
- "cutoff": "2026-12-20T07:30:00+05:30",
- "quick_read": "More local savers joining the market and dividend talks by state firms may offer steady support to share prices. High returns near 5 percent on safe US government bonds and lower sales forecasts by global chip makers may hurt sentiment. The Nifty remains stuck in a tight band as buyers and sellers wait for clear signs before making big moves.",
+ "title": "Indian Market News Brief — 21 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-21T08:25:42.033254+05:30",
+ "window_start": "2026-12-20T15:00:00+05:30",
+ "cutoff": "2026-12-21T07:30:00+05:30",
+ "quick_read": "Strong buying by foreign investors and growing domestic mutual fund savings may support the market. High crude oil prices and plans for higher US interest rates could create pressure. Proposed regulator changes to make foreign investing easier present an evolving situation.",
  "stories": [
   {
-   "headline": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
-   "time": "2026-12-19T16:06:33+05:30",
+   "headline": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
+   "time": "2026-12-20T23:54:55+05:30",
    "factors": [
-    "US monetary policy",
-    "Global markets"
+    "Regulation",
+    "Foreign investment"
    ],
    "factor_ids": [
-    2,
-    1
+    17,
+    18
    ],
-   "summary": "Jefferies warned that the US central bank may keep interest rates high in 2027.\nThe US Federal Reserve may focus on stubborn price rise instead of supporting falling stocks.\nHigher borrowing costs in the US and large national debt could prevent quick rate reductions.\nThis warning cautions investors against expecting prompt help from the US central bank.",
+   "summary": "The Indian stock market regulator SEBI will meet on December 22 to discuss rules. It plans to consider removing extra reporting rules for foreign investors. It may also halve the entry size for small business share sales to Rs 1 lakh. The regulator will also check how companies use money raised from share sales.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: High interest rates in the US can pull foreign money away from Indian shares into safe US assets.",
-   "lean": "down",
-   "sectors": [
-    "All"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html"
-    }
-   ]
-  },
-  {
-   "headline": "Bitcoin’s world of peril deepens as safe bonds offer nearly 5%",
-   "time": "2026-12-19T15:02:09+05:30",
-   "factors": [
-    "Global bond yields",
-    "US dollar"
-   ],
-   "factor_ids": [
-    3,
-    4
-   ],
-   "summary": "Safe US government bonds are now offering returns of nearly 5 percent.\nA stronger US dollar and high bond returns are pulling money toward safe investments.\nDigital assets like Bitcoin are seeing falling prices and lower demand from big institutions.\nInvestors are shifting money toward income-paying debt rather than risky assets.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Attractive 5 percent returns on safe US government debt can encourage foreign investors to pull funds from Indian stocks.",
-   "lean": "down",
-   "sectors": [
-    "All"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Nifty stuck in 25,000-26,100 range; consolidation may likely continue",
-   "time": "2026-12-19T15:17:47+05:30",
-   "factors": [
-    "Technical trends",
-    "Price and volume"
-   ],
-   "factor_ids": [
-    24,
-    27
-   ],
-   "summary": "The Nifty index fell 0.75 percent over the week.\nIt stayed within a trading zone between 25,000 and 26,100 points.\nFinancial services, computer software, and state-owned banks showed better strength than other sectors.\nChart patterns show market steadiness without a clear move above or below this zone.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Staying inside a narrow trading band shows that neither buyers nor sellers are in full control.",
-   "lean": "unclear",
-   "sectors": [
-    "Banks",
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms"
-    }
-   ]
-  },
-  {
-   "headline": "US stock market: Micron Technology dividend explained - Check amount, record date, payment date, eligibility",
-   "time": "2026-12-19T16:28:38+05:30",
-   "factors": [
-    "Global markets",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    1,
-    20
-   ],
-   "summary": "US computer chip company Micron Technology reported sales of 63.61 billion dollars.\nThe company made an adjusted profit of 39.93 dollars per share.\nHowever, it gave a weaker forecast for future sales.\nIts shares dropped 6.22 percent after the cautious outlook.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Lower sales forecasts from major foreign tech firms could make investors hesitant about Indian software and technology stocks.",
-   "lean": "down",
-   "sectors": [
-    "Information Technology"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-micron-technology-dividend-explained-check-amount-record-date-payment-date-eligibility-11797675030407.html"
-    }
-   ]
-  },
-  {
-   "headline": "Patanjali Foods buyback shock: ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
-   "time": "2026-12-19T16:44:35+05:30",
-   "factors": [
-    "Corporate events",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    31,
-    20
-   ],
-   "summary": "Patanjali Foods has put its 965-crore rupee share buyback offer on hold.\nThe company board will reconsider the terms of the planned buyback.\nThe company's share price fell around 44 percent during 2026.\nManagement cited sharp price swings and spending rules as reasons to pause the offer.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Cancelling the share repurchase plan could disappoint shareholders who were expecting cash returns from the company.",
-   "lean": "down",
-   "sectors": [
-    "FMCG"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-buyback-shock-rs-965-crore-share-repurchase-put-on-hold-what-went-wrong-stock-down-42-in-2026-ytd-11797676832844.html"
-    }
-   ]
-  },
-  {
-   "headline": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
-   "time": "2026-12-19T15:08:14+05:30",
-   "factors": [
-    "Corporate earnings",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    20,
-    31
-   ],
-   "summary": "Indian Oil Corporation announced its board will meet next week to consider an interim dividend.\nThe company will also fix the record date to decide which shareholders receive the payout.\nOver the past year, the company paid 3.25 rupees per share in dividends.\nThat past payout was equal to a 2.24 percent annual return at the stated share price.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Steady dividend cash payouts from large government companies can attract steady buyers to oil shares.",
+   "impact": "May help Nifty: Simpler reporting rules could make it easier for foreign investors to put money into Indian stock markets.",
    "lean": "up",
    "sectors": [
-    "Oil & Gas"
+    "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html"
+     "url": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html"
     }
    ]
   },
   {
-   "headline": "NSE investor base crosses 14 crore as one crore join in eight months",
-   "time": "2026-12-19T20:55:30+05:30",
+   "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
+   "time": "2026-12-20T15:20:22+05:30",
    "factors": [
+    "Foreign investment",
     "Domestic investment",
-    "Investor psychology"
+    "Crude oil"
    ],
    "factor_ids": [
+    18,
     19,
-    36
+    8
    ],
-   "summary": "The total number of registered investors on the National Stock Exchange crossed 14 crore.\nAbout one crore new investors registered in the last eight months.\nParticipation is expanding into smaller cities across India.\nYoung people under the age of 30 make up 37.6 percent of the total investor group.",
+   "summary": "Foreign portfolio investors bought shares worth Rs 10,393 crore net during the past week. Domestic institutional investors sold shares worth Rs 890 crore net in the same period. Analysts expect crude oil prices and US economic data to guide markets ahead.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: A larger pool of everyday Indian savers investing in shares can provide steady buying support.",
+   "impact": "May help Nifty: Strong buying by foreign investors shows good interest in Indian stock markets.",
    "lean": "up",
    "sectors": [
     "Financial Services"
@@ -185,115 +56,231 @@
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/nse-investor-base-crosses-14-crore-as-one-crore-join-in-eight-months/article71835539.ece"
+     "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece"
     }
    ]
   },
   {
-   "headline": "Tech Mahindra beats Wipro market capitalisation, but IT stock wins on returns, revenue and profit? Check comparison",
-   "time": "2026-12-19T20:11:42+05:30",
+   "headline": "West Asia tensions, US inventory data to keep crude oil volatile next week: Analysts",
+   "time": "2026-12-20T17:53:56+05:30",
    "factors": [
-    "Heavyweight stocks",
+    "Crude oil",
+    "Inflation and consumption",
+    "Rupee"
+   ],
+   "factor_ids": [
+    8,
+    11,
+    7
+   ],
+   "summary": "Crude oil prices are expected to remain high in the range of $88 to $95 per barrel due to Middle East conflicts. High oil prices above $90 can increase general living costs in India. Rising oil import costs could also put pressure on the Indian rupee.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Costlier crude oil increases fuel expenses for Indian businesses and weakens the country's currency.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Automobiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/west-asia-tensions-us-inventory-data-to-keep-crude-oil-volatile-next-week-analysts/article71837909.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Mutual funds add ₹8.65 trn in 2026, eye ₹100 trn in assets next year",
+   "time": "2026-12-20T15:38:51+05:30",
+   "factors": [
+    "Domestic investment",
+    "Inflation and consumption"
+   ],
+   "factor_ids": [
+    19,
+    11
+   ],
+   "summary": "Mutual funds in India added Rs 8.65 trillion to their asset base during the year 2026. Total assets managed by mutual funds reached a record Rs 88.88 trillion in November. Small monthly savings by regular investors provided continuous money into funds.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Regular monthly investments by everyday citizens provide strong financial support to the share market.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
+   "time": "2026-12-20T18:08:14+05:30",
+   "factors": [
+    "Corporate events",
+    "Government policy"
+   ],
+   "factor_ids": [
+    31,
+    15
+   ],
+   "summary": "Maharashtra state power supply company MSEDCL plans to launch a Rs 10,000 crore public share offer in March. The company plans to use Rs 9,500 crore from the share sale to clear its debts. This decision follows changes in its agricultural power supply division.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Large new share sales can pull money out of the overall market, but reducing debt is good for the power company.",
+   "lean": "unclear",
+   "sectors": [
+    "Utilities",
+    "Power"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "Gold rush has cooled, and lenders have a growth problem coming up",
+   "time": "2026-12-21T06:30:56+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    13,
+    9
+   ],
+   "summary": "Falling gold prices are creating business troubles for gold-loan financing companies in India. Lower gold values slow down new loan growth and increase defaults by borrowers. Lenders with high loan amounts against gold face higher risks of auction losses.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Finance companies lending against gold may face lower earnings and rising bad loans.",
+   "lean": "down",
+   "sectors": [
+    "Financial Services",
+    "Banks"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html"
+    }
+   ]
+  },
+  {
+   "headline": "Patanjali Foods shares in focus after buyback setback - Why ₹965-crore share repurchase hit roadblock? What's next?",
+   "time": "2026-12-20T17:25:43+05:30",
+   "factors": [
+    "Corporate events",
     "Corporate earnings"
    ],
    "factor_ids": [
-    21,
+    31,
     20
    ],
-   "summary": "Tech Mahindra passed Wipro in total market value.\nTech Mahindra ended with a market value of 1.88 lakh crore rupees.\nWipro ended with a market value of 1.85 lakh crore rupees.\nTech Mahindra shares have performed better than Wipro shares over the past year.",
+   "summary": "Patanjali Foods has put its Rs 965 crore share buyback plan on hold. The company stated that a sudden fall in its share price meant the old buyback price was no longer useful. It decided that continuing the buyback right now is not in the best interest of shareholders.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: A small shift in size between two software giants changes their index share slightly but does not move the broader market.",
-   "lean": "little",
+   "impact": "May hurt Nifty: Cancelling a planned share buyback hurts investor trust in the company's stock.",
+   "lean": "down",
    "sectors": [
-    "Information Technology"
+    "Consumer Goods"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/tech-mahindra-beats-wipro-market-capitalisation-but-it-stock-wins-on-returns-revenue-and-profit-check-comparison-11797683875380.html"
+     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-after-buyback-setback-why-rs-965-crore-share-repurchase-hit-roadblock-whats-next-11797767557758.html"
     }
    ]
   },
   {
-   "headline": "निर्यात ऋण को सुदृढ़ करने और निर्यात वृद्धि को बढ़ावा देने के लिए सरकार ने प्रयास तेज किए",
-   "time": null,
+   "headline": "Pernod Ricard India confidentially files draft papers for proposed IPO",
+   "time": "2026-12-21T06:16:59+05:30",
    "factors": [
-    "Government policy",
-    "Geopolitics and trade"
+    "Corporate events",
+    "Foreign investment"
    ],
    "factor_ids": [
-    15,
-    6
+    31,
+    18
    ],
-   "summary": "This item has only an official headline from the government press office.\nThe government is stepping up efforts to increase export loans.\nThe purpose is to encourage faster growth in outbound trade.\nThe release did not share detailed numbers or specific loan targets.",
-   "confirmation": "Official source",
-   "impact": "May help Nifty: Better access to cheaper loans could help export-focused companies increase their sales abroad.",
+   "summary": "Patanjali Pernod Ricard India has confidentially submitted preliminary documents for a public share offer in India. Foreign companies are showing high interest in listing their local units on Indian stock exchanges. The market for new company listings continues to show strong activity.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "May help Nifty: New share listings by well-known foreign companies bring more quality options for investors.",
    "lean": "up",
    "sectors": [
-    "All"
+    "Consumer Goods"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2351890"
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/pernod-ricard-india-confidentially-files-draft-papers-for-proposed-ipo/article71839936.ece"
+    },
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
     }
    ]
   },
   {
-   "headline": "Stock market holiday next week: Nifty, Sensex to remain closed on Christmas Day, Dec 25 – Check MCX holiday schedule",
-   "time": "2026-12-19T19:02:15+05:30",
+   "headline": "Inflation cools, but Fed’s rate hikes on track",
+   "time": "2026-12-21T06:53:52+05:30",
    "factors": [
-    "Event calendar"
+    "US monetary policy",
+    "Inflation and consumption"
    ],
    "factor_ids": [
-    35
+    2,
+    11
    ],
-   "summary": "Indian stock exchanges will be closed on Friday, December 25, 2026.\nThe trading holiday is on account of Christmas Day.\nTrading in shares, stock futures, and currencies will remain shut for the day.\nThe commodity exchange MCX will also remain closed for all trading sessions.",
+   "summary": "Core consumer inflation in the US stayed above the target of 2 percent. US economic analysts forecast that prices will keep rising slowly. Central bank officials in the US expect two or three interest rate hikes in the year 2027.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: A planned public holiday only cuts the number of trading days in the week and slows daily trade volume.",
-   "lean": "little",
+   "impact": "May hurt Nifty: Higher interest rates in America make US investments attractive and can slow down money flowing to India.",
+   "lean": "down",
    "sectors": [
-    "All"
+    "Information Technology",
+    "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/stock-market-holiday-next-week-nifty-sensex-to-remain-closed-on-christmas-day-dec-25-check-mcx-holiday-schedule-11797686760609.html"
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "found",
+  "1": "none",
   "2": "found",
-  "3": "found",
-  "4": "found",
+  "3": "none",
+  "4": "none",
   "5": "unverified",
-  "6": "found",
-  "7": "none",
-  "8": "none",
-  "9": "unverified",
+  "6": "unverified",
+  "7": "found",
+  "8": "found",
+  "9": "found",
   "10": "none",
-  "11": "none",
+  "11": "found",
   "12": "none",
-  "13": "none",
+  "13": "found",
   "14": "none",
   "15": "found",
   "16": "none",
-  "17": "none",
-  "18": "none",
+  "17": "found",
+  "18": "found",
   "19": "found",
   "20": "found",
-  "21": "found",
+  "21": "none",
   "22": "none",
   "23": "none",
-  "24": "found",
+  "24": "unverified",
   "25": "unverified",
   "26": "unverified",
-  "27": "found",
+  "27": "unverified",
   "28": "unverified",
   "29": "unverified",
   "30": "unverified",
@@ -301,8 +288,8 @@
   "32": "none",
   "33": "unverified",
   "34": "unverified",
-  "35": "found",
-  "36": "found"
+  "35": "unverified",
+  "36": "none"
  },
  "gaps": [
   "SEBI: 30 items skipped because no publish time was given",
@@ -314,7 +301,7 @@
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 1,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-19T17:25:00+05:30"
@@ -346,7 +333,7 @@
   "PIB (Govt of India)": {
    "ok": true,
    "total": 20,
-   "in_window": 20,
+   "in_window": 11,
    "no_time": 20,
    "fresh": true,
    "newest": null
@@ -354,34 +341,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 3,
+   "in_window": 4,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-20T11:28:53+05:30"
+   "newest": "2026-12-21T07:35:39+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 15,
+   "in_window": 25,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-20T11:22:28+05:30"
+   "newest": "2026-12-21T08:17:38+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 0,
+   "in_window": 3,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-20T12:00:40+05:30"
+   "newest": "2026-12-21T08:05:19+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 8,
+   "in_window": 7,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-20T12:01:19+05:30"
+   "newest": "2026-12-21T07:48:34+05:30"
   }
  }
 }
