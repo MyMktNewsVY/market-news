@@ -1,37 +1,11 @@
 {
  "status": "ok",
  "title": "Indian Market News Brief — 21 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-21T08:25:42.033254+05:30",
+ "generated_at": "2026-12-21T08:45:01.983634+05:30",
  "window_start": "2026-12-20T15:00:00+05:30",
  "cutoff": "2026-12-21T07:30:00+05:30",
- "quick_read": "Strong buying by foreign investors and growing domestic mutual fund savings may support the market. High crude oil prices and plans for higher US interest rates could create pressure. Proposed regulator changes to make foreign investing easier present an evolving situation.",
+ "quick_read": "Strong buying by foreign investors and growing domestic mutual fund savings may support the market. However, crude oil prices rising above $90 per barrel and expectations of higher US interest rates could cause concern. Regulatory changes by SEBI to make foreign investing easier remain an important watch point.",
  "stories": [
-  {
-   "headline": "Sebi to discuss ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
-   "time": "2026-12-20T23:54:55+05:30",
-   "factors": [
-    "Regulation",
-    "Foreign investment"
-   ],
-   "factor_ids": [
-    17,
-    18
-   ],
-   "summary": "The Indian stock market regulator SEBI will meet on December 22 to discuss rules. It plans to consider removing extra reporting rules for foreign investors. It may also halve the entry size for small business share sales to Rs 1 lakh. The regulator will also check how companies use money raised from share sales.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Simpler reporting rules could make it easier for foreign investors to put money into Indian stock markets.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/sebi-to-discuss-rs-1-lakh-sme-ipo-limit-easier-fpi-rules-and-2-other-market-reforms-at-dec-22-board-meet-11797789359047.html"
-    }
-   ]
-  },
   {
    "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
    "time": "2026-12-20T15:20:22+05:30",
@@ -45,14 +19,18 @@
     19,
     8
    ],
-   "summary": "Foreign portfolio investors bought shares worth Rs 10,393 crore net during the past week. Domestic institutional investors sold shares worth Rs 890 crore net in the same period. Analysts expect crude oil prices and US economic data to guide markets ahead.",
+   "summary": "Foreign investors bought net shares worth ₹10,393 crore in the latest week. Domestic financial institutions sold net shares worth ₹890 crore. Crude oil prices and incoming US economic reports remain key focus areas for traders. The Nifty 50 index closed up at 25,728.55 points.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Strong buying by foreign investors shows good interest in Indian stock markets.",
+   "impact": "May help Nifty: Large buying by foreign investors brings fresh cash into the stock market.",
    "lean": "up",
    "sectors": [
-    "Financial Services"
+    "Financial Services",
+    "Oil & Gas"
    ],
-   "unverified_figures": [],
+   "unverified_figures": [
+    "25728.55",
+    "50"
+   ],
    "sources": [
     {
      "name": "BusinessLine Markets",
@@ -66,26 +44,59 @@
    "factors": [
     "Crude oil",
     "Inflation and consumption",
-    "Rupee"
+    "Geopolitics and trade"
    ],
    "factor_ids": [
     8,
     11,
-    7
+    6
    ],
-   "summary": "Crude oil prices are expected to remain high in the range of $88 to $95 per barrel due to Middle East conflicts. High oil prices above $90 can increase general living costs in India. Rising oil import costs could also put pressure on the Indian rupee.",
+   "summary": "Crude oil prices rose above $90 per barrel due to tensions in the Middle East. Analysts expect Brent oil to trade between $88 and $95 per barrel. Sustained high oil prices could increase inflation and weaken the Indian rupee.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Costlier crude oil increases fuel expenses for Indian businesses and weakens the country's currency.",
+   "impact": "May hurt Nifty: Costlier oil increases expenses for Indian companies and makes fuel more expensive for consumers.",
    "lean": "down",
    "sectors": [
     "Oil & Gas",
-    "Automobiles"
+    "Automobiles",
+    "Paints",
+    "Aviation"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
      "url": "https://www.thehindubusinessline.com/markets/commodities/west-asia-tensions-us-inventory-data-to-keep-crude-oil-volatile-next-week-analysts/article71837909.ece"
+    }
+   ]
+  },
+  {
+   "headline": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
+   "time": "2026-12-20T20:50:57+05:30",
+   "factors": [
+    "Regulation",
+    "Foreign investment",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    18,
+    30
+   ],
+   "summary": "Market regulator SEBI plans to meet on December 22 to consider new rules. The regulator may remove extra disclosure rules for foreign investors. It is also considering cutting the minimum entry amount for small company public listings to ₹1 lakh.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Simpler rules for foreign investors could attract more international money into Indian markets.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services",
+    "Capital Markets"
+   ],
+   "unverified_figures": [
+    "22"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece"
     }
    ]
   },
@@ -100,45 +111,19 @@
     19,
     11
    ],
-   "summary": "Mutual funds in India added Rs 8.65 trillion to their asset base during the year 2026. Total assets managed by mutual funds reached a record Rs 88.88 trillion in November. Small monthly savings by regular investors provided continuous money into funds.",
+   "summary": "Indian mutual fund investments grew by ₹8.65 trillion in 2026. Total managed assets reached a record ₹88.88 trillion in the first 11 months of the year. The industry aims to reach ₹100 trillion in assets in 2027 through regular monthly investor deposits.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Regular monthly investments by everyday citizens provide strong financial support to the share market.",
+   "impact": "May help Nifty: Continuous monthly savings by local retail investors provide steady support for Indian share prices.",
    "lean": "up",
    "sectors": [
-    "Financial Services"
+    "Financial Services",
+    "Capital Markets"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Business Standard Markets",
      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html"
-    }
-   ]
-  },
-  {
-   "headline": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
-   "time": "2026-12-20T18:08:14+05:30",
-   "factors": [
-    "Corporate events",
-    "Government policy"
-   ],
-   "factor_ids": [
-    31,
-    15
-   ],
-   "summary": "Maharashtra state power supply company MSEDCL plans to launch a Rs 10,000 crore public share offer in March. The company plans to use Rs 9,500 crore from the share sale to clear its debts. This decision follows changes in its agricultural power supply division.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Large new share sales can pull money out of the overall market, but reducing debt is good for the power company.",
-   "lean": "unclear",
-   "sectors": [
-    "Utilities",
-    "Power"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
     }
    ]
   },
@@ -153,75 +138,19 @@
     13,
     9
    ],
-   "summary": "Falling gold prices are creating business troubles for gold-loan financing companies in India. Lower gold values slow down new loan growth and increase defaults by borrowers. Lenders with high loan amounts against gold face higher risks of auction losses.",
+   "summary": "Falling gold prices are causing business problems for companies that give loans against gold. Lenders face slower loan growth, more delayed repayments, and higher losses from defaulted loans. Non-bank finance companies with high loan ratios face the most stress.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Finance companies lending against gold may face lower earnings and rising bad loans.",
+   "impact": "May hurt Nifty: Shares of gold-loan finance companies may suffer if loan defaults and losses rise.",
    "lean": "down",
    "sectors": [
     "Financial Services",
-    "Banks"
+    "Non-Banking Financial Companies"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Mint Markets",
      "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html"
-    }
-   ]
-  },
-  {
-   "headline": "Patanjali Foods shares in focus after buyback setback - Why ₹965-crore share repurchase hit roadblock? What's next?",
-   "time": "2026-12-20T17:25:43+05:30",
-   "factors": [
-    "Corporate events",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    31,
-    20
-   ],
-   "summary": "Patanjali Foods has put its Rs 965 crore share buyback plan on hold. The company stated that a sudden fall in its share price meant the old buyback price was no longer useful. It decided that continuing the buyback right now is not in the best interest of shareholders.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Cancelling a planned share buyback hurts investor trust in the company's stock.",
-   "lean": "down",
-   "sectors": [
-    "Consumer Goods"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/patanjali-foods-shares-in-focus-after-buyback-setback-why-rs-965-crore-share-repurchase-hit-roadblock-whats-next-11797767557758.html"
-    }
-   ]
-  },
-  {
-   "headline": "Pernod Ricard India confidentially files draft papers for proposed IPO",
-   "time": "2026-12-21T06:16:59+05:30",
-   "factors": [
-    "Corporate events",
-    "Foreign investment"
-   ],
-   "factor_ids": [
-    31,
-    18
-   ],
-   "summary": "Patanjali Pernod Ricard India has confidentially submitted preliminary documents for a public share offer in India. Foreign companies are showing high interest in listing their local units on Indian stock exchanges. The market for new company listings continues to show strong activity.",
-   "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "May help Nifty: New share listings by well-known foreign companies bring more quality options for investors.",
-   "lean": "up",
-   "sectors": [
-    "Consumer Goods"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/pernod-ricard-india-confidentially-files-draft-papers-for-proposed-ipo/article71839936.ece"
-    },
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms"
     }
    ]
   },
@@ -236,9 +165,9 @@
     2,
     11
    ],
-   "summary": "Core consumer inflation in the US stayed above the target of 2 percent. US economic analysts forecast that prices will keep rising slowly. Central bank officials in the US expect two or three interest rate hikes in the year 2027.",
+   "summary": "US core inflation is expected to stay above the central bank target of 2 percent. Monthly core prices are expected to rise by 0.2 percent. Most US central bank officials expect two or three interest rate increases in 2027.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Higher interest rates in America make US investments attractive and can slow down money flowing to India.",
+   "impact": "May hurt Nifty: Higher interest rates in the US make US investments more attractive, which can pull money out of Indian shares.",
    "lean": "down",
    "sectors": [
     "Information Technology",
@@ -251,16 +180,70 @@
      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms"
     }
    ]
+  },
+  {
+   "headline": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
+   "time": "2026-12-20T18:08:14+05:30",
+   "factors": [
+    "Corporate events",
+    "Government policy"
+   ],
+   "factor_ids": [
+    31,
+    15
+   ],
+   "summary": "Maharashtra power distribution utility MSEDCL plans a ₹10,000 crore initial public offering (IPO) in March. The power company intends to use up to ₹9,500 crore from the issue proceeds to reduce debt. This follows a reorganization of its agricultural power supply unit.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: A large public offering shows market confidence, but broad stock sales can temporarily absorb available market cash.",
+   "lean": "unclear",
+   "sectors": [
+    "Power",
+    "Utilities"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "Global Market Today: Asian stocks open higher following Wall Street gains",
+   "time": "2026-12-21T06:19:54+05:30",
+   "factors": [
+    "Global markets",
+    "Geopolitics and trade"
+   ],
+   "factor_ids": [
+    1,
+    6
+   ],
+   "summary": "Asian stock markets opened higher following gains in US stock markets. Positive news about artificial intelligence supported market confidence across the region. However, potential US restrictions on technology sales to China and crude oil remaining above $90 remain key concerns.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Gains in global share markets encourage local buying, but high oil prices and global trade disputes create risk.",
+   "lean": "unclear",
+   "sectors": [
+    "Information Technology",
+    "Global Metals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms"
+    }
+   ]
   }
  ],
  "factor_status": {
-  "1": "none",
+  "1": "found",
   "2": "found",
   "3": "none",
   "4": "none",
   "5": "unverified",
-  "6": "unverified",
-  "7": "found",
+  "6": "found",
+  "7": "none",
   "8": "found",
   "9": "found",
   "10": "none",
@@ -273,7 +256,7 @@
   "17": "found",
   "18": "found",
   "19": "found",
-  "20": "found",
+  "20": "none",
   "21": "none",
   "22": "none",
   "23": "none",
@@ -283,7 +266,7 @@
   "27": "unverified",
   "28": "unverified",
   "29": "unverified",
-  "30": "unverified",
+  "30": "found",
   "31": "found",
   "32": "none",
   "33": "unverified",
@@ -294,8 +277,9 @@
  "gaps": [
   "SEBI: 30 items skipped because no publish time was given",
   "PIB (Govt of India): 20 items skipped because no publish time was given",
-  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
-  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar."
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Check figures 25728.55, 50 (not found in the source text we read): Oil, FII trading activity, US GDP, inflation data key market",
+  "Check figures 22 (not found in the source text we read): SEBI board may scrap additional FPI disclosures, halve SME I"
  ],
  "sources_checked": {
   "RBI press releases": {
@@ -333,7 +317,7 @@
   "PIB (Govt of India)": {
    "ok": true,
    "total": 20,
-   "in_window": 11,
+   "in_window": 0,
    "no_time": 20,
    "fresh": true,
    "newest": null

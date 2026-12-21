@@ -1,6 +1,15 @@
 {
  "reported": [
   {
+   "who": "FII",
+   "direction": "bought",
+   "amount": 10393.0,
+   "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
+   "outlet": "BusinessLine Markets",
+   "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece",
+   "published": "2026-12-20T15:20:22+05:30"
+  },
+  {
    "who": "DII",
    "direction": "sold",
    "amount": 890.0,
@@ -12,7 +21,7 @@
  ],
  "status": "not_verified",
  "source": "NSE provisional cash market (Rs crore)",
- "updated": "2026-12-21T08:29:57.607785+05:30",
+ "updated": "2026-12-21T08:48:56.472407+05:30",
  "latest": null,
  "history": [],
  "note": "NSE data could not be retrieved this run (HTTP Error 403: Forbidden)."
