@@ -1,307 +1,334 @@
 {
- "status": "ok",
- "title": "Indian Market News Brief — 21 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-21T08:45:01.983634+05:30",
- "window_start": "2026-12-20T15:00:00+05:30",
- "cutoff": "2026-12-21T07:30:00+05:30",
- "quick_read": "Strong buying by foreign investors and growing domestic mutual fund savings may support the market. However, crude oil prices rising above $90 per barrel and expectations of higher US interest rates could cause concern. Regulatory changes by SEBI to make foreign investing easier remain an important watch point.",
+ "status": "partial",
+ "title": "Indian Market News Brief — 22 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-22T14:00:10.507978+05:30",
+ "window_start": "2026-12-21T15:00:00+05:30",
+ "cutoff": "2026-12-22T07:30:00+05:30",
+ "quick_read": "AI summary not available for this run.",
  "stories": [
   {
-   "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
-   "time": "2026-12-20T15:20:22+05:30",
-   "factors": [
-    "Foreign investment",
-    "Domestic investment",
-    "Crude oil"
-   ],
-   "factor_ids": [
-    18,
-    19,
-    8
-   ],
-   "summary": "Foreign investors bought net shares worth ₹10,393 crore in the latest week. Domestic financial institutions sold net shares worth ₹890 crore. Crude oil prices and incoming US economic reports remain key focus areas for traders. The Nifty 50 index closed up at 25,728.55 points.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Large buying by foreign investors brings fresh cash into the stock market.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services",
-    "Oil & Gas"
-   ],
-   "unverified_figures": [
-    "25728.55",
-    "50"
-   ],
+   "headline": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "time": "2026-12-21T17:40:00+05:30",
+   "factors": [],
+   "factor_ids": [],
+   "summary": "The Reserve Bank of India issued the draft Master Direction - Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 on June 25, 2026 , consolidating extant instructions for undertaking secondary market transactions in Government Securities, seeking feedback from banks, market participants, investors and other interested stakeholders. 2. The feedback receiv",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece"
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230"
+    },
+    {
+     "name": "RBI notifications",
+     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0"
     }
    ]
   },
   {
-   "headline": "West Asia tensions, US inventory data to keep crude oil volatile next week: Analysts",
-   "time": "2026-12-20T17:53:56+05:30",
-   "factors": [
-    "Crude oil",
-    "Inflation and consumption",
-    "Geopolitics and trade"
-   ],
-   "factor_ids": [
-    8,
-    11,
-    6
-   ],
-   "summary": "Crude oil prices rose above $90 per barrel due to tensions in the Middle East. Analysts expect Brent oil to trade between $88 and $95 per barrel. Sustained high oil prices could increase inflation and weaken the Indian rupee.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Costlier oil increases expenses for Indian companies and makes fuel more expensive for consumers.",
-   "lean": "down",
-   "sectors": [
-    "Oil & Gas",
-    "Automobiles",
-    "Paints",
-    "Aviation"
-   ],
-   "unverified_figures": [],
+   "headline": "Auction of Government of India Dated Securities",
+   "time": "2026-12-21T17:55:00+05:30",
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 6.20% GS 2029 Aug 17, 2029 9,000 F.No.4(1)-B(W&M)/2026 dated December 21, 2026 December 24, 2026 (Thursday) December 28, 2026 (Mon",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/west-asia-tensions-us-inventory-data-to-keep-crude-oil-volatile-next-week-analysts/article71837909.ece"
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231"
     }
    ]
   },
   {
-   "headline": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
-   "time": "2026-12-20T20:50:57+05:30",
-   "factors": [
-    "Regulation",
-    "Foreign investment",
-    "Market structure"
-   ],
-   "factor_ids": [
-    17,
-    18,
-    30
-   ],
-   "summary": "Market regulator SEBI plans to meet on December 22 to consider new rules. The regulator may remove extra disclosure rules for foreign investors. It is also considering cutting the minimum entry amount for small company public listings to ₹1 lakh.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Simpler rules for foreign investors could attract more international money into Indian markets.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services",
-    "Capital Markets"
-   ],
-   "unverified_figures": [
-    "22"
-   ],
+   "headline": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
+   "time": "2026-12-21T19:10:00+05:30",
+   "factors": [],
+   "factor_ids": [],
+   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 22, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,25,000 28 09:30 AM to 10:00 AM January 19, 2027 (Tuesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Rele",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece"
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64232"
     }
    ]
   },
   {
-   "headline": "Mutual funds add ₹8.65 trn in 2026, eye ₹100 trn in assets next year",
-   "time": "2026-12-20T15:38:51+05:30",
-   "factors": [
-    "Domestic investment",
-    "Inflation and consumption"
-   ],
-   "factor_ids": [
-    19,
-    11
-   ],
-   "summary": "Indian mutual fund investments grew by ₹8.65 trillion in 2026. Total managed assets reached a record ₹88.88 trillion in the first 11 months of the year. The industry aims to reach ₹100 trillion in assets in 2027 through regular monthly investor deposits.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Continuous monthly savings by local retail investors provide steady support for Indian share prices.",
-   "lean": "up",
-   "sectors": [
-    "Financial Services",
-    "Capital Markets"
-   ],
-   "unverified_figures": [],
+   "headline": "34 th Meeting of the FSDC Sub-Committee",
+   "time": "2026-12-21T19:50:00+05:30",
+   "factors": [],
+   "factor_ids": [],
+   "summary": "A meeting of the Sub-Committee of the Financial Stability and Development Council (FSDC-SC) was held today at the Reserve Bank of India, Mumbai. Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting. The Sub-Committee reviewed major global and domestic macroeconomic trends, financial sector developments, and emerging risks to financial stability. It also assessed progress on i",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-add-8-65-trn-in-2026-eye-100-trn-in-assets-next-year-126122000395_1.html"
+     "name": "RBI press releases",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
     }
    ]
   },
   {
-   "headline": "Gold rush has cooled, and lenders have a growth problem coming up",
-   "time": "2026-12-21T06:30:56+05:30",
-   "factors": [
-    "Banking and liquidity",
-    "Other commodities"
-   ],
-   "factor_ids": [
-    13,
-    9
-   ],
-   "summary": "Falling gold prices are causing business problems for companies that give loans against gold. Lenders face slower loan growth, more delayed repayments, and higher losses from defaulted loans. Non-bank finance companies with high loan ratios face the most stress.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Shares of gold-loan finance companies may suffer if loan defaults and losses rise.",
-   "lean": "down",
-   "sectors": [
-    "Financial Services",
-    "Non-Banking Financial Companies"
-   ],
-   "unverified_figures": [],
+   "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "time": "2026-12-22T02:30:00+05:30",
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/gold-price-volatility-threatens-to-derail-gold-loan-nbfc-growth-11797738804783.html"
+     "name": "US Federal Reserve",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
     }
    ]
   },
   {
-   "headline": "Inflation cools, but Fed’s rate hikes on track",
-   "time": "2026-12-21T06:53:52+05:30",
-   "factors": [
-    "US monetary policy",
-    "Inflation and consumption"
-   ],
-   "factor_ids": [
-    2,
-    11
-   ],
-   "summary": "US core inflation is expected to stay above the central bank target of 2 percent. Monthly core prices are expected to rise by 0.2 percent. Most US central bank officials expect two or three interest rate increases in 2027.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Higher interest rates in the US make US investments more attractive, which can pull money out of Indian shares.",
-   "lean": "down",
-   "sectors": [
-    "Information Technology",
-    "Financial Services"
-   ],
-   "unverified_figures": [],
+   "headline": "Appeal No. 7205 of 2026 filed by Nitin Goel",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Appeal No. 7205 of 2026 filed by Nitin Goel",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms"
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html"
+    },
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html"
+    },
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html"
     }
    ]
   },
   {
-   "headline": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
-   "time": "2026-12-20T18:08:14+05:30",
-   "factors": [
-    "Corporate events",
-    "Government policy"
-   ],
-   "factor_ids": [
-    31,
-    15
-   ],
-   "summary": "Maharashtra power distribution utility MSEDCL plans a ₹10,000 crore initial public offering (IPO) in March. The power company intends to use up to ₹9,500 crore from the issue proceeds to reduce debt. This follows a reorganization of its agricultural power supply unit.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: A large public offering shows market confidence, but broad stock sales can temporarily absorb available market cash.",
-   "lean": "unclear",
-   "sectors": [
-    "Power",
-    "Utilities"
-   ],
-   "unverified_figures": [],
+   "headline": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html"
     }
    ]
   },
   {
-   "headline": "Global Market Today: Asian stocks open higher following Wall Street gains",
-   "time": "2026-12-21T06:19:54+05:30",
-   "factors": [
-    "Global markets",
-    "Geopolitics and trade"
-   ],
-   "factor_ids": [
-    1,
-    6
-   ],
-   "summary": "Asian stock markets opened higher following gains in US stock markets. Positive news about artificial intelligence supported market confidence across the region. However, potential US restrictions on technology sales to China and crude oil remaining above $90 remain key concerns.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Gains in global share markets encourage local buying, but high oil prices and global trade disputes create risk.",
-   "lean": "unclear",
-   "sectors": [
-    "Information Technology",
-    "Global Metals"
-   ],
-   "unverified_figures": [],
+   "headline": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms"
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html"
+    }
+   ]
+  },
+  {
+   "headline": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html"
+    }
+   ]
+  },
+  {
+   "headline": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html"
+    },
+    {
+     "name": "SEBI",
+     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html"
+    }
+   ]
+  },
+  {
+   "headline": "वाराणसी में सद्गुरु नेत्र चिकित्सालय के उद्घाटन के दौरान प्रधानमंत्री के भाषण का मूल पाठ",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352936"
+    }
+   ]
+  },
+  {
+   "headline": "एनएचआरसी के पूर्ण आयोग ने अभिभावकों की सहमति के बिना क्रिसमस समारोहों में बच्चों की भागीदारी संबंधी एकल सदस्यीय पीठ के आदेश को निरस्त किया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352896"
+    }
+   ]
+  },
+  {
+   "headline": "औद्योगिक अवसंरचना: विनिर्माण क्षेत्र के विकास की मजबूत नींव का निर्माण",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352863"
+    }
+   ]
+  },
+  {
+   "headline": "लद्दाख से ऑस्कर तक: वेब्स बाज़ार भारतीय फिल्म निर्माण प्रतिभा को वैश्विक मंच से जोड़ रहा है",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352898"
+    }
+   ]
+  },
+  {
+   "headline": "प्रधानमंत्री ने निष्काम सेवा, विनम्रता और जिज्ञासा को ज्ञान-प्राप्ति का मार्ग बताने वाला संस्कृत सुभाषितम् साझा किया",
+   "time": null,
+   "factors": [],
+   "factor_ids": [],
+   "summary": "Headline only.",
+   "confirmation": "Official source",
+   "impact": "AI explanation not available for this story.",
+   "sectors": [],
+   "sources": [
+    {
+     "name": "PIB (Govt of India)",
+     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352848"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "found",
-  "2": "found",
-  "3": "none",
-  "4": "none",
+  "1": "unverified",
+  "2": "unverified",
+  "3": "unverified",
+  "4": "unverified",
   "5": "unverified",
-  "6": "found",
-  "7": "none",
-  "8": "found",
-  "9": "found",
-  "10": "none",
-  "11": "found",
-  "12": "none",
-  "13": "found",
-  "14": "none",
-  "15": "found",
-  "16": "none",
-  "17": "found",
-  "18": "found",
-  "19": "found",
-  "20": "none",
-  "21": "none",
-  "22": "none",
-  "23": "none",
+  "6": "unverified",
+  "7": "unverified",
+  "8": "unverified",
+  "9": "unverified",
+  "10": "unverified",
+  "11": "unverified",
+  "12": "unverified",
+  "13": "unverified",
+  "14": "unverified",
+  "15": "unverified",
+  "16": "unverified",
+  "17": "unverified",
+  "18": "unverified",
+  "19": "unverified",
+  "20": "unverified",
+  "21": "unverified",
+  "22": "unverified",
+  "23": "unverified",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
   "27": "unverified",
   "28": "unverified",
   "29": "unverified",
-  "30": "found",
-  "31": "found",
-  "32": "none",
+  "30": "unverified",
+  "31": "unverified",
+  "32": "unverified",
   "33": "unverified",
   "34": "unverified",
   "35": "unverified",
-  "36": "none"
+  "36": "unverified"
  },
  "gaps": [
   "SEBI: 30 items skipped because no publish time was given",
   "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Check figures 25728.55, 50 (not found in the source text we read): Oil, FII trading activity, US GDP, inflation data key market",
-  "Check figures 22 (not found in the source text we read): SEBI board may scrap additional FPI disclosures, halve SME I"
+  "AI summaries unavailable this run. Showing headlines only."
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 0,
+   "in_window": 4,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-19T17:25:00+05:30"
+   "newest": "2026-12-22T10:20:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 0,
+   "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-15T19:20:00+05:30"
+   "newest": "2026-12-21T17:40:00+05:30"
   },
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 0,
+   "in_window": 8,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -309,15 +336,15 @@
   "US Federal Reserve": {
    "ok": true,
    "total": 20,
-   "in_window": 0,
+   "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-18T02:00:00+05:30"
+   "newest": "2026-12-22T02:30:00+05:30"
   },
   "PIB (Govt of India)": {
    "ok": true,
    "total": 20,
-   "in_window": 0,
+   "in_window": 20,
    "no_time": 20,
    "fresh": true,
    "newest": null
@@ -325,34 +352,34 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 4,
+   "in_window": 8,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-21T07:35:39+05:30"
+   "newest": "2026-12-22T12:05:06+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 25,
+   "in_window": 4,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-21T08:17:38+05:30"
+   "newest": "2026-12-22T13:54:41+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 3,
+   "in_window": 10,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-21T08:05:19+05:30"
+   "newest": "2026-12-22T13:13:02+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 7,
+   "in_window": 28,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-21T07:48:34+05:30"
+   "newest": "2026-12-22T13:43:46+05:30"
   }
  }
 }
