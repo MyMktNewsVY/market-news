@@ -1,56 +1,31 @@
 {
- "status": "partial",
+ "status": "ok",
  "title": "Indian Market News Brief — 22 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-22T14:00:10.507978+05:30",
+ "generated_at": "2026-12-22T15:00:07.603238+05:30",
  "window_start": "2026-12-21T15:00:00+05:30",
  "cutoff": "2026-12-22T07:30:00+05:30",
- "quick_read": "AI summary not available for this run.",
+ "quick_read": "Cash support of 1,25,000 crore rupees from the central bank and expected profit recovery for fuel retailers may help parts of the market. Sharp falls in banking shares, a large block sale in Adani Enterprises, a weaker rupee, and high oil prices may hurt market mood. The overall effect of index rebalancing and steady global bank capital rules remains unclear for local shares.",
  "stories": [
-  {
-   "headline": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-   "time": "2026-12-21T17:40:00+05:30",
-   "factors": [],
-   "factor_ids": [],
-   "summary": "The Reserve Bank of India issued the draft Master Direction - Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 on June 25, 2026 , consolidating extant instructions for undertaking secondary market transactions in Government Securities, seeking feedback from banks, market participants, investors and other interested stakeholders. 2. The feedback receiv",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230"
-    },
-    {
-     "name": "RBI notifications",
-     "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13794&Mode=0"
-    }
-   ]
-  },
-  {
-   "headline": "Auction of Government of India Dated Securities",
-   "time": "2026-12-21T17:55:00+05:30",
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification Auction Date Settlement Date 1 6.20% GS 2029 Aug 17, 2029 9,000 F.No.4(1)-B(W&M)/2026 dated December 21, 2026 December 24, 2026 (Thursday) December 28, 2026 (Mon",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231"
-    }
-   ]
-  },
   {
    "headline": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 22, 2026",
    "time": "2026-12-21T19:10:00+05:30",
-   "factors": [],
-   "factor_ids": [],
-   "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Tuesday, December 22, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reversal 1 1,25,000 28 09:30 AM to 10:00 AM January 19, 2027 (Tuesday) 2. The operational guidelines for the auction will be same as given in Reserve Bank’s Press Rele",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    12,
+    13
+   ],
+   "summary": "The Reserve Bank of India announced an auction to lend 1,25,000 crore rupees to banks for 28 days.\nThe auction will take place on December 22, 2026.\nThis operation is meant to address current cash needs in the banking system.\nBanks must return the borrowed funds on January 19, 2027.",
    "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
+   "impact": "May help Nifty: Extra cash provided to banks may ease short-term funding pressure and support bank shares.",
+   "lean": "up",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
    "sources": [
     {
      "name": "RBI press releases",
@@ -59,30 +34,247 @@
    ]
   },
   {
-   "headline": "34 th Meeting of the FSDC Sub-Committee",
-   "time": "2026-12-21T19:50:00+05:30",
-   "factors": [],
-   "factor_ids": [],
-   "summary": "A meeting of the Sub-Committee of the Financial Stability and Development Council (FSDC-SC) was held today at the Reserve Bank of India, Mumbai. Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting. The Sub-Committee reviewed major global and domestic macroeconomic trends, financial sector developments, and emerging risks to financial stability. It also assessed progress on i",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
+   "headline": "Nifty Bank plunges 1,000 points in its biggest 1-day fall in a month; PSU banks lead losses. What triggered the crash?",
+   "time": "2026-12-21T18:34:44+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    13,
+    20,
+    21
+   ],
+   "summary": "Banking stocks fell sharply on Monday, with the Nifty Bank index tumbling over 1,000 points.\nThe index finished 1.57 percent lower at 62,906.\nState-run lenders suffered the heaviest price falls during the session.\nInvestors reacted to news of potential changes to foreign ownership caps and computer system security concerns.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Heavy selling in top bank shares could pull the overall market lower because banks carry high weight in the index.",
+   "lean": "down",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
    "sources": [
     {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/nifty-bank-plunges-1-000-points-in-its-biggest-1-day-fall-in-a-month-psu-banks-lead-losses-what-triggered-the-crash-11797855187102.html"
+    }
+   ]
+  },
+  {
+   "headline": "GQG Partners sells 2.27% stake in Adani Enterprises for ₹6,702 crore",
+   "time": "2026-12-21T22:06:19+05:30",
+   "factors": [
+    "Foreign investment",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    18,
+    21
+   ],
+   "summary": "US-based investment manager GQG Partners sold a 2.27 percent stake in Adani Enterprises.\nThe total value of the transaction was 6,702 crore rupees.\nThis sale follows other major share sales by the investment firm across Indian businesses.\nThe transaction reduces the firm's holding in the company.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A large share sale in a major company like Adani Enterprises could create selling pressure on the stock and dampen market mood.",
+   "lean": "down",
+   "sectors": [
+    "Diversified"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/gqg-partners-sells-227-stake-in-adani-enterprises-for-6702-crore/article71842557.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee falls 4 paise to close at 92.42 against US dollar",
+   "time": "2026-12-21T16:56:35+05:30",
+   "factors": [
+    "Rupee",
+    "Crude oil",
+    "External balances"
+   ],
+   "factor_ids": [
+    7,
+    8,
+    32
+   ],
+   "summary": "The Indian rupee dropped by 4 paise to close at 92.42 per US dollar.\nThe currency weakened for the fourth straight trading day.\nBrent crude oil traded at 89.49 US dollars per barrel.\nIndia's foreign currency reserves rose to 702.042 billion US dollars.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker currency and high crude oil prices can make imported goods costlier and pressure import-heavy companies.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Automobiles",
+    "Paints"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-4-paise-to-close-at-92-42-against-us-dollar/articleshow/136920432.cms"
+    }
+   ]
+  },
+  {
+   "headline": "IIFL Finance share price crashes 13% to 6-month low on ₹9,292 crore tax penalty threat; key levels to watch",
+   "time": "2026-12-21T15:35:01+05:30",
+   "factors": [
+    "Regulation",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    17,
+    20
+   ],
+   "summary": "Shares of IIFL Finance fell more than 13 percent to a six-month low.\nThe drop followed reports that the company faces a possible tax penalty of 9,292 crore rupees.\nThe stock experienced intense selling throughout the day.\nInvestors turned cautious over the potential financial burden.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "May hurt Nifty: Non-banking loan companies may face negative sentiment as investors worry about sudden tax demands.",
+   "lean": "down",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-crashes-13-to-6-month-low-on-rs-9292-crore-tax-penalty-threat-key-levels-to-watch-11797844701053.html"
+    },
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/iifl-finance-shares-plunge-12-3-amid-9-292-crore-tax-penalty-concerns-126122101127_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "OMC profitability set to rebound to $17-21 a barrel next fiscal, says Crisil",
+   "time": "2026-12-21T17:17:05+05:30",
+   "factors": [
+    "Crude oil",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    8,
+    20
+   ],
+   "summary": "Crisil reported that profits of fuel retailing companies could recover to 17 to 21 dollars per barrel next fiscal year.\nLower crude purchase costs and steady retail fuel prices are expected to support margins.\nThe report noted that risks from global conflicts and capital projects continue.\nFuel marketing firms have faced pressure on profit margins in previous months.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Higher profit margins could boost earnings for government-owned fuel retailers and lift their share prices.",
+   "lean": "up",
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/omc-profitability-set-to-rebound-to-17-21-a-barrel-next-fiscal-says-crisil/article71840909.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Refinery attacks force Russia to cut oil output to 23-year low",
+   "time": "2026-12-21T19:41:23+05:30",
+   "factors": [
+    "Geopolitics and trade",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    6,
+    8
+   ],
+   "summary": "Attacks on refineries forced Russia to lower its oil production to a 23-year low.\nRefining operations dropped to their lowest levels since the Soviet era.\nThe International Energy Agency reported domestic fuel shortages across Russia.\nLower output from a major producer could affect world fuel supply.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Reduced oil supply from a major producer could keep world fuel prices high, hurting Indian companies that use oil.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Paints",
+    "Aviation",
+    "Automobiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low/article71841140.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Inflows into MF schemes dip 37% in Jan-Nov",
+   "time": "2026-12-21T16:50:05+05:30",
+   "factors": [
+    "Foreign investment",
+    "Domestic investment"
+   ],
+   "factor_ids": [
+    18,
+    19
+   ],
+   "summary": "Money invested into mutual fund schemes fell 37 percent between January and November.\nThe decline occurred mainly because investors took money out of debt funds.\nFresh investments into stock funds also slowed down over the period.\nThe data covers total mutual fund industry trends for the eleven months.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Slower local money entering share funds could reduce the daily buying support that domestic institutions give to the market.",
+   "lean": "down",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/inflows-into-mf-schemes-dip-37-in-jan-nov/article71840500.ece"
+    }
+   ]
+  },
+  {
+   "headline": "RBI tightens rules for government securities trading, mandates T+1 settlement",
+   "time": "2026-12-21T20:06:49+05:30",
+   "factors": [
+    "Indian bond market",
+    "Regulation"
+   ],
+   "factor_ids": [
+    14,
+    17
+   ],
+   "summary": "The Reserve Bank of India released updated rules for government bond trading.\nThe new framework mandates trade settlement on the next working day.\nThe directions apply to direct trades, short sales, and advance bond trades.\nThe central bank also introduced new reporting requirements and trading limits for participants.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: These changes mainly affect debt traders and bond settlements rather than day-to-day stock market earnings.",
+   "lean": "little",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/rbi-tightens-rules-for-government-securities-trading-mandates-t1-settlement/article71841896.ece"
     }
    ]
   },
   {
    "headline": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
    "time": "2026-12-22T02:30:00+05:30",
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "factors": [
+    "US monetary policy",
+    "Regulation"
+   ],
+   "factor_ids": [
+    2,
+    17
+   ],
+   "summary": "The US Federal Reserve announced that capital safety requirements for big banks will stay at 2026 levels.\nThe current rule will remain unchanged through December 31, 2027.\nThe decision applies to the largest and most complex American banks.\nThe existing standard will hold until a final new regulation takes effect.",
    "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
+   "impact": "Little effect on Nifty: Keeping US banking capital rules unchanged provides stability abroad but has minimal direct impact on Indian shares.",
+   "lean": "little",
+   "sectors": [
+    "Banks"
+   ],
+   "unverified_figures": [],
    "sources": [
     {
      "name": "US Federal Reserve",
@@ -91,222 +283,79 @@
    ]
   },
   {
-   "headline": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
+   "headline": "Sensex rejig: Trent gains 3%, Shriram Finance slips post changes",
+   "time": "2026-12-21T15:13:16+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Market structure"
+   ],
+   "factor_ids": [
+    21,
+    30
+   ],
+   "summary": "BSE rebalanced the 30-share Sensex index on Monday, December 21.\nShriram Finance was added to the index to replace Trent.\nShares of Trent rose 3 percent following the change.\nShares of Shriram Finance fell after joining the benchmark.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Changes in a rival benchmark can move fund flows between individual stocks with little overall effect on the broad market.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services",
+    "Retail"
+   ],
+   "unverified_figures": [
+    "30"
+   ],
    "sources": [
     {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html"
-    },
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7204-of-2026-filed-by-dharmesh-mukesh-sarwan_106399.html"
-    },
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7203-of-2026-filed-by-utkarsh-chheda_106397.html"
-    }
-   ]
-  },
-  {
-   "headline": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "General Remittance dated 21.12.2026 against Rajesh Nath (PAN: EDRPR4810K) and Shubham Rai (PAN: DXSPR9776L) [“Defaulters”] in the matter of Unregistered Investment Advisory under Recovery Certificate No. 7544 of 2024",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html"
-    }
-   ]
-  },
-  {
-   "headline": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "General Remittance dated 21.12.2026 against Niranjan D Agarwal (PAN: ADFPA1858G) [“Defaulter”] in the matter of Kalahridhaan Trendz Limited under Recovery Certificate No. 9308 of 2026",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html"
-    }
-   ]
-  },
-  {
-   "headline": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Cautionary Notice to Public regarding unregulated platforms offering fractional ownerships in real estate",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html"
-    }
-   ]
-  },
-  {
-   "headline": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Judgment dated 18.12.2026 passed by the Hon’ble SEBI Special Court, Mumbai in SEBI Special Case No. 35 of 2015 – SEBI v Prakash Fotran Softech Ltd and Anr.",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-35-of-2015-sebi-v-prakash-fotran-softech-ltd-and-anr-_106403.html"
-    },
-    {
-     "name": "SEBI",
-     "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/judgment-dated-18-12-2026-passed-by-the-hon-ble-sebi-special-court-mumbai-in-sebi-special-case-no-58-of-2016-sebi-v-prakash-ceramics-limited-and-anr-_106390.html"
-    }
-   ]
-  },
-  {
-   "headline": "वाराणसी में सद्गुरु नेत्र चिकित्सालय के उद्घाटन के दौरान प्रधानमंत्री के भाषण का मूल पाठ",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Headline only.",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352936"
-    }
-   ]
-  },
-  {
-   "headline": "एनएचआरसी के पूर्ण आयोग ने अभिभावकों की सहमति के बिना क्रिसमस समारोहों में बच्चों की भागीदारी संबंधी एकल सदस्यीय पीठ के आदेश को निरस्त किया",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Headline only.",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352896"
-    }
-   ]
-  },
-  {
-   "headline": "औद्योगिक अवसंरचना: विनिर्माण क्षेत्र के विकास की मजबूत नींव का निर्माण",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Headline only.",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352863"
-    }
-   ]
-  },
-  {
-   "headline": "लद्दाख से ऑस्कर तक: वेब्स बाज़ार भारतीय फिल्म निर्माण प्रतिभा को वैश्विक मंच से जोड़ रहा है",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Headline only.",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352898"
-    }
-   ]
-  },
-  {
-   "headline": "प्रधानमंत्री ने निष्काम सेवा, विनम्रता और जिज्ञासा को ज्ञान-प्राप्ति का मार्ग बताने वाला संस्कृत सुभाषितम् साझा किया",
-   "time": null,
-   "factors": [],
-   "factor_ids": [],
-   "summary": "Headline only.",
-   "confirmation": "Official source",
-   "impact": "AI explanation not available for this story.",
-   "sectors": [],
-   "sources": [
-    {
-     "name": "PIB (Govt of India)",
-     "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2352848"
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sensex-rejig-trent-gains-3-shriram-finance-slips-post-changes-126122100564_1.html"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "unverified",
-  "2": "unverified",
-  "3": "unverified",
-  "4": "unverified",
+  "1": "none",
+  "2": "found",
+  "3": "none",
+  "4": "none",
   "5": "unverified",
-  "6": "unverified",
-  "7": "unverified",
-  "8": "unverified",
+  "6": "found",
+  "7": "found",
+  "8": "found",
   "9": "unverified",
-  "10": "unverified",
-  "11": "unverified",
-  "12": "unverified",
-  "13": "unverified",
-  "14": "unverified",
-  "15": "unverified",
-  "16": "unverified",
-  "17": "unverified",
-  "18": "unverified",
-  "19": "unverified",
-  "20": "unverified",
-  "21": "unverified",
-  "22": "unverified",
-  "23": "unverified",
+  "10": "none",
+  "11": "none",
+  "12": "found",
+  "13": "found",
+  "14": "found",
+  "15": "none",
+  "16": "none",
+  "17": "found",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
   "27": "unverified",
   "28": "unverified",
   "29": "unverified",
-  "30": "unverified",
-  "31": "unverified",
-  "32": "unverified",
+  "30": "found",
+  "31": "none",
+  "32": "found",
   "33": "unverified",
   "34": "unverified",
   "35": "unverified",
-  "36": "unverified"
+  "36": "none"
  },
  "gaps": [
   "SEBI: 30 items skipped because no publish time was given",
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "AI summaries unavailable this run. Showing headlines only."
+  "Check figures 30 (not found in the source text we read): Sensex rejig: Trent gains 3%, Shriram Finance slips post cha"
  ],
  "sources_checked": {
   "RBI press releases": {
@@ -355,23 +404,23 @@
    "in_window": 8,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-22T12:05:06+05:30"
+   "newest": "2026-12-22T14:21:56+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 4,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-22T13:54:41+05:30"
+   "newest": "2026-12-22T14:49:54+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 10,
+   "in_window": 7,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-22T13:13:02+05:30"
+   "newest": "2026-12-22T14:50:02+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
@@ -379,7 +428,7 @@
    "in_window": 28,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-22T13:43:46+05:30"
+   "newest": "2026-12-22T14:50:14+05:30"
   }
  }
 }
