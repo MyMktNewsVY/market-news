@@ -1,14 +1,95 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 23 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-23T14:32:47.774823+05:30",
- "window_start": "2026-12-22T15:00:00+05:30",
- "cutoff": "2026-12-23T07:30:00+05:30",
- "quick_read": "Easier investment rules for foreign investors and short-term cash support from RBI may help market sentiment. Higher crude oil prices, a falling rupee, and weakness in US tech stocks could put pressure on shares. Regulatory checks and promoter share sales in specific companies keep their individual outlook uncertain.",
+ "title": "Indian Market News Brief — 24 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-24T08:38:50.895556+05:30",
+ "window_start": "2026-12-23T15:00:00+05:30",
+ "cutoff": "2026-12-24T07:30:00+05:30",
+ "quick_read": "Strong foreign investment, relaxed regulator rules, and new oil discoveries may help Indian stocks. On the other hand, a weaker rupee against the US dollar and high crude oil prices could create pressure. Global market signals remain mixed as US inflation keeps interest rate decisions uncertain.",
  "stories": [
   {
-   "headline": "SEBI scraps additional ownership disclosure norms for FPIs; what changes under the new framework?",
-   "time": "2026-12-22T19:30:24+05:30",
+   "headline": "FPIs pour record ₹1.56-lakh crore into Indian equities in November",
+   "time": "2026-12-23T17:00:05+05:30",
+   "factors": [
+    "Foreign investment",
+    "Domestic investment"
+   ],
+   "factor_ids": [
+    18,
+    19
+   ],
+   "summary": "Foreign investors bought a record ₹1.56 lakh crore worth of Indian shares in November.\nAt the same time, domestic institutional investors turned into net sellers of equities.\nThis foreign buying came after continuous selling in earlier months.\nTotal mutual fund assets under management also reached a record high level.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Heavy buying by foreign investors shows strong trust in Indian companies and market growth.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/fpis-pour-record-156-lakh-crore-into-indian-equities-in-november/article71848532.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee dips as year-end flows, oil worries pinch",
+   "time": "2026-12-23T16:00:58+05:30",
+   "factors": [
+    "Rupee",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    7,
+    8
+   ],
+   "summary": "The Indian rupee fell to 92.8450 against the US dollar after reaching a three-week low.\nHigher crude oil prices and year-end demand for dollars put pressure on the rupee.\nState-run banks sold US dollars near the 93 level to support the Indian currency.\nForeign companies also increased their local demand for dollars during the period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker rupee makes imports costlier for Indian businesses and increases costs for oil companies.",
+   "lean": "down",
+   "sectors": [
+    "Foreign Exchange",
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-as-year-end-flows-oil-worries-pinch/articleshow/136979373.cms"
+    }
+   ]
+  },
+  {
+   "headline": "ONGC strikes two new oil and gas discoveries in Assam and Tripura",
+   "time": "2026-12-23T16:17:04+05:30",
+   "factors": [
+    "Crude oil",
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    8,
+    20,
+    21
+   ],
+   "summary": "Oil and Natural Gas Corporation found two new oil and gas reserves in Assam and Tripura.\nInitial production tests showed good commercial potential in these exploratory wells.\nThese discoveries expand the company's fuel reserves in the northeastern region of India.\nThis news comes as the company continues to search for new energy sources.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: New fuel reserves can increase future earnings for ONGC and improve national energy supply.",
+   "lean": "up",
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/ongc-strikes-two-new-oil-and-gas-discoveries-in-assam-and-tripura/article71848528.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
+   "time": "2026-12-23T20:52:34+05:30",
    "factors": [
     "Regulation",
     "Foreign investment"
@@ -17,112 +98,162 @@
     17,
     18
    ],
-   "summary": "The Securities and Exchange Board of India (SEBI) approved removing extra disclosure rules for foreign portfolio investors.\nCompany promoters must now report quarterly that no hidden arrangements give control over listed companies.\nSEBI also reformed listing rules for small and medium enterprises.\nThe minimum application value for small enterprise public offers was reduced from 2 lakh rupees to 1 lakh rupees.",
+   "summary": "Market regulator SEBI decided to remove extra reporting rules for foreign portfolio investors.\nSEBI also made it easier for small and medium companies to launch public share sales.\nAdditionally, it updated rules for market institutions and alternative investment funds.\nThese decisions aim to make investing simpler for foreign institutions and growing firms.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Simpler rules for foreign investors could encourage more foreign money to flow into Indian shares.",
+   "impact": "May help Nifty: Simpler rules for foreign investors can attract more foreign money into Indian stock markets.",
    "lean": "up",
    "sectors": [
     "Financial Services",
-    "Capital Goods"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/sebi-scraps-additional-ownership-disclosure-norms-for-fpis-what-changes-under-the-new-framework-11797947184888.html"
-    }
-   ]
-  },
-  {
-   "headline": "Rupee logs 5th straight session of loss, slips 39 paise to 92.79 as Brent spikes, firm dollar weighs",
-   "time": "2026-12-22T16:22:05+05:30",
-   "factors": [
-    "Rupee",
-    "Crude oil",
-    "US dollar"
-   ],
-   "factor_ids": [
-    7,
-    8,
-    4
-   ],
-   "summary": "The Indian rupee fell by 39 paise to close at 92.79 against the US dollar.\nThis was the fifth straight session of losses for the Indian currency.\nBrent crude oil price climbed to 91.62 US dollars per barrel.\nThe US dollar index remained strong at 106.11.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: A weaker rupee combined with rising oil prices increases costs for Indian companies and can lower profits.",
-   "lean": "down",
-   "sectors": [
-    "Oil & Gas",
-    "Automobiles",
-    "Paints"
+    "Capital Markets"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-5th-straight-session-of-loss-slips-39-paise-to-92-79-as-brent-spikes-firm-dollar-weighs/articleshow/136948753.cms"
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
     }
    ]
   },
   {
-   "headline": "US Stock Market Highlights: Nasdaq falls over 1% on chip-export curbs, Nvidia downgrade",
-   "time": "2026-12-22T18:36:47+05:30",
+   "headline": "India bonds climb as oil slide sparks bargain buying",
+   "time": "2026-12-23T19:00:46+05:30",
    "factors": [
-    "Global markets",
-    "Geopolitics and trade"
+    "Crude oil",
+    "RBI monetary policy",
+    "Indian bond market"
    ],
    "factor_ids": [
-    1,
-    6
+    8,
+    12,
+    14
    ],
-   "summary": "US stock markets dropped, with the tech-heavy Nasdaq index falling over 1 percent.\nThe US government approved stricter rules on exporting technology chips to China.\nShares of major semiconductor companies including Nvidia, AMD, and Broadcom declined.\nRising energy prices also brought back inflation concerns among global investors.",
-   "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "May hurt Nifty: Weakness in global technology stocks can create negative sentiment for Indian IT companies.",
+   "summary": "Prices of Indian government bonds rose after a fall in crude oil prices encouraged buying.\nThe interest rate yield on the benchmark 2036 bond dropped by four hundredths of a percentage point.\nThe Reserve Bank of India rejected bids for long-term Treasury bills to avoid paying high interest rates.\nCheaper crude oil helped lower inflation worries among bond market buyers.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Lower interest costs for government debt and cheaper oil generally reduce expenses for businesses.",
+   "lean": "up",
+   "sectors": [
+    "Banking",
+    "Government Debt"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms"
+    }
+   ]
+  },
+  {
+   "headline": "SAT sets aside ₹512.5-crore disgorgement order against Franklin Templeton",
+   "time": "2026-12-23T21:14:04+05:30",
+   "factors": [
+    "Regulation",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    17,
+    31
+   ],
+   "summary": "The Securities Appellate Tribunal cancelled a regulatory order asking Franklin Templeton to return ₹512.5 crore.\nThe tribunal rejected SEBI's charge that the firm improperly classified its mutual fund schemes.\nIt also reduced the total penalty on the asset manager from ₹20 crore down to ₹1.15 crore.\nThis brings relief to the mutual fund company after a long legal fight.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Reduced legal fines and cleared charges help build trust in mutual fund management firms.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services",
+    "Asset Management"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/franklin-templeton-gets-major-relief-as-sat-overturns-sebis-5125-crore-fee-refund-order/article71848583.ece"
+    }
+   ]
+  },
+  {
+   "headline": "India extends countervailing duty on Malaysian aluminium wire imports till June 2027",
+   "time": "2026-12-23T15:18:29+05:30",
+   "factors": [
+    "Geopolitics and trade",
+    "Other commodities",
+    "Government policy"
+   ],
+   "factor_ids": [
+    6,
+    9,
+    15
+   ],
+   "summary": "India extended extra import duties on Malaysian aluminium wire until June 2027.\nThe decision aims to protect local manufacturers from subsidised foreign goods.\nIndia continues to use trade protective steps against dumped imports from other nations.\nThis extension builds on earlier duty measures already put in place by the government.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Metals & Mining"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-countervailing-duty-on-malaysian-aluminium-wire-imports-till-june-2027/article71848299.ece"
+    }
+   ]
+  },
+  {
+   "headline": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
+   "time": "2026-12-23T20:12:11+05:30",
+   "factors": [
+    "Government policy",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    15,
+    20
+   ],
+   "summary": "A report from research firm Bernstein warned that solar power rules might change after March 2027.\nLower subsidies and changes to power billing could increase costs for house owners.\nNew rules may also require buyers to install costly storage batteries.\nThese changes could slow down the rapid adoption of home solar systems.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher setup costs for customers could reduce future order wins for solar panel and power companies.",
    "lean": "down",
+   "sectors": [
+    "Power",
+    "Renewable Energy"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/indias-rooftop-solar-sector-could-subsidy-and-billing-changes-trigger-a-slowdown-after-march-2027-bernstein-explains-11798033824073.html"
+    }
+   ]
+  },
+  {
+   "headline": "TCS Q3 results, dividend announcement date and time: Quarterly earnings schedule declared in exchange filing - Details",
+   "time": "2026-12-23T18:47:52+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    20,
+    21
+   ],
+   "summary": "Tata Consultancy Services announced its board will meet on January 12, 2027.\nThe board will review financial results for the third quarter and consider paying a dividend.\nJanuary 16 has been set as the record date if a third interim dividend is declared.\nThe company had paid ₹12 per share in each of the first two quarters.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Quarterly profits and dividend choices from India's largest IT exporter will set the tone for tech stocks.",
+   "lean": "unclear",
    "sectors": [
     "Information Technology"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-intel-broadcom-amd-micron-microsoft-apple-meta-us-stock-market-today-chip-stocks-export-controls-ai-trade-pce-inflation-data-federal-reserve-interest-rates-treasury-yields-wall-street-news-22nd-december-2026/liveblog/136952917.cms"
-    },
-    {
      "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-falls-5-amd-drops-8-as-chip-export-curbs-trigger-ai-stock-selloff-nasdaq-100-sinks-2-11797954495485.html"
+     "url": "https://www.livemint.com/market/stock-market-news/tcs-q3-results-dividend-announcement-date-and-time-quarterly-earnings-schedule-declared-in-exchange-filing-details-11798031166007.html"
     }
    ]
   },
   {
-   "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 23, 2026",
-   "time": "2026-12-22T19:10:00+05:30",
-   "factors": [
-    "RBI monetary policy",
-    "Banking and liquidity"
-   ],
-   "factor_ids": [
-    12,
-    13
-   ],
-   "summary": "The Reserve Bank of India decided to conduct a 14-day auction for 50,000 crore rupees.\nThe auction is scheduled for Wednesday, December 23, 2026.\nMoney borrowed by banks under this auction will be returned on January 6, 2027.\nRBI took this step after reviewing current cash conditions in the banking system.",
-   "confirmation": "Official source",
-   "impact": "May help Nifty: Injecting short-term cash into banks helps them manage daily funding needs smoothly.",
-   "lean": "up",
-   "sectors": [
-    "Banks",
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64239"
-    }
-   ]
-  },
-  {
-   "headline": "Vedanta Aluminium announces Rs 3,400 crore share buyback; fixes December 29 as record date",
-   "time": "2026-12-22T16:41:10+05:30",
+   "headline": "Knowledge Marine shares rise over 2% after ₹443 crore Paradip Port contract",
+   "time": "2026-12-23T15:14:19+05:30",
    "factors": [
     "Corporate earnings",
     "Corporate events"
@@ -131,190 +262,54 @@
     20,
     31
    ],
-   "summary": "Vedanta Aluminium announced a share buyback plan worth 3,400 crore rupees.\nThe company will buy back up to 8 crore shares at 425 rupees per share.\nThe buyback price is 23.6 percent higher than the closing price on December 22.\nDecember 29, 2026 has been set as the record date for eligible shareholders.",
-   "confirmation": "Confirmed by 2 or more outlets",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Metals & Mining"
-   ],
-   "unverified_figures": [
-    "23.6"
-   ],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/vedanta-aluminium-announces-rs-3400-crore-share-buyback-fixes-december-29-as-record-date/articleshow/136949130.cms"
-    },
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-anil-agarwal-s-firm-approves-rs-3-400-crore-plan-at-rs-425-apiece-check-record-date-11797936037138.html"
-    }
-   ]
-  },
-  {
-   "headline": "Sebi to probe SpiceJet auditors resignation, Chairman Tuhin Kanta Pandey says",
-   "time": "2026-12-22T20:05:20+05:30",
-   "factors": [
-    "Regulation",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    17,
-    31
-   ],
-   "summary": "SEBI is investigating the resignation of auditors at airline company SpiceJet.\nThe auditors reported difficulty in obtaining sufficient financial evidence.\nSEBI is checking SpiceJet's financial accounts, past results, and use of company funds.\nSpiceJet is trying to raise 5,500 crore rupees while its stock trading remains suspended.",
+   "summary": "Knowledge Marine won a new dredging contract worth ₹443 crore from Paradip Port.\nFollowing this win, the company's total dredging order book grew to ₹802 crore.\nIts share price rose for a fourth straight session after the order was announced.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Regulatory scrutiny on an individual company hurts that specific stock, but broad market impact is low.",
-   "lean": "unclear",
+   "impact": "May help Nifty: A larger order book gives clear revenue visibility and can boost confidence in infrastructure firms.",
+   "lean": "up",
    "sectors": [
-    "Aviation"
-   ],
-   "unverified_figures": [
-    "5500"
-   ],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-says/articleshow/136955039.cms"
-    }
-   ]
-  },
-  {
-   "headline": "No income-tax order imposing any penalty, clarifies IIFL Finance",
-   "time": "2026-12-22T19:32:11+05:30",
-   "factors": [
-    "Corporate events"
-   ],
-   "factor_ids": [
-    31
-   ],
-   "summary": "IIFL Finance stated that it has received no income tax order imposing any penalty.\nThe company issued this clarification after its shares dropped 15 percent in two days.\nBrokerage firm JPMorgan had downgraded the stock prior to the clarification.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: The clarification may help stabilize IIFL Finance shares, though it has little effect on the main index.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services",
-    "NBFC"
+    "Capital Goods",
+    "Shipping & Ports"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Business Standard Markets",
-     "url": "https://www.business-standard.com/markets/news/iifl-finance-shares-shed-15-in-two-days-jpmorgan-downgrades-the-stock-126122201198_1.html"
-    }
-   ]
-  },
-  {
-   "headline": "Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026",
-   "time": "2026-12-22T18:22:29+05:30",
-   "factors": [
-    "Corporate events",
-    "Price and volume"
-   ],
-   "factor_ids": [
-    31,
-    27
-   ],
-   "summary": "Shares of Angel One fell nearly 5 percent following reports of a promoter stake sale.\nThe promoter plans to sell a 3 to 4 percent stake through bulk deals.\nThe sale aims to raise 1,000 crore to 1,400 crore rupees for personal commitments.\nThe stock has gained 61 percent during the year 2026.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/angel-one-shares-fall-5-on-reported-promoter-stake-sale-plan-worth-up-to-rs-1-400-crore-stock-jumps-over-60-in-2026-11797940088485.html"
-    }
-   ]
-  },
-  {
-   "headline": "Zydus Lifesciences partners with Sun Pharma, shares up",
-   "time": "2026-12-22T16:02:13+05:30",
-   "factors": [
-    "Corporate earnings",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    20,
-    31
-   ],
-   "summary": "Zydus Lifesciences partnered with Sun Pharma to sell its medicine Desidustat in India.\nSun Pharma will market the drug under the brand name RYTSTAT.\nZydus will continue selling the drug under its existing brand name Oxemia.\nShares of Zydus Lifesciences traded higher after the announcement.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Pharmaceuticals"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/zydus-lifesciences-partners-with-sun-pharma-shares-up/article67475662.ece"
-    }
-   ]
-  },
-  {
-   "headline": "SEBI caps tenure of exchange chiefs at 12 years across institutions",
-   "time": "2026-12-22T19:35:23+05:30",
-   "factors": [
-    "Regulation",
-    "Market structure"
-   ],
-   "factor_ids": [
-    17,
-    30
-   ],
-   "summary": "SEBI capped the maximum tenure for managing directors of stock exchanges at 12 years.\nNational Stock Exchange chief Ashishkumar Chauhan may not be eligible for a full new term after July 2027.\nThe decision aims to improve governance across market institutions.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: Management tenure rules for exchanges change internal leadership structure but do not impact daily trading.",
-   "lean": "little",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/sebi-caps-tenure-of-exchange-chiefs-at-12-years-across-institutions/article71845322.ece"
+     "url": "https://www.business-standard.com/markets/news/knowledge-marine-shares-rise-over-2-after-443-crore-paradip-port-contract-126122300680_1.html"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "found",
+  "1": "none",
   "2": "none",
   "3": "none",
-  "4": "found",
+  "4": "none",
   "5": "unverified",
   "6": "found",
   "7": "found",
   "8": "found",
-  "9": "unverified",
+  "9": "found",
   "10": "none",
   "11": "none",
   "12": "found",
-  "13": "found",
-  "14": "none",
-  "15": "none",
+  "13": "none",
+  "14": "found",
+  "15": "found",
   "16": "none",
   "17": "found",
   "18": "found",
-  "19": "none",
+  "19": "found",
   "20": "found",
-  "21": "none",
+  "21": "found",
   "22": "none",
   "23": "none",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
-  "27": "found",
+  "27": "unverified",
   "28": "unverified",
   "29": "unverified",
-  "30": "found",
+  "30": "unverified",
   "31": "found",
   "32": "none",
   "33": "unverified",
@@ -327,25 +322,21 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Vedanta Aluminium announces Rs 3,400 crore share buyback; fi",
-  "Removed AI text with trading language: Angel One shares fall 5% on reported promoter stake sale pla",
-  "Removed AI text with trading language: Zydus Lifesciences partners with Sun Pharma, shares up",
-  "Check figures 23.6 (not found in the source text we read): Vedanta Aluminium announces Rs 3,400 crore share buyback; fi",
-  "Check figures 5500 (not found in the source text we read): Sebi to probe SpiceJet auditors resignation, Chairman Tuhin "
+  "Removed AI text with trading language: India extends countervailing duty on Malaysian aluminium wir"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 4,
+   "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-23T13:55:00+05:30"
+   "newest": "2026-12-23T15:40:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 10,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-22T15:35:00+05:30"
@@ -380,15 +371,15 @@
    "in_window": 12,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-23T13:31:50+05:30"
+   "newest": "2026-12-24T08:16:19+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 0,
+   "in_window": 28,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-23T14:29:24+05:30"
+   "newest": "2026-12-24T08:29:11+05:30"
   },
   "Business Standard Markets": {
    "ok": true,
@@ -396,15 +387,15 @@
    "in_window": 6,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-23T13:56:34+05:30"
+   "newest": "2026-12-24T08:07:29+05:30"
   },
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 27,
+   "in_window": 34,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-23T14:26:48+05:30"
+   "newest": "2026-12-24T07:47:31+05:30"
   }
  }
 }
