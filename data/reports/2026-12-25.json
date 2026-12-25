@@ -1,0 +1,418 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 25 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-25T14:07:22.291206+05:30",
+ "window_start": "2026-12-24T15:00:00+05:30",
+ "cutoff": "2026-12-25T07:30:00+05:30",
+ "quick_read": "Higher crude oil prices and rising domestic inflation are creating worries for Indian markets. The rupee fell sharply against the US dollar, while the central bank sold dollars to stabilize the currency. Technology companies face weak overseas spending, but positive global news on a US-China trade truce gave some support to international markets.",
+ "stories": [
+  {
+   "headline": "India bonds post first weekly loss in three on oil spike",
+   "time": "2026-12-24T17:55:00+05:30",
+   "factors": [
+    "Crude oil",
+    "Inflation and consumption",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    8,
+    11,
+    14
+   ],
+   "summary": "Indian government bond prices fell this week. Crude oil prices stayed above $90 per barrel, raising inflation worries. Retail inflation in November reached 6.17 percentage points, which is higher than the Reserve Bank of India's target upper limit. The 10-year government bond yield rose to 7.27%.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher oil prices and rising inflation increase costs for many companies and could hurt overall stock market confidence.",
+   "lean": "down",
+   "sectors": [
+    "Bonds",
+    "Oil & Gas"
+   ],
+   "unverified_figures": [
+    "10",
+    "7.27"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+   "time": "2026-12-24T18:13:01+05:30",
+   "factors": [
+    "US dollar",
+    "Rupee",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    4,
+    7,
+    8
+   ],
+   "summary": "The Indian rupee suffered its sharpest weekly fall in sixteen weeks, ending at 92.93 against the US dollar. High crude oil prices and strong demand for dollars by local companies caused the fall. Expectation of higher interest rates in the US also boosted the US dollar.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker rupee makes imports costlier for Indian companies, which can hurt corporate profits.",
+   "lean": "down",
+   "sectors": [
+    "Forex",
+    "Import-heavy sectors"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms"
+    }
+   ]
+  },
+  {
+   "headline": "RBI sells $23.8 billion net in spot forex market in October",
+   "time": "2026-12-24T22:05:38+05:30",
+   "factors": [
+    "Rupee",
+    "RBI monetary policy",
+    "External balances"
+   ],
+   "factor_ids": [
+    7,
+    12,
+    32
+   ],
+   "summary": "The Reserve Bank of India sold a net $23.8 billion in the spot foreign exchange market in October. The central bank sells dollars from its foreign reserves to stop sharp drops in the value of the rupee. The official data also showed a fall in outstanding forward dollar positions.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Central bank dollar sales help stabilize the rupee, but large dollar demand highlights ongoing pressure on external trade.",
+   "lean": "unclear",
+   "sectors": [
+    "Banking",
+    "Forex"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/rbi-sells-238-billion-net-in-spot-forex-market-in-october/article71854138.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
+   "time": "2026-12-24T17:12:37+05:30",
+   "factors": [
+    "Global markets",
+    "Crude oil",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    1,
+    8,
+    21
+   ],
+   "summary": "The Nifty 50 index fell 245 points to close at 25,280 on Thursday. Over the full week, the Nifty dropped 1.74%. Shares of information technology and fast-moving consumer goods companies led the fall. Investors turned cautious due to rising oil prices and inflation worries.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Weak performance in heavy-weight sectors like technology and consumer goods keeps overall market sentiment low.",
+   "lean": "down",
+   "sectors": [
+    "IT",
+    "FMCG"
+   ],
+   "unverified_figures": [
+    "245",
+    "25280",
+    "50"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece"
+    }
+   ]
+  },
+  {
+   "headline": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+   "time": "2026-12-24T16:52:19+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    20,
+    21
+   ],
+   "summary": "A brokerage report expects Indian IT companies to report mixed performance in the October-December quarter. Client spending on broad technology projects remains slow. Stronger rupee levels during parts of the quarter may also press profit margins of IT exporters.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Slower spending by overseas clients could keep revenue growth weak for major technology companies.",
+   "lean": "down",
+   "sectors": [
+    "IT"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi proposes tighter curbs on insider trading across all UPSI events",
+   "time": "2026-12-24T19:06:39+05:30",
+   "factors": [
+    "Regulation",
+    "Market structure"
+   ],
+   "factor_ids": [
+    17,
+    30
+   ],
+   "summary": "Capital market regulator SEBI has proposed stricter insider trading rules for listed companies. The proposal wants to block trading by key employees during all major unpublished price-sensitive events, not just quarterly financial results. The rules are planned to start in phases from April 2027.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "Little effect on Nifty: Stricter rules aim to improve corporate governance in the long run, but do not directly change daily earnings.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services",
+    "Broad Market"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-wider-automated-trading-curbs-to-prevent-insider-trading/article71853473.ece"
+    },
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Yes Bank shares jump nearly 7% as SMFG keeps door open to higher stake",
+   "time": "2026-12-24T20:13:45+05:30",
+   "factors": [
+    "Foreign investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    31
+   ],
+   "summary": "Shares of Yes Bank rose nearly 7% in Thursday's trading session. Japan's Sumitomo Mitsui Financial Group stated it remains open to increasing its current 25% ownership stake in the bank. The bank's stock outperformed the overall falling stock market.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: News of a major foreign bank wanting to increase its investment can boost investor trust in banking stocks.",
+   "lean": "up",
+   "sectors": [
+    "Banking"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-nearly-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "Fintech stocks end lower as UPI MDR remains deferred",
+   "time": "2026-12-24T19:30:48+05:30",
+   "factors": [
+    "Government policy",
+    "Regulation"
+   ],
+   "factor_ids": [
+    15,
+    17
+   ],
+   "summary": "Shares of financial technology companies dropped after decisions on unified payments interface (UPI) merchant fees remained on hold. The proposed charges would apply to merchants and banks on a small portion of transactions. Current rules prevent passing these fees to consumers.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Delaying transaction fee income hurts revenue expectations for payment and fintech companies.",
+   "lean": "down",
+   "sectors": [
+    "Financial Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece"
+    }
+   ]
+  },
+  {
+   "headline": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+   "time": "2026-12-24T20:20:57+05:30",
+   "factors": [
+    "Global markets",
+    "Geopolitics and trade"
+   ],
+   "factor_ids": [
+    1,
+    6
+   ],
+   "summary": "US stock markets ended higher in a shortened trading session before Christmas. The US and China agreed to extend their trade truce, easing immediate trade tension fears. However, restrictions on microchip exports to China still remain in place.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Positive sentiment in US stock markets often helps global market confidence, including Indian equities.",
+   "lean": "up",
+   "sectors": [
+    "Global Markets"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+   "time": "2026-12-24T17:50:00+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Sector rotation"
+   ],
+   "factor_ids": [
+    20,
+    23
+   ],
+   "summary": "The Nifty Pharma index has gained over 38% in the year 2026, making it the top performing sector. Growth was driven by solid domestic medicine sales and stable pricing for generic medicines in the US. Analysts see continued opportunities for contract manufacturing companies.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Steady demand for healthcare products provides defensive strength to the broader stock market.",
+   "lean": "up",
+   "sectors": [
+    "Pharmaceuticals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "none",
+  "3": "none",
+  "4": "found",
+  "5": "unverified",
+  "6": "found",
+  "7": "found",
+  "8": "found",
+  "9": "unverified",
+  "10": "none",
+  "11": "found",
+  "12": "found",
+  "13": "none",
+  "14": "found",
+  "15": "found",
+  "16": "none",
+  "17": "found",
+  "18": "found",
+  "19": "none",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "found",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "found",
+  "31": "found",
+  "32": "found",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Check figures 10, 7.27 (not found in the source text we read): India bonds post first weekly loss in three on oil spike",
+  "Check figures 245, 25280, 50 (not found in the source text we read): Nifty, Sensex fall 1% as selling hits IT, FMCG before Christ"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 6,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-24T18:45:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 3,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-24T16:50:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 4,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-22T02:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 12,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T11:22:47+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 20,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T13:56:16+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 11,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T13:06:22+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 23,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T13:47:16+05:30"
+  }
+ }
+}
