@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:08:22.669854+05:30",
+ "updated": "2026-12-26T13:43:22.216682+05:30",
  "source": "Yahoo Finance daily data (free, unofficial, may be delayed)",
  "groups": [
   {
@@ -69,16 +69,16 @@
      "name": "USD/INR",
      "symbol": "INR=X",
      "ok": true,
-     "last": 92.849,
-     "date": "2026-12-24",
-     "d1": 0.11,
-     "d5": 0.82,
+     "last": 92.93,
+     "date": "2026-12-26",
+     "d1": 0.09,
+     "d5": 0.69,
      "unit": "%",
      "sessions": 5,
      "trend": "little changed",
      "live": false,
      "asof": null,
-     "prev_date": "2026-12-23"
+     "prev_date": "2026-12-24"
     }
    ]
   },

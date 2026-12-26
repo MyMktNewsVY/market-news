@@ -3,25 +3,16 @@
   {
    "who": "FII",
    "direction": "bought",
-   "amount": 10393.0,
-   "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
-   "outlet": "BusinessLine Markets",
-   "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece",
-   "published": "2026-12-20T15:20:22+05:30"
-  },
-  {
-   "who": "DII",
-   "direction": "sold",
-   "amount": 890.0,
-   "headline": "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
-   "outlet": "BusinessLine Markets",
-   "url": "https://www.thehindubusinessline.com/markets/oil-fii-trading-activity-us-gdp-inflation-data-key-market-drivers-next-week-analysts/article71837801.ece",
-   "published": "2026-12-20T15:20:22+05:30"
+   "amount": 93882.0,
+   "headline": "The near 94,000-crore cushion to India's FPI sell-off",
+   "outlet": "Mint Markets",
+   "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+   "published": "2026-12-26T06:00:19+05:30"
   }
  ],
  "status": "not_verified",
  "source": "NSE provisional cash market (Rs crore)",
- "updated": "2026-12-25T14:08:17.628155+05:30",
+ "updated": "2026-12-26T13:43:16.653338+05:30",
  "latest": null,
  "history": [],
  "note": "NSE data could not be retrieved this run (HTTP Error 403: Forbidden)."

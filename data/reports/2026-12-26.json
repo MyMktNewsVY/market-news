@@ -1,0 +1,364 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 26 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-26T13:42:33.443620+05:30",
+ "window_start": "2026-12-25T15:00:00+05:30",
+ "cutoff": "2026-12-26T07:30:00+05:30",
+ "quick_read": "Reports of cyber attacks on several banks and heavy selling by foreign investors on stock exchanges may weigh on market sentiment. On the other hand, strong order wins for telecom cable makers and steady national oil demand may support specific sectors. The impact of large upcoming company public listings and corporate bond sales remains uncertain.",
+ "stories": [
+  {
+   "headline": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
+   "time": "2026-12-25T17:50:42+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Regulation"
+   ],
+   "factor_ids": [
+    13,
+    17
+   ],
+   "summary": "Serial cyber attacks targeted several lenders including Bank of Maharashtra, Indian Bank, CSB Bank, and Bank of India.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Banking stocks could face pressure as investors worry about security problems and extra technology costs.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html"
+    }
+   ]
+  },
+  {
+   "headline": "The near 94,000-crore cushion to India's FPI sell-off",
+   "time": "2026-12-26T06:00:19+05:30",
+   "factors": [
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    18
+   ],
+   "summary": "Foreign investors sold 2 trillion rupees worth of shares on stock exchanges by late December, while putting 93,882 crore rupees into new share offerings and other routes.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Large stock selling on exchanges by foreign funds keeps overall share prices under pressure.",
+   "lean": "down",
+   "sectors": [
+    "Broad Market"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html"
+    }
+   ]
+  },
+  {
+   "headline": "India’s oil demand likely to grow by 410,000 barrels/day in 2027: OPEC",
+   "time": "2026-12-25T20:38:23+05:30",
+   "factors": [
+    "Crude oil",
+    "GDP and growth"
+   ],
+   "factor_ids": [
+    8,
+    10
+   ],
+   "summary": "OPEC projects India's oil demand to grow by 410,000 barrels per day in 2027, driven by higher diesel use and infrastructure activity.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Energy and oil companies may benefit from higher fuel sales volume across the country.",
+   "lean": "up",
+   "sectors": [
+    "Oil & Gas",
+    "Energy"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/indias-oil-demand-likely-to-grow-by-410000-barrelsday-in-2027-opec/article71856712.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Corporate bond issuances may not be met with adequate demand",
+   "time": "2026-12-25T20:44:33+05:30",
+   "factors": [
+    "Indian bond market",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    14,
+    13
+   ],
+   "summary": "Companies plan to issue 11.5 lakh crore rupees in corporate bonds next financial year, but Axis Mutual Fund warns investor demand may fall short.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher borrowing costs for companies struggling to raise loan money could lower their profit margins.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
+   "time": "2026-12-25T22:18:48+05:30",
+   "factors": [
+    "Corporate events",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    31,
+    18
+   ],
+   "summary": "Engineering firm Quest Global has submitted papers to raise 10,766 crore rupees through a initial public offering of shares.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Large new share sales give buyers more choices but rarely move the main index on their own.",
+   "lean": "little",
+   "sectors": [
+    "IT & Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "456% return in 1 year: Sterlite Tech bags ₹906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
+   "time": "2026-12-25T16:58:09+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Sterlite Technologies won orders worth 906 crore rupees to supply optical fiber equipment through June 2027.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Telecom equipment suppliers may see buying interest due to healthy future sales visibility.",
+   "lean": "up",
+   "sectors": [
+    "Telecommunications"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/456-return-in-1-year-sterlite-tech-bags-rs-906-cr-hyperscaler-order-will-optical-fibre-demand-drive-growth-in-2027-11798197852374.html"
+    }
+   ]
+  },
+  {
+   "headline": "Upcoming PSU dividend record dates next week, Dec 28-Jan 1 : Indian Oil, IRCON, RVNL and IRCTC - Amount, stock returns",
+   "time": "2026-12-25T21:15:13+05:30",
+   "factors": [
+    "Corporate events"
+   ],
+   "factor_ids": [
+    31
+   ],
+   "summary": "Government-owned companies Indian Oil, IRCON, RVNL, and IRCTC have scheduled record dates for dividend payments in late December and early January.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Dividend payouts usually attract income-seeking investors to state-run company shares.",
+   "lean": "up",
+   "sectors": [
+    "Public Sector Undertakings",
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi's certification reset gives SIF distribution a boost, enrolments rise",
+   "time": "2026-12-25T22:12:58+05:30",
+   "factors": [
+    "Regulation",
+    "Domestic investment"
+   ],
+   "factor_ids": [
+    17,
+    19
+   ],
+   "summary": "SEBI introduced a single test for mutual fund and specialized investment distributors, causing monthly distributor registrations to double.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Having more registered seller agents can increase regular household savings flowing into share markets over time.",
+   "lean": "up",
+   "sectors": [
+    "Financial Services",
+    "Asset Management"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/sebi-s-certification-reset-gives-sif-distribution-a-boost-enrolments-rise-126122500497_1.html"
+    }
+   ]
+  },
+  {
+   "headline": "RR Kabel shares fall 38% in 3 months - Is cable stock a value buy now? Choice sees 50% returns; check target price",
+   "time": "2026-12-25T21:39:02+05:30",
+   "factors": [
+    "Other commodities",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    9,
+    20
+   ],
+   "summary": "RR Kabel stock dropped nearly 39 percent over three months due to fluctuating copper prices and reduced store inventories.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Weakness in individual electrical wire makers has a very small impact on the broad market index.",
+   "lean": "little",
+   "sectors": [
+    "Consumer Durables",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/rr-kabel-shares-fall-38-in-3-months-is-cable-stock-a-value-buy-now-choice-sees-50-returns-check-target-price-11798214784818.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "none",
+  "2": "none",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "none",
+  "8": "found",
+  "9": "found",
+  "10": "found",
+  "11": "none",
+  "12": "none",
+  "13": "found",
+  "14": "found",
+  "15": "none",
+  "16": "none",
+  "17": "found",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "none",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar."
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 1,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T17:00:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-24T16:50:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 0,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-22T02:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 18,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-26T12:30:41+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 16,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-26T12:27:07+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 3,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T22:23:12+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 5,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T20:44:33+05:30"
+  }
+ }
+}
