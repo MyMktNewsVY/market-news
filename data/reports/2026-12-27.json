@@ -1,0 +1,264 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 27 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-27T13:45:24.781183+05:30",
+ "window_start": "2026-12-26T15:00:00+05:30",
+ "cutoff": "2026-12-27T07:30:00+05:30",
+ "quick_read": "Lower crude oil prices could help Indian companies by reducing fuel and raw material costs. However, recent weekly drops in the main index may keep traders cautious if selling continues near key support marks. It remains unclear how internal share transfers at large companies like Reliance will shift broader sentiment.",
+ "stories": [
+  {
+   "headline": "Dalal Street Week Ahead: Can bulls regain control in final week of 2026?",
+   "time": "2026-12-26T15:07:44+05:30",
+   "factors": [
+    "Technical trends",
+    "Price and volume"
+   ],
+   "factor_ids": [
+    24,
+    27
+   ],
+   "summary": "The Nifty index fell by 448 points over the shortened trading week.\nSelling near record high marks prevented the index from rising further.\nThe index ended the week close to its lowest point of the week.\nA market measure tracking expected price swings dropped 5.45 percent to 12.66.\nMarket analysts see a support floor near 25,000 and price hurdles around 25,750 to 26,000.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Broad Market"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-can-bulls-regain-control-in-final-week-of-2026/articleshow/137056695.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Crude Check: Bears thwart recovery",
+   "time": "2026-12-26T21:57:51+05:30",
+   "factors": [
+    "Crude oil"
+   ],
+   "factor_ids": [
+    8
+   ],
+   "summary": "This item contains only a headline and one brief line.\nIt notes that crude oil prices failed to continue an upward bounce.\nIt states that crude oil prices appear open to further price drops.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Falling oil prices could reduce fuel bills for India, which may help paint makers, tyre companies, and oil marketing firms earn better profits.",
+   "lean": "up",
+   "sectors": [
+    "Oil & Gas",
+    "Paints",
+    "Automobiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/portfolio/commodity-analysis/crude-checkbears-thwart-recovery/article71858591.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
+   "time": "2026-12-26T16:51:48+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    21,
+    31
+   ],
+   "summary": "Reliance Industries plans to acquire a 52.86 percent stake in Hathway Cable and Datacom.\nThe transaction involves buying up to 93.57 crore shares.\nThe acquisition will take place as a transfer within the promoter group.\nThe shares will be transferred from three existing promoter group entities.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Because this is an internal transfer among promoter entities, it may have little direct effect on the main earnings or stock price of Reliance Industries.",
+   "lean": "unclear",
+   "sectors": [
+    "Telecom",
+    "Media"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html"
+    }
+   ]
+  },
+  {
+   "headline": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
+   "time": "2026-12-26T21:51:29+05:30",
+   "factors": [
+    "Rupee",
+    "External balances"
+   ],
+   "factor_ids": [
+    7,
+    32
+   ],
+   "summary": "India's total foreign exchange reserves fell by 1.17 billion dollars.\nTotal reserves remained strong at 700.87 billion dollars.\nA 2.1 billion dollar drop in the value of gold holdings caused the overall decline.\nForeign currency assets increased, but not enough to cover the fall in gold value.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Total reserves are still very high at over 700 billion dollars, so this minor weekly dip is unlikely to disturb the rupee or stock markets.",
+   "lean": "little",
+   "sectors": [
+    "Economy"
+   ],
+   "unverified_figures": [
+    "700"
+   ],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
+    }
+   ]
+  },
+  {
+   "headline": "Grasim Industries to raise up to ₹1,380 crore via NCDs from ADB",
+   "time": "2026-12-26T15:05:29+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    21,
+    31
+   ],
+   "summary": "Grasim Industries plans to raise up to 1,380 crore rupees.\nThe company will raise this money by issuing debt bonds to the Asian Development Bank.\nDetails on when the loan will be repaid have not yet been decided.\nOther fees and special conditions linked to the bonds are also not yet finalized.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: The borrowing helps Grasim fund its plans, but the size of the loan is relatively small compared to the overall market index.",
+   "lean": "little",
+   "sectors": [
+    "Cement",
+    "Commodities"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/grasim-industries-to-raise-up-to-1380-crore-via-ncds-from-adb/article71858684.ece"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "none",
+  "2": "none",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "unverified",
+  "7": "found",
+  "8": "found",
+  "9": "unverified",
+  "10": "none",
+  "11": "none",
+  "12": "none",
+  "13": "none",
+  "14": "none",
+  "15": "none",
+  "16": "none",
+  "17": "none",
+  "18": "none",
+  "19": "none",
+  "20": "none",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "found",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "found",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "found",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: Dalal Street Week Ahead: Can bulls regain control in final w",
+  "Check figures 700 (not found in the source text we read): India's forex reserves fall by $1.17 billion: Why gold holdi"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-25T17:00:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-24T16:50:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 0,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-22T02:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 3,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-27T10:00:00+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 11,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-27T13:08:41+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-27T12:07:40+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 10,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-27T11:58:42+05:30"
+  }
+ }
+}
