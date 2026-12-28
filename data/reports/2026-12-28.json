@@ -1,0 +1,409 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 28 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-28T14:53:22.783161+05:30",
+ "window_start": "2026-12-27T15:00:00+05:30",
+ "cutoff": "2026-12-28T07:30:00+05:30",
+ "quick_read": "What may help: Strong festive sales for quick-commerce platforms and steady gains in US markets could support market sentiment. What may hurt: Global trade friction over technology rules and high US interest rate expectations may cause investor caution. What is unclear: The impact of upcoming bank fundraising decisions and domestic economic data remains uncertain.",
+ "stories": [
+  {
+   "headline": "What will move Indian stock markets this week? US Fed minutes, IIP data, crude oil prices among key triggers - List",
+   "time": "2026-12-27T16:39:56+05:30",
+   "factors": [
+    "Global markets",
+    "US monetary policy",
+    "Crude oil",
+    "GDP and growth",
+    "Event calendar"
+   ],
+   "factor_ids": [
+    1,
+    2,
+    8,
+    10,
+    35
+   ],
+   "summary": "Indian stock markets face key triggers in the final trading week of the year.\nInvestors will focus on US central bank meeting notes and India's industrial production data.\nCrude oil price trends and monthly vehicle sales numbers will also be tracked.\nForeign investor activity will continue to influence domestic market sentiment.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Market movement will depend on upcoming economic data and global interest rate signals.",
+   "lean": "unclear",
+   "sectors": [
+    "Automobiles",
+    "Energy",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/stock-market-this-week-us-fed-minutes-iip-data-crude-oil-prices-among-key-triggers-for-final-week-of-2026-11798367769817.html"
+    }
+   ]
+  },
+  {
+   "headline": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
+   "time": "2026-12-27T18:47:45+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks",
+    "Sector rotation"
+   ],
+   "factor_ids": [
+    20,
+    21,
+    23
+   ],
+   "summary": "Indian IT firms are forming partnerships with artificial intelligence firms OpenAI and Anthropic.\nThis comes after AI tools created concerns among technology investors during the year.\nThe Indian software industry is valued at 315 billion US dollars.\nCompanies are using these deals to protect existing revenues and explore new growth areas.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: New artificial intelligence partnerships could rebuild investor confidence in major Indian IT exporters.",
+   "lean": "up",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html"
+    }
+   ]
+  },
+  {
+   "headline": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+   "time": "2026-12-27T19:10:50+05:30",
+   "factors": [
+    "Global markets",
+    "US monetary policy"
+   ],
+   "factor_ids": [
+    1,
+    2
+   ],
+   "summary": "US stock markets closed a second consecutive week with gains.\nThe Dow Jones index rose 1.95 percent while the S&P 500 gained 1.78 percent.\nInvestors are waiting for US central bank meeting notes to understand future interest rate plans.\nTrading volume remains quiet during the year-end holiday period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Positive performance in major US indexes generally supports investor sentiment across global markets.",
+   "lean": "up",
+   "sectors": [
+    "Information Technology",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-this-week-wall-street-ends-2nd-straight-week-in-green-will-santa-rally-extend-another-week-11798376249416.html"
+    }
+   ]
+  },
+  {
+   "headline": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
+   "time": "2026-12-28T06:43:04+05:30",
+   "factors": [
+    "Global markets",
+    "China and global growth",
+    "Geopolitics and trade"
+   ],
+   "factor_ids": [
+    1,
+    5,
+    6
+   ],
+   "summary": "Global stock markets started the final week of the year with caution.\nA proposed US law to restrict China's access to computer chips raised concerns of trade disputes.\nThe US dollar remained stable as investors waited for US central bank meeting notes.\nUncertainty around technology trade weighed on artificial intelligence stocks worldwide.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Trade tensions between major world economies over technology can create global market pressure.",
+   "lean": "down",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms"
+    }
+   ]
+  },
+  {
+   "headline": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
+   "time": "2026-12-27T20:04:02+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    13,
+    20,
+    31
+   ],
+   "summary": "YES Bank announced that its board of directors will meet on December 30.\nThe board will evaluate a proposal to raise funds through a preferential share allotment.\nShares of the lender have risen more than 11 percent over the past month.\nThe bank is planning capital raising to support its future growth.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Raising new capital strengthens a bank's balance sheet, but issuing new shares can reduce value per share for current owners.",
+   "lean": "unclear",
+   "sectors": [
+    "Banks",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/yes-bank-fundraising-plan-board-to-meet-soon-to-explore-preferential-allotment-other-routes-to-raise-funds-11798380224632.html"
+    }
+   ]
+  },
+  {
+   "headline": "Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
+   "time": "2026-12-27T17:51:46+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks"
+   ],
+   "factor_ids": [
+    20,
+    21
+   ],
+   "summary": "Eternal, the parent company of Blinkit and Zomato, recorded over 500 crore rupees in net order value on Christmas Day.\nMore than one crore customers placed orders across its food delivery and quick-commerce apps.\nOrder demand was spread across Blinkit, Zomato, and District platforms.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: High order numbers show strong consumer spending, which supports retail and consumer services companies.",
+   "lean": "up",
+   "sectors": [
+    "Consumer Services",
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/eternal-stock-in-focus-on-monday-after-hitting-rs-500-cr-order-milestone-across-blinkit-zomato-district-on-christmas-11798372157219.html"
+    }
+   ]
+  },
+  {
+   "headline": "Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details",
+   "time": "2026-12-27T16:18:21+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Vedanta Aluminium announced a share buyback plan of up to 8 crore shares.\nThe company set the buyback price at 425 rupees per share for a total value of 3,400 crore rupees.\nThe record date to qualify for the buyback offer is December 29, 2026.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: A large cash return to shareholders through a buyback can offer support to metal sector stocks.",
+   "lean": "up",
+   "sectors": [
+    "Metals & Mining"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html"
+    }
+   ]
+  },
+  {
+   "headline": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
+   "time": "2026-12-27T17:18:23+05:30",
+   "factors": [
+    "US monetary policy",
+    "US dollar",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    2,
+    4,
+    9
+   ],
+   "summary": "Gold prices dropped 0.6 percent in a week to 1,25,344 rupees.\nSilver prices fell 0.83 percent to 1,50,138 rupees.\nA stronger US dollar and expectations of higher US interest rates reduced precious metal demand.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Falling precious metal prices mainly affect gold loan providers and jewelers, with limited impact on the broad index.",
+   "lean": "little",
+   "sectors": [
+    "Financial Services",
+    "Consumer Durables"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html"
+    }
+   ]
+  },
+  {
+   "headline": "Olectra Greentech shares in focus as company bags ₹800-crore order for 700 electric buses; stock down 19% in 2026",
+   "time": "2026-12-27T15:57:27+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Olectra Greentech secured an order worth around 800 crore rupees for 700 electric buses.\nThe contract was awarded by Bengaluru Metropolitan Transport Corporation to its subsidiary Evey Trans.\nThe deal includes 12 years of bus maintenance services.\nDeliveries are scheduled to take place over a 20-month period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: While positive for the specific bus manufacturer, the contract size is too small to impact the main stock index.",
+   "lean": "little",
+   "sectors": [
+    "Automobiles",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/olectra-greentech-shares-in-focus-as-company-bags-rs-800-crore-order-for-700-electric-buses-stock-down-19-in-2026-11798365428142.html"
+    }
+   ]
+  },
+  {
+   "headline": "Indian Oil dividend record date this week: Maharatna PSU to reward investors - Check amount, timeline and other details",
+   "time": "2026-12-27T16:57:05+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Indian Oil Corporation declared an interim dividend of 3 rupees per share for the financial year 2026-27.\nThe company selected December 30, 2026, as the record date.\nDividend payments will be completed within 30 days of announcement.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Little effect on Nifty: Routine dividend payments provide income to shareholders but rarely move the overall stock index.",
+   "lean": "little",
+   "sectors": [
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "found",
+  "3": "none",
+  "4": "found",
+  "5": "found",
+  "6": "found",
+  "7": "none",
+  "8": "found",
+  "9": "found",
+  "10": "found",
+  "11": "none",
+  "12": "none",
+  "13": "found",
+  "14": "none",
+  "15": "none",
+  "16": "none",
+  "17": "none",
+  "18": "none",
+  "19": "none",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "found",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "found",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar."
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-28T12:15:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-24T16:50:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 0,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-22T02:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 19,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 6,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-28T14:30:23+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 2,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-28T14:42:37+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-28T14:25:53+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 4,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-28T14:40:10+05:30"
+  }
+ }
+}
