@@ -1,0 +1,355 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 29 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-29T14:38:11.303263+05:30",
+ "window_start": "2026-12-28T15:00:00+05:30",
+ "cutoff": "2026-12-29T07:30:00+05:30",
+ "quick_read": "Strong foreign interest in Indian banks and steady home sales may support the market. High oil prices, cash shortages in banks, and a falling rupee could create pressure on stocks. Tensions between major global powers and high stock prices in smaller companies leave the market direction unclear.",
+ "stories": [
+  {
+   "headline": "Upbeat dollar drags rupee to one-month low of 93.49",
+   "time": "2026-12-28T15:53:30+05:30",
+   "factors": [
+    "Rupee",
+    "US dollar"
+   ],
+   "factor_ids": [
+    7,
+    4
+   ],
+   "summary": "The Indian rupee fell 0.6 percent against the US dollar in a single day. It closed at a low level of 93.4950 per dollar. This is the biggest one-day drop for the rupee since July. A stronger US dollar drove the fall in the Indian currency.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "May hurt Nifty: A weaker rupee makes imports costlier for Indian firms and can prompt foreign investors to pull funds out of Indian stocks.",
+   "lean": "down",
+   "sectors": [
+    "Foreign Exchange",
+    "Importers",
+    "Exporters"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/upbeat-dollar-drags-rupee-to-one-month-low-of-9349/article71864715.ece"
+    },
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms"
+    }
+   ]
+  },
+  {
+   "headline": "HDFC Bank shares set to end 12-year winning streak in 2026 despite 26% rebound from year's low: What went wrong?",
+   "time": "2026-12-28T15:17:25+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Heavyweight stocks",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    20,
+    21,
+    13
+   ],
+   "summary": "HDFC Bank shares are down 13.5 percent in 2026 despite a 26 percent recovery from the year's lowest price. This decline breaks a 12-year streak of annual share price gains for the bank. Investors expressed concerns over leadership changes and governance issues. Profit growth questions also weighed on the stock.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: HDFC Bank carries a large weight in the index, so its weakness drags down the overall market.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-shares-set-to-end-12-year-winning-streak-in-2026-despite-26-rebound-from-years-low-what-went-wrong-11798449793341.html"
+    }
+   ]
+  },
+  {
+   "headline": "Japan's SMFG plans to raise stake in Yes Bank; open offer, fresh equity issue likely: Report. Shares up 18% in December",
+   "time": "2026-12-28T17:00:09+05:30",
+   "factors": [
+    "Foreign investment",
+    "Corporate events",
+    "Banking and liquidity"
+   ],
+   "factor_ids": [
+    18,
+    31,
+    13
+   ],
+   "summary": "Japan's Sumitomo Mitsui Financial Group plans to raise its stake in Yes Bank. It intends to increase ownership from 25 percent to between 60 and 62 percent. This move would make the Indian lender a subsidiary of the Japanese group. Yes Bank shares have gained 18 percent in December.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Large investment by a major foreign bank boosts confidence in the Indian banking sector.",
+   "lean": "up",
+   "sectors": [
+    "Banking"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/japans-smfg-plans-to-raise-stake-in-yes-bank-open-offer-fresh-equity-issue-likely-report-shares-up-18-in-december-11798452941983.html"
+    }
+   ]
+  },
+  {
+   "headline": "Housing sales rise 1% to 3.99 lakh units in 2026; value up 2% to Rs 6.13 lakh cr: Anarock",
+   "time": "2026-12-28T15:42:01+05:30",
+   "factors": [
+    "Inflation and consumption",
+    "GDP and growth"
+   ],
+   "factor_ids": [
+    11,
+    10
+   ],
+   "summary": "Housing sales in seven major Indian cities rose 1 percent in 2026 to 3.99 lakh units. Total sales value increased 2 percent to 6.13 lakh crore rupees. Average house prices rose by 7 percent across these cities. Developers launched a record number of new homes, raising new supply by 12 percent.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Steady demand for housing supports earnings for real estate companies and related building material firms.",
+   "lean": "up",
+   "sectors": [
+    "Real Estate",
+    "Housing Finance"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/housing-sales-rise-1-to-3-99-lakh-units-in-2026-value-up-2-to-rs-6-13-lakh-cr-anarock/articleshow/137106118.cms"
+    }
+   ]
+  },
+  {
+   "headline": "India bonds hemmed in by oil risks, cash crunch",
+   "time": "2026-12-28T18:54:44+05:30",
+   "factors": [
+    "Crude oil",
+    "Banking and liquidity",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    8,
+    13,
+    14
+   ],
+   "summary": "Indian government bond prices showed little movement as crude oil prices remained elevated. Brent crude oil stayed above 90 dollars per barrel. Indian banks faced a cash deficit (shortage of available funds) of 3.53 trillion rupees. Yields (interest returns) on 10-year government bonds rose to 7.2736 percent.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Expensive oil and cash shortages at banks can raise borrowing costs for businesses.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Oil & Gas"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms"
+    }
+   ]
+  },
+  {
+   "headline": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+   "time": "2026-12-28T21:31:10+05:30",
+   "factors": [
+    "Global markets",
+    "Geopolitics and trade",
+    "China and global growth"
+   ],
+   "factor_ids": [
+    1,
+    6,
+    5
+   ],
+   "summary": "US stock markets fell as proposed US laws to limit AI chip exports to China weighed on tech companies. Shares of major technology firms like Nvidia and Intel dropped. US President Donald Trump stated he will allow the chip legislation to pass. Geopolitical uncertainty also increased following US military strikes on Cuba facilities.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Weakness in global technology stocks and rising geopolitical conflict can harm investor mood in India.",
+   "lean": "down",
+   "sectors": [
+    "Information Technology"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms"
+    }
+   ]
+  },
+  {
+   "headline": "India’s rabi sowing tops 90% of normal area, even as wheat acreage trails by 10%",
+   "time": "2026-12-28T22:04:54+05:30",
+   "factors": [
+    "Inflation and consumption",
+    "GDP and growth"
+   ],
+   "factor_ids": [
+    11,
+    10
+   ],
+   "summary": "Sowing for winter crops in India has crossed 90 percent of normal farmland area. Oilseed planting showed strong growth during the week. Paddy rice sowing is lagging behind usual levels. Wheat planting area is currently 10 percent lower than normal.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Good overall crop planting helps farm income, but lower wheat area could keep food price worries alive.",
+   "lean": "unclear",
+   "sectors": [
+    "Agriculture",
+    "Consumer Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece"
+    }
+   ]
+  },
+  {
+   "headline": "32 months of small-cap fund inflows: Are valuations still palatable?",
+   "time": "2026-12-29T07:22:29+05:30",
+   "factors": [
+    "Valuation",
+    "Domestic investment"
+   ],
+   "factor_ids": [
+    22,
+    19
+   ],
+   "summary": "Investors have put fresh money into small-cap mutual funds for 32 consecutive months. The price-to-earnings ratio (a measure of how expensive a stock is) for the Nifty Smallcap 250 index reached 32.5 times. This compares to 18.8 times seen in December 2021.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Very high stock prices relative to profits make smaller companies risky if company earnings fail to match expectations.",
+   "lean": "down",
+   "sectors": [
+    "Small-Cap Companies",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Business Standard Markets",
+     "url": "https://www.business-standard.com/markets/news/32-months-of-small-cap-fund-inflows-are-valuations-still-palatable-126122801159_1.html"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "none",
+  "3": "none",
+  "4": "found",
+  "5": "found",
+  "6": "found",
+  "7": "found",
+  "8": "found",
+  "9": "unverified",
+  "10": "found",
+  "11": "found",
+  "12": "none",
+  "13": "found",
+  "14": "found",
+  "15": "none",
+  "16": "none",
+  "17": "none",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
+  "22": "found",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar."
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 9,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-29T09:00:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-24T16:50:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 0,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-22T02:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 13,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-29T12:15:11+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-29T14:30:00+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 1,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-29T14:08:27+05:30"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 14,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-29T14:19:35+05:30"
+  }
+ }
+}
