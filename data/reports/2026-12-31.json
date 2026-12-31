@@ -1,0 +1,440 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 31 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-31T09:33:43.931091+05:30",
+ "window_start": "2026-12-30T15:00:00+05:30",
+ "cutoff": "2026-12-31T07:30:00+05:30",
+ "quick_read": "Fresh foreign capital in Yes Bank and strong defence export orders may help market sentiment. However, signals of higher US interest rates, a weaker rupee, and widespread year-end stock selling could put pressure on domestic shares. Regulatory warnings on mutual fund risk limits leave overall market direction unclear.",
+ "stories": [
+  {
+   "headline": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%",
+   "time": "2026-12-30T15:59:40+05:30",
+   "factors": [
+    "Banking and liquidity",
+    "Foreign investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    13,
+    18,
+    31
+   ],
+   "summary": "The board of Yes Bank approved a deal with Japan's SMBC. SMBC plans to acquire up to a 62% majority stake in the bank with an investment of up to ₹53,180 crore or more. SMBC will also merge its four Indian branches into Yes Bank, subject to regulatory approvals.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong foreign capital investment in a private bank could build market confidence and boost banking shares.",
+   "lean": "up",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
+    }
+   ]
+  },
+  {
+   "headline": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+   "time": "2026-12-31T07:19:31+05:30",
+   "factors": [
+    "Global markets",
+    "US monetary policy",
+    "US dollar"
+   ],
+   "factor_ids": [
+    1,
+    2,
+    4
+   ],
+   "summary": "Minutes from the US Federal Reserve December meeting show policymakers expect more interest rate increases in 2027. Persistent high inflation and a strong US economy were given as key reasons. Future rate decisions will depend on incoming economic data.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher US interest rates can pull foreign investment away from Indian markets and make global borrowing costlier.",
+   "lean": "down",
+   "sectors": [
+    "IT",
+    "Banking"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html"
+    }
+   ]
+  },
+  {
+   "headline": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+   "time": "2026-12-30T16:29:15+05:30",
+   "factors": [
+    "Heavyweight stocks",
+    "Price and volume",
+    "Derivatives positioning"
+   ],
+   "factor_ids": [
+    21,
+    27,
+    28
+   ],
+   "summary": "The BSE Sensex closed 635 points lower at 81,546, while the Nifty 50 index fell 196 points to 25,078. Late afternoon selling erased early morning gains across many sectors. Over 3,000 stocks on the BSE ended the trading session in the red.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Broad selling across sectors reflects weak trader sentiment and may keep share prices under pressure.",
+   "lean": "down",
+   "sectors": [
+    "All"
+   ],
+   "unverified_figures": [
+    "3000"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+   "time": "2026-12-30T15:56:48+05:30",
+   "factors": [
+    "US dollar",
+    "Rupee",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    4,
+    7,
+    8
+   ],
+   "summary": "The Indian rupee weakened by 5 paise to close at 93.68 against the US dollar. Strong dollar demand from oil companies and a rising global dollar index added pressure on the currency. The Reserve Bank of India allowed oil refiners to buy most of their required dollars directly from the open market.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Oil & Gas",
+    "IT"
+   ],
+   "unverified_figures": [
+    "93.68"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms"
+    }
+   ]
+  },
+  {
+   "headline": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
+   "time": "2026-12-30T15:44:50+05:30",
+   "factors": [
+    "Foreign investment",
+    "Domestic investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    19,
+    31
+   ],
+   "summary": "An analysis showed that shares worth nearly $100 billion across 149 companies will become free to trade by March 2027. This happens as initial public offer lock-in periods for early investors expire. Major companies with unlocking shares include SBI Funds Management and Shiprocket.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A sudden increase in available shares can create selling pressure and pull down stock prices.",
+   "lean": "down",
+   "sectors": [
+    "Financial Services",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html"
+    }
+   ]
+  },
+  {
+   "headline": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
+   "time": "2026-12-30T22:10:53+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity",
+    "Regulation"
+   ],
+   "factor_ids": [
+    12,
+    13,
+    17
+   ],
+   "summary": "The Reserve Bank of India released its Financial Stability Report highlighting risks in mutual fund schemes. It noted that 27 debt mutual fund schemes holding ₹4.18 lakh crore crossed risk safety thresholds. The report also warned about cash availability risks in small and mid-sized company equity schemes.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Tighter risk rules make funds safer for retail investors over time, but short-term caution may slow investment flows into stocks.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services",
+    "Mutual Funds"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Chinese share in India's 4.9-MT finished steel imports rises 10% in Apr-Oct",
+   "time": "2026-12-30T16:09:43+05:30",
+   "factors": [
+    "China and global growth",
+    "Geopolitics and trade",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    5,
+    6,
+    9
+   ],
+   "summary": "China's share in India's total finished steel imports grew to 31.6% during April to October 2026. This was up from 21.7% in the same period of the previous year. India imported a total of 4.9 million tonnes of finished steel during this period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher imports of cheap Chinese steel could lower domestic market prices and hurt profit margins of Indian steel producers.",
+   "lean": "down",
+   "sectors": [
+    "Metals & Mining",
+    "Steel"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/chinese-share-in-indias-49-mt-finished-steel-imports-rises-10-in-apr-oct/article71872322.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
+   "time": "2026-12-30T15:30:15+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Solar Industries India and its subsidiary won export orders worth ₹3,400 crore for defence products. The orders will be supplied over a 5-year period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Large long-term export orders give strong business income visibility to defence equipment makers.",
+   "lean": "up",
+   "sectors": [
+    "Defence",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
+   "time": "2026-12-30T19:49:28+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "Tata Group firm Tejas Networks signed an international agreement worth about $77 million. The company will supply 4G equipment, software, and services over three financial years starting from FY28. The deal is subject to specific contract conditions.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: New overseas telecom orders can boost income growth and rebuild confidence in IT hardware companies.",
+   "lean": "up",
+   "sectors": [
+    "Telecom",
+    "IT Hardware"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html"
+    }
+   ]
+  },
+  {
+   "headline": "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
+   "time": "2026-12-30T18:28:01+05:30",
+   "factors": [
+    "Regulation",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    17,
+    20
+   ],
+   "summary": "Delhi tax authorities dropped a Goods and Services Tax demand of ₹164.13 crore against RBL Bank. The demand was related to the financial year 2022-23. The ruling cancels the full tax demand along with interest and penalty charges.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Removal of unexpected tax demands lowers legal expenses and protects net profits for the bank.",
+   "lean": "up",
+   "sectors": [
+    "Banking"
+   ],
+   "unverified_figures": [
+    "2022"
+   ],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html"
+    }
+   ]
+  },
+  {
+   "headline": "India's 10-year bond posts best day in a week as oil retreats",
+   "time": "2026-12-30T17:58:01+05:30",
+   "factors": [
+    "Crude oil",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    8,
+    14
+   ],
+   "summary": "Indian government bonds rose in price as international oil prices fell. The yield on the benchmark 2036 government bond dropped to 7.2707%, its lowest level in a week. Lower yields mean borrowing costs for the government and businesses dropped slightly.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Falling government borrowing costs can reduce interest rates across the economy and support overall business growth.",
+   "lean": "up",
+   "sectors": [
+    "Banking",
+    "Infrastructure"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "found",
+  "2": "found",
+  "3": "none",
+  "4": "found",
+  "5": "found",
+  "6": "found",
+  "7": "found",
+  "8": "found",
+  "9": "found",
+  "10": "unverified",
+  "11": "unverified",
+  "12": "found",
+  "13": "found",
+  "14": "found",
+  "15": "unverified",
+  "16": "unverified",
+  "17": "found",
+  "18": "found",
+  "19": "found",
+  "20": "found",
+  "21": "found",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "found",
+  "28": "found",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "none",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "Source unavailable: PIB (Govt of India)",
+  "Source unavailable: Business Standard Markets",
+  "SEBI: 30 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Removed AI text with trading language: Rupee lingers near one-month low as dollar climbs, oil firms",
+  "Check figures 3000 (not found in the source text we read): Sensex today | Stock Market Highlights: Sensex ends 635 pts ",
+  "Check figures 93.68 (not found in the source text we read): Rupee lingers near one-month low as dollar climbs, oil firms",
+  "Check figures 2022 (not found in the source text we read): RBL Bank shares to be in focus after Delhi tax authorities d"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": true,
+   "total": 10,
+   "in_window": 1,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-31T09:00:00+05:30"
+  },
+  "RBI notifications": {
+   "ok": true,
+   "total": 10,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-29T16:25:00+05:30"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 9,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 1,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-31T00:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": false,
+   "error": "feed unreadable"
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 9,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-31T08:41:45+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 26,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-31T09:03:23+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 28,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-31T08:59:26+05:30"
+  }
+ }
+}

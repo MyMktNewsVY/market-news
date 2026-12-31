@@ -1,98 +1,220 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 30 Dec 2026 — Nifty 50",
- "generated_at": "2026-12-30T12:30:26.841806+05:30",
- "window_start": "2026-12-29T15:00:00+05:30",
- "cutoff": "2026-12-30T07:30:00+05:30",
- "quick_read": "High foreign investment in consumer and technology sectors along with RBI funding support for commercial banks may boost market sentiment. Rising crude oil prices near $91 per barrel and a weaker rupee close to 93.60 against the US dollar may put pressure on corporate profits. Higher government borrowing costs and stricter trading rules on derivative stocks create an uncertain outlook for investors.",
+ "title": "Indian Market News Brief — 31 Dec 2026 — Nifty 50",
+ "generated_at": "2026-12-31T09:33:43.931091+05:30",
+ "window_start": "2026-12-30T15:00:00+05:30",
+ "cutoff": "2026-12-31T07:30:00+05:30",
+ "quick_read": "Fresh foreign capital in Yes Bank and strong defence export orders may help market sentiment. However, signals of higher US interest rates, a weaker rupee, and widespread year-end stock selling could put pressure on domestic shares. Regulatory warnings on mutual fund risk limits leave overall market direction unclear.",
  "stories": [
   {
-   "headline": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-   "time": "2026-12-29T19:10:00+05:30",
+   "headline": "Yes Bank-SMBC deal gets board nod: Japanese lender to acquire majority stake, infuse up to ₹53,180 cr - Stock up 2.4%",
+   "time": "2026-12-30T15:59:40+05:30",
    "factors": [
-    "RBI monetary policy",
-    "Banking and liquidity"
+    "Banking and liquidity",
+    "Foreign investment",
+    "Corporate events"
    ],
    "factor_ids": [
-    12,
-    13
+    13,
+    18,
+    31
    ],
-   "summary": "The Reserve Bank of India will conduct a 14-day auction on December 30, 2026, to lend ₹1,50,000 crore to commercial banks to support short-term money needs.",
-   "confirmation": "Official source",
-   "impact": "May help Nifty: Extra cash available to commercial banks can help lower short-term interest costs and support lending.",
+   "summary": "The board of Yes Bank approved a deal with Japan's SMBC. SMBC plans to acquire up to a 62% majority stake in the bank with an investment of up to ₹53,180 crore or more. SMBC will also merge its four Indian branches into Yes Bank, subject to regulatory approvals.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong foreign capital investment in a private bank could build market confidence and boost banking shares.",
    "lean": "up",
    "sectors": [
-    "Banks",
-    "NBFCs"
+    "Banking",
+    "Financial Services"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "RBI press releases",
-     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/yes-bank-smbc-deal-gets-board-nod-japanese-lender-to-acquire-majority-stake-infuse-up-to-rs-53-180-cr-stock-up-24-11798624972914.html"
     }
    ]
   },
   {
-   "headline": "Rupee slides 2 paise to settle at 93.60 against US dollar",
-   "time": "2026-12-29T16:16:52+05:30",
+   "headline": "US Federal Reserve December meeting minutes takeaways: Why policymakers believe more rate hikes may be needed in 2027?",
+   "time": "2026-12-31T07:19:31+05:30",
    "factors": [
-    "Rupee",
-    "Crude oil",
+    "Global markets",
+    "US monetary policy",
     "US dollar"
    ],
    "factor_ids": [
-    7,
-    8,
+    1,
+    2,
     4
    ],
-   "summary": "The Indian rupee fell to 93.60 against the US dollar on Tuesday while Brent crude oil prices stood at $90.95 per barrel due to Middle East conflicts.",
+   "summary": "Minutes from the US Federal Reserve December meeting show policymakers expect more interest rate increases in 2027. Persistent high inflation and a strong US economy were given as key reasons. Future rate decisions will depend on incoming economic data.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Expensive crude oil combined with a weaker rupee increases import costs for Indian companies and can lower overall profits.",
+   "impact": "May hurt Nifty: Higher US interest rates can pull foreign investment away from Indian markets and make global borrowing costlier.",
    "lean": "down",
    "sectors": [
-    "Oil & Gas",
-    "Automotive",
-    "Paints"
+    "IT",
+    "Banking"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-2-paise-to-settle-at-93-60-against-us-dollar/articleshow/137137186.cms"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/us-federal-reserve-december-meeting-minutes-takeaways-why-policymakers-believe-more-rate-hikes-may-be-needed-in-2027-11798678198017.html"
     }
    ]
   },
   {
-   "headline": "BSE to levy 15% additional margin on 22 F&O stocks from January 1",
-   "time": "2026-12-29T19:07:27+05:30",
+   "headline": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+   "time": "2026-12-30T16:29:15+05:30",
    "factors": [
-    "Regulation",
+    "Heavyweight stocks",
+    "Price and volume",
     "Derivatives positioning"
    ],
    "factor_ids": [
-    17,
+    21,
+    27,
     28
    ],
-   "summary": "BSE will charge an extra 15% margin money on 22 stocks in the futures and options market starting January 1 to lower risk from large trading positions.",
+   "summary": "The BSE Sensex closed 635 points lower at 81,546, while the Nifty 50 index fell 196 points to 25,078. Late afternoon selling erased early morning gains across many sectors. Over 3,000 stocks on the BSE ended the trading session in the red.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Higher upfront money requirements make trading derivative contracts more costly, which can reduce total trading activity.",
+   "impact": "May hurt Nifty: Broad selling across sectors reflects weak trader sentiment and may keep share prices under pressure.",
+   "lean": "down",
+   "sectors": [
+    "All"
+   ],
+   "unverified_figures": [
+    "3000"
+   ],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+   "time": "2026-12-30T15:56:48+05:30",
+   "factors": [
+    "US dollar",
+    "Rupee",
+    "Crude oil"
+   ],
+   "factor_ids": [
+    4,
+    7,
+    8
+   ],
+   "summary": "The Indian rupee weakened by 5 paise to close at 93.68 against the US dollar. Strong dollar demand from oil companies and a rising global dollar index added pressure on the currency. The Reserve Bank of India allowed oil refiners to buy most of their required dollars directly from the open market.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Oil & Gas",
+    "IT"
+   ],
+   "unverified_figures": [
+    "93.68"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms"
+    }
+   ]
+  },
+  {
+   "headline": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
+   "time": "2026-12-30T15:44:50+05:30",
+   "factors": [
+    "Foreign investment",
+    "Domestic investment",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    18,
+    19,
+    31
+   ],
+   "summary": "An analysis showed that shares worth nearly $100 billion across 149 companies will become free to trade by March 2027. This happens as initial public offer lock-in periods for early investors expire. Major companies with unlocking shares include SBI Funds Management and Shiprocket.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A sudden increase in available shares can create selling pressure and pull down stock prices.",
    "lean": "down",
    "sectors": [
     "Financial Services",
-    "Capital Markets"
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html"
+    }
+   ]
+  },
+  {
+   "headline": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
+   "time": "2026-12-30T22:10:53+05:30",
+   "factors": [
+    "RBI monetary policy",
+    "Banking and liquidity",
+    "Regulation"
+   ],
+   "factor_ids": [
+    12,
+    13,
+    17
+   ],
+   "summary": "The Reserve Bank of India released its Financial Stability Report highlighting risks in mutual fund schemes. It noted that 27 debt mutual fund schemes holding ₹4.18 lakh crore crossed risk safety thresholds. The report also warned about cash availability risks in small and mid-sized company equity schemes.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Tighter risk rules make funds safer for retail investors over time, but short-term caution may slow investment flows into stocks.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services",
+    "Mutual Funds"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/bse-to-levy-15-additional-margin-on-22-fo-stocks-from-january-1/article71868928.ece"
+     "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece"
     }
    ]
   },
   {
-   "headline": "Solar Industries bags ₹3,400-crore defence export orders",
-   "time": "2026-12-29T16:53:52+05:30",
+   "headline": "Chinese share in India's 4.9-MT finished steel imports rises 10% in Apr-Oct",
+   "time": "2026-12-30T16:09:43+05:30",
+   "factors": [
+    "China and global growth",
+    "Geopolitics and trade",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    5,
+    6,
+    9
+   ],
+   "summary": "China's share in India's total finished steel imports grew to 31.6% during April to October 2026. This was up from 21.7% in the same period of the previous year. India imported a total of 4.9 million tonnes of finished steel during this period.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher imports of cheap Chinese steel could lower domestic market prices and hurt profit margins of Indian steel producers.",
+   "lean": "down",
+   "sectors": [
+    "Metals & Mining",
+    "Steel"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/chinese-share-in-indias-49-mt-finished-steel-imports-rises-10-in-apr-oct/article71872322.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Stocks in focus: Dixon, SBI, Info Edge, ONGC, Waaree Energies, Som Distilleries and others",
+   "time": "2026-12-30T15:30:15+05:30",
    "factors": [
     "Corporate earnings",
     "Corporate events"
@@ -101,9 +223,9 @@
     20,
     31
    ],
-   "summary": "Solar Industries secured export orders worth ₹3,400 crore from international customers for products in its defence division.",
+   "summary": "Solar Industries India and its subsidiary won export orders worth ₹3,400 crore for defence products. The orders will be supplied over a 5-year period.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Winning large international defence orders increases future sales for military suppliers and supports investor confidence in the sector.",
+   "impact": "May help Nifty: Large long-term export orders give strong business income visibility to defence equipment makers.",
    "lean": "up",
    "sectors": [
     "Defence",
@@ -113,202 +235,121 @@
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/solar-industries-bags-3400-crore-defence-export-orders/article71868498.ece"
+     "url": "https://www.thehindubusinessline.com/markets/stocks-in-focus-dixon-sbi-info-edge-ongc-waaree-energies-som-distilleries-and-others/article71871126.ece"
     }
    ]
   },
   {
-   "headline": "India bonds slide as US debt selloff compounds supply pain",
-   "time": "2026-12-29T19:15:47+05:30",
+   "headline": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
+   "time": "2026-12-30T19:49:28+05:30",
    "factors": [
-    "Indian bond market",
-    "Government policy"
+    "Corporate earnings",
+    "Corporate events"
    ],
    "factor_ids": [
-    14,
-    15
+    20,
+    31
    ],
-   "summary": "Yields on Indian government 2036 bonds rose to 7.3025% as US bond yields climbed and the Indian government asked parliament for permission to spend an extra ₹1.1 trillion.",
+   "summary": "Tata Group firm Tejas Networks signed an international agreement worth about $77 million. The company will supply 4G equipment, software, and services over three financial years starting from FY28. The deal is subject to specific contract conditions.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Higher government borrowing costs generally push up interest rates for corporate loans and home loans across the economy.",
-   "lean": "down",
+   "impact": "May help Nifty: New overseas telecom orders can boost income growth and rebuild confidence in IT hardware companies.",
+   "lean": "up",
    "sectors": [
-    "Banks",
-    "Real Estate",
+    "Telecom",
+    "IT Hardware"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html"
+    }
+   ]
+  },
+  {
+   "headline": "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
+   "time": "2026-12-30T18:28:01+05:30",
+   "factors": [
+    "Regulation",
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    17,
+    20
+   ],
+   "summary": "Delhi tax authorities dropped a Goods and Services Tax demand of ₹164.13 crore against RBL Bank. The demand was related to the financial year 2022-23. The ruling cancels the full tax demand along with interest and penalty charges.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Removal of unexpected tax demands lowers legal expenses and protects net profits for the bank.",
+   "lean": "up",
+   "sectors": [
+    "Banking"
+   ],
+   "unverified_figures": [
+    "2022"
+   ],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html"
+    }
+   ]
+  },
+  {
+   "headline": "India's 10-year bond posts best day in a week as oil retreats",
+   "time": "2026-12-30T17:58:01+05:30",
+   "factors": [
+    "Crude oil",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    8,
+    14
+   ],
+   "summary": "Indian government bonds rose in price as international oil prices fell. The yield on the benchmark 2036 government bond dropped to 7.2707%, its lowest level in a week. Lower yields mean borrowing costs for the government and businesses dropped slightly.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Falling government borrowing costs can reduce interest rates across the economy and support overall business growth.",
+   "lean": "up",
+   "sectors": [
+    "Banking",
     "Infrastructure"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
-   "time": "2026-12-29T17:14:28+05:30",
-   "factors": [
-    "Heavyweight stocks",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    21,
-    20
-   ],
-   "summary": "Tata Group companies lost about ₹3.02 lakh crore in total market value during 2026, with tech firm TCS accounting for 88% of the loss due to weaker client technology spending.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Sharp market value losses in major IT companies heavily drag down overall stock market performance because they carry high weights in indices.",
-   "lean": "down",
-   "sectors": [
-    "IT",
-    "Conglomerates"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/tata-groups-2026-roller-coaster-rs-3-lakh-crore-market-cap-loss-tcs-selloff-and-10-defining-events-experts-decode-11798540573395.html"
-    }
-   ]
-  },
-  {
-   "headline": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
-   "time": "2026-12-29T15:17:25+05:30",
-   "factors": [
-    "Corporate events",
-    "Corporate earnings"
-   ],
-   "factor_ids": [
-    31,
-    20
-   ],
-   "summary": "Shares of HUDCO rose 7% following news of a $300 million loan from AIIB for infrastructure in Amaravati and a ₹5,000 crore commitment for the Dharavi redevelopment project.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Securing large long-term loans and funding major infrastructure projects improves long-term income prospects for government financial firms.",
-   "lean": "up",
-   "sectors": [
-    "NBFCs",
-    "Infrastructure",
-    "Real Estate"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Mint Markets",
-     "url": "https://www.livemint.com/market/stock-market-news/hudco-share-price-jumps-7-still-down-32-in-2026-relief-rally-or-fresh-uptrend-check-support-and-resistance-levels-11798533667978.html"
-    }
-   ]
-  },
-  {
-   "headline": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-   "time": "2026-12-29T18:19:59+05:30",
-   "factors": [
-    "Corporate earnings",
-    "Valuation"
-   ],
-   "factor_ids": [
-    20,
-    22
-   ],
-   "summary": "Shares of 17 non-banking financial companies out of 21 in the Nifty NBFC index dropped by up to 30% over a three-month period.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Lower stock prices bring down company valuations, which could attract bargain-seeking investors to financial shares.",
-   "lean": "up",
-   "sectors": [
-    "NBFCs",
-    "Housing Finance"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/nbfc-stocks-down-up-to-30-in-3-months-incred-sees-up-to-70-upside-in-these-9-stocks-time-to-buy/slideshow/137141461.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
-   "time": "2026-12-29T20:01:22+05:30",
-   "factors": [
-    "Regulation",
-    "Government policy"
-   ],
-   "factor_ids": [
-    17,
-    15
-   ],
-   "summary": "SEBI announced new advertising rules requiring online bond platforms to display risk warnings clearly and refrain from promising guaranteed returns starting April 2027.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Explanation withheld.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms"
-    }
-   ]
-  },
-  {
-   "headline": "India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports",
-   "time": "2026-12-29T21:40:13+05:30",
-   "factors": [
-    "Government policy",
-    "Inflation and consumption"
-   ],
-   "factor_ids": [
-    15,
-    11
-   ],
-   "summary": "India extended stockholding limits for large commercial sugar buyers until March 2027, allowing them to keep sugar equal to 15 days of consumption.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Little effect on Nifty: Stock limits help control domestic sugar prices and prevent sudden shortages without significantly altering broad market returns.",
-   "lean": "little",
-   "sectors": [
-    "Sugar",
-    "FMCG"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/india-extends-sugar-stockholding-limits-for-bulk-consumers-till-march-2027-eases-norms-for-imports/article71869304.ece"
+     "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms"
     }
    ]
   }
  ],
  "factor_status": {
-  "1": "none",
-  "2": "none",
+  "1": "found",
+  "2": "found",
   "3": "none",
   "4": "found",
-  "5": "unverified",
-  "6": "unverified",
+  "5": "found",
+  "6": "found",
   "7": "found",
   "8": "found",
-  "9": "unverified",
-  "10": "none",
-  "11": "found",
+  "9": "found",
+  "10": "unverified",
+  "11": "unverified",
   "12": "found",
   "13": "found",
   "14": "found",
-  "15": "found",
-  "16": "none",
+  "15": "unverified",
+  "16": "unverified",
   "17": "found",
-  "18": "none",
-  "19": "none",
+  "18": "found",
+  "19": "found",
   "20": "found",
   "21": "found",
-  "22": "found",
+  "22": "none",
   "23": "none",
   "24": "unverified",
   "25": "unverified",
   "26": "unverified",
-  "27": "unverified",
+  "27": "found",
   "28": "found",
   "29": "unverified",
   "30": "unverified",
@@ -320,26 +361,29 @@
   "36": "none"
  },
  "gaps": [
+  "Source unavailable: PIB (Govt of India)",
   "Source unavailable: Business Standard Markets",
   "SEBI: 30 items skipped because no publish time was given",
-  "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Removed AI text with trading language: Sebi tightens advertising rules for online bond platforms, m"
+  "Removed AI text with trading language: Rupee lingers near one-month low as dollar climbs, oil firms",
+  "Check figures 3000 (not found in the source text we read): Sensex today | Stock Market Highlights: Sensex ends 635 pts ",
+  "Check figures 93.68 (not found in the source text we read): Rupee lingers near one-month low as dollar climbs, oil firms",
+  "Check figures 2022 (not found in the source text we read): RBL Bank shares to be in focus after Delhi tax authorities d"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": true,
    "total": 10,
-   "in_window": 8,
+   "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-30T10:20:00+05:30"
+   "newest": "2026-12-31T09:00:00+05:30"
   },
   "RBI notifications": {
    "ok": true,
    "total": 10,
-   "in_window": 9,
+   "in_window": 0,
    "no_time": 0,
    "fresh": true,
    "newest": "2026-12-29T16:25:00+05:30"
@@ -347,7 +391,7 @@
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 7,
+   "in_window": 9,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -358,31 +402,27 @@
    "in_window": 1,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-30T00:30:00+05:30"
+   "newest": "2026-12-31T00:30:00+05:30"
   },
   "PIB (Govt of India)": {
-   "ok": true,
-   "total": 20,
-   "in_window": 20,
-   "no_time": 20,
-   "fresh": true,
-   "newest": null
+   "ok": false,
+   "error": "feed unreadable"
   },
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 13,
+   "in_window": 9,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-30T12:15:50+05:30"
+   "newest": "2026-12-31T08:41:45+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 7,
+   "in_window": 26,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-30T12:16:54+05:30"
+   "newest": "2026-12-31T09:03:23+05:30"
   },
   "Business Standard Markets": {
    "ok": false,
@@ -391,10 +431,10 @@
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 14,
+   "in_window": 28,
    "no_time": 0,
    "fresh": true,
-   "newest": "2026-12-30T12:09:09+05:30"
+   "newest": "2026-12-31T08:59:26+05:30"
   }
  }
 }
