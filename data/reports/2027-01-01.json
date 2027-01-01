@@ -1,0 +1,340 @@
+{
+ "status": "ok",
+ "title": "Indian Market News Brief — 01 Jan 2027 — Nifty 50",
+ "generated_at": "2027-01-01T14:51:10.132877+05:30",
+ "window_start": "2026-12-31T15:00:00+05:30",
+ "cutoff": "2027-01-01T07:30:00+05:30",
+ "quick_read": "Tax-free imports on cotton and higher global copper prices may support textile and metal companies. However, high crude oil prices and a weaker rupee against the US dollar put pressure on the broader market. At the same time, new stock market rules for initial share offerings and gas supply uncertainties create mixed expectations.",
+ "stories": [
+  {
+   "headline": "Polycab ends 8% higher as copper stocks rally on US tariff",
+   "time": "2026-12-31T16:45:45+05:30",
+   "factors": [
+    "Geopolitics and trade",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    6,
+    9
+   ],
+   "summary": "The US government announced a 15% import tax on refined copper starting January 1, 2027. International copper prices rose after the decision. Shares of Indian wire and cable companies gained on the news. Higher metal prices increase revenue potential for producers but raise raw material expenses for users.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Metal producers and cable makers may see higher sales values, though increased input costs could trim margins for electrical equipment makers.",
+   "lean": "up",
+   "sectors": [
+    "Metals",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+   "time": "2026-12-31T18:38:02+05:30",
+   "factors": [
+    "Crude oil",
+    "RBI monetary policy",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    8,
+    12,
+    14
+   ],
+   "summary": "Indian government bonds recorded their worst annual performance in four years during 2026. Crude oil prices jumped 47% during the year due to conflict concerns in the Middle East. The Reserve Bank of India raised interest rates by 0.75 percentage points in the final quarter of 2026 to curb rising inflation.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Higher interest rates make loans more expensive for individuals and companies, which can slow down profit growth and consumer spending.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Housing Finance",
+    "Automobiles"
+   ],
+   "unverified_figures": [
+    "0.75"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms"
+    }
+   ]
+  },
+  {
+   "headline": "Rupee ends 2026 down 4% against dollar after volatile year, recovers from record low",
+   "time": "2026-12-31T21:22:20+05:30",
+   "factors": [
+    "Rupee",
+    "Crude oil",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    7,
+    8,
+    18
+   ],
+   "summary": "The Indian rupee fell 4% against the US dollar in 2026, ending the year at 93.46 per dollar. The currency reached a low of 96.96 per dollar in May 2026. High crude oil import costs and capital withdrawals by foreign investors drove the decline.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: A weaker rupee increases import bills for energy and raw materials, though exporters like technology firms may benefit from higher dollar earnings.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Information Technology",
+    "Pharmaceuticals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-2026-down-4-against-dollar-after-volatile-year-recovers-from-record-low/article71876300.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
+   "time": "2026-12-31T17:31:07+05:30",
+   "factors": [
+    "Government policy",
+    "Regulation"
+   ],
+   "factor_ids": [
+    15,
+    17
+   ],
+   "summary": "Market regulator SEBI has issued revised rules for public share offerings. The minimum application amount for small enterprise stock offerings has been reduced from 2 lakh rupees to 1 lakh rupees. SEBI also introduced stricter rules to monitor how companies spend the money raised from investors.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Unclear for Nifty: Lower investment thresholds may encourage more retail participation, but stricter compliance rules could delay new company listings.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms"
+    }
+   ]
+  },
+  {
+   "headline": "No communication from Qatar Energy on LNG supply from January: Petronet LNG",
+   "time": "2026-12-31T19:39:49+05:30",
+   "factors": [
+    "Crude oil",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    8,
+    31
+   ],
+   "summary": "Petronet LNG reported that it has received no confirmation from Qatar Energy regarding natural gas shipments starting in January. Petronet had previously sent a notice of emergency supply suspension to Qatar Energy in March 2026 regarding its transport ships.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Potential gas supply shortfalls could increase fuel costs for power plants, city gas networks, and manufacturing units.",
+   "lean": "down",
+   "sectors": [
+    "Oil & Gas",
+    "Utilities"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/article71876911.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Govt extends duty-free cotton imports till June 30",
+   "time": "2026-12-31T21:47:01+05:30",
+   "factors": [
+    "Other commodities",
+    "Government policy"
+   ],
+   "factor_ids": [
+    9,
+    15
+   ],
+   "summary": "The central government has extended tax-free imports of raw cotton until June 30. The policy extension aims to help local textile and clothing manufacturers manage their production expenses.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Lower raw material costs may protect profit margins for textile companies.",
+   "lean": "up",
+   "sectors": [
+    "Textiles"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece"
+    }
+   ]
+  },
+  {
+   "headline": "Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7",
+   "time": "2026-12-31T22:07:55+05:30",
+   "factors": [
+    "Other commodities",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    9,
+    31
+   ],
+   "summary": "Vedanta Aluminium announced a 3,400 crore rupee share buyback running from January 1 to January 7. The company plans to purchase 8 crore shares at 425 rupees per share. It also announced plans to double its production capacity to 60 lakh tonnes per year.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: The cash payout offer to investors and expansion plans could provide support to the stock price.",
+   "lean": "up",
+   "sectors": [
+    "Metals"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece"
+    }
+   ]
+  },
+  {
+   "headline": "SpiceJet delays overdue June-quarter results amid funding crisis",
+   "time": "2027-01-01T07:22:32+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "SpiceJet has postponed publishing its June quarter financial results to January 30. Its auditing firm resigned on December 5, citing missing financial records and uncertainty about the business staying operational. The company faces claims worth 55.46 billion rupees.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Accounting delays and auditor resignations could create cautious sentiment across airline industry stocks.",
+   "lean": "down",
+   "sectors": [
+    "Aviation"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
+    }
+   ]
+  }
+ ],
+ "factor_status": {
+  "1": "none",
+  "2": "none",
+  "3": "none",
+  "4": "none",
+  "5": "unverified",
+  "6": "found",
+  "7": "found",
+  "8": "found",
+  "9": "found",
+  "10": "none",
+  "11": "none",
+  "12": "found",
+  "13": "unverified",
+  "14": "found",
+  "15": "found",
+  "16": "none",
+  "17": "found",
+  "18": "found",
+  "19": "none",
+  "20": "found",
+  "21": "none",
+  "22": "none",
+  "23": "none",
+  "24": "unverified",
+  "25": "unverified",
+  "26": "unverified",
+  "27": "unverified",
+  "28": "unverified",
+  "29": "unverified",
+  "30": "unverified",
+  "31": "found",
+  "32": "unverified",
+  "33": "unverified",
+  "34": "unverified",
+  "35": "unverified",
+  "36": "none"
+ },
+ "gaps": [
+  "Source unavailable: RBI press releases",
+  "Source unavailable: RBI notifications",
+  "Source unavailable: Business Standard Markets",
+  "SEBI: 30 items skipped because no publish time was given",
+  "PIB (Govt of India): 20 items skipped because no publish time was given",
+  "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
+  "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
+  "Check figures 0.75 (not found in the source text we read): Indian bonds suffer worst year since 2022 on oil shock, rate"
+ ],
+ "sources_checked": {
+  "RBI press releases": {
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "RBI notifications": {
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "SEBI": {
+   "ok": true,
+   "total": 30,
+   "in_window": 24,
+   "no_time": 30,
+   "fresh": true,
+   "newest": null
+  },
+  "US Federal Reserve": {
+   "ok": true,
+   "total": 20,
+   "in_window": 0,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2026-12-31T00:30:00+05:30"
+  },
+  "PIB (Govt of India)": {
+   "ok": true,
+   "total": 20,
+   "in_window": 20,
+   "no_time": 20,
+   "fresh": true,
+   "newest": null
+  },
+  "Economic Times Markets": {
+   "ok": true,
+   "total": 50,
+   "in_window": 15,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2027-01-01T11:58:37+05:30"
+  },
+  "Mint Markets": {
+   "ok": true,
+   "total": 35,
+   "in_window": 9,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2027-01-01T14:48:21+05:30"
+  },
+  "Business Standard Markets": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "BusinessLine Markets": {
+   "ok": true,
+   "total": 60,
+   "in_window": 23,
+   "no_time": 0,
+   "fresh": true,
+   "newest": "2027-01-01T14:20:31+05:30"
+  }
+ }
+}
