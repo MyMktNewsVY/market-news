@@ -1,15 +1,16 @@
 {
- "verified_on": "2026-12-16",
+ "verified_on": "2027-01-01",
  "events": [
   {
-   "name": "India CPI inflation",
-   "date": "2027-01-12",
-   "why": "India retail inflation. Key input for RBI rate expectations.",
-   "url": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1770293210621-ADVANCE%20RELEASE%20CALENDAR%202026-27%20FINAL%2005.02.2026.pdf",
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-01-27",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
    "verified": true,
-   "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
-   "source_id": "in_cpi",
-   "checked_on": "2026-12-16"
+   "note": "From the official page: january 26–27",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
   },
   {
    "name": "RBI policy decision",
@@ -30,7 +31,7 @@
    "verified": true,
    "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
    "source_id": "in_cpi",
-   "checked_on": "2026-12-16"
+   "checked_on": "2027-01-01"
   },
   {
    "name": "India CPI inflation",
@@ -40,18 +41,84 @@
    "verified": true,
    "note": "MoSPI advance release calendar 2026-27 lists the 12th of each month. Check MoSPI if it falls on a weekend.",
    "source_id": "in_cpi",
-   "checked_on": "2026-12-16"
+   "checked_on": "2027-01-01"
+  },
+  {
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-03-17",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
+   "verified": true,
+   "note": "From the official page: march 16–17*",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
+  },
+  {
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-04-28",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
+   "verified": true,
+   "note": "From the official page: april 27–28",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
+  },
+  {
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-07-28",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
+   "verified": true,
+   "note": "From the official page: july 27–28",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
+  },
+  {
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-09-15",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
+   "verified": true,
+   "note": "From the official page: september 14–15*",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
+  },
+  {
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-10-27",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
+   "verified": true,
+   "note": "From the official page: october 26–27",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
+  },
+  {
+   "name": "US Fed (FOMC) rate decision",
+   "date": "2027-11-17",
+   "time": "2:00 PM New York time (late night in India)",
+   "why": "US interest-rate decision. Can move global markets, the dollar and foreign flows into India.",
+   "url": "https://www.chicagofed.org/utilities/about-us/federal-reserve-calendars",
+   "verified": true,
+   "note": "From the official page: november 16–17*",
+   "source_id": "fomc",
+   "checked_on": "2027-01-01"
   }
  ],
  "sources_status": {
   "rbi_mpc": {
-   "ok": true,
-   "checked_on": "2026-12-16"
+   "ok": false,
+   "checked_on": "2026-12-16",
+   "error": "no date could be verified from the page text"
   },
   "fomc": {
-   "ok": false,
-   "checked_on": "2026-12-01",
-   "error": "no date could be verified from the page text"
+   "ok": true,
+   "checked_on": "2027-01-01"
   },
   "us_cpi": {
    "ok": false,
@@ -60,7 +127,7 @@
   },
   "in_cpi": {
    "ok": true,
-   "checked_on": "2026-12-16"
+   "checked_on": "2027-01-01"
   }
  }
 }
