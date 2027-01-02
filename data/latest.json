@@ -1,140 +1,27 @@
 {
  "status": "ok",
- "title": "Indian Market News Brief — 01 Jan 2027 — Nifty 50",
- "generated_at": "2027-01-01T14:51:10.132877+05:30",
- "window_start": "2026-12-31T15:00:00+05:30",
- "cutoff": "2027-01-01T07:30:00+05:30",
- "quick_read": "Tax-free imports on cotton and higher global copper prices may support textile and metal companies. However, high crude oil prices and a weaker rupee against the US dollar put pressure on the broader market. At the same time, new stock market rules for initial share offerings and gas supply uncertainties create mixed expectations.",
+ "title": "Indian Market News Brief — 02 Jan 2027 — Nifty 50",
+ "generated_at": "2027-01-02T14:18:56.653007+05:30",
+ "window_start": "2027-01-01T15:00:00+05:30",
+ "cutoff": "2027-01-02T07:30:00+05:30",
+ "quick_read": "Higher crude oil prices above $90 and gas supply problems from Qatar may hurt Indian markets and raise costs for companies. The Indian rupee and government bond prices also fell on worries over rising world interest rates and expensive energy. On the positive side, market regulator SEBI removed extra disclosure rules for foreign investors, which may make investing easier.",
  "stories": [
   {
-   "headline": "Polycab ends 8% higher as copper stocks rally on US tariff",
-   "time": "2026-12-31T16:45:45+05:30",
+   "headline": "Petronet LNG invokes force majeure: Qatar supply uncertainty raises concerns over India's gas imports",
+   "time": "2027-01-01T17:46:15+05:30",
    "factors": [
     "Geopolitics and trade",
+    "Crude oil",
     "Other commodities"
    ],
    "factor_ids": [
     6,
+    8,
     9
    ],
-   "summary": "The US government announced a 15% import tax on refined copper starting January 1, 2027. International copper prices rose after the decision. Shares of Indian wire and cable companies gained on the news. Higher metal prices increase revenue potential for producers but raise raw material expenses for users.",
+   "summary": "Petronet LNG has declared a emergency clause called force majeure on gas supplies from Qatar. This happened due to shipping trouble in the Strait of Hormuz and damage to Qatar gas plants. Qatar is a main supplier of natural gas to India.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Metal producers and cable makers may see higher sales values, though increased input costs could trim margins for electrical equipment makers.",
-   "lean": "up",
-   "sectors": [
-    "Metals",
-    "Capital Goods"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece"
-    }
-   ]
-  },
-  {
-   "headline": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
-   "time": "2026-12-31T18:38:02+05:30",
-   "factors": [
-    "Crude oil",
-    "RBI monetary policy",
-    "Indian bond market"
-   ],
-   "factor_ids": [
-    8,
-    12,
-    14
-   ],
-   "summary": "Indian government bonds recorded their worst annual performance in four years during 2026. Crude oil prices jumped 47% during the year due to conflict concerns in the Middle East. The Reserve Bank of India raised interest rates by 0.75 percentage points in the final quarter of 2026 to curb rising inflation.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Higher interest rates make loans more expensive for individuals and companies, which can slow down profit growth and consumer spending.",
-   "lean": "down",
-   "sectors": [
-    "Banking",
-    "Housing Finance",
-    "Automobiles"
-   ],
-   "unverified_figures": [
-    "0.75"
-   ],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms"
-    }
-   ]
-  },
-  {
-   "headline": "Rupee ends 2026 down 4% against dollar after volatile year, recovers from record low",
-   "time": "2026-12-31T21:22:20+05:30",
-   "factors": [
-    "Rupee",
-    "Crude oil",
-    "Foreign investment"
-   ],
-   "factor_ids": [
-    7,
-    8,
-    18
-   ],
-   "summary": "The Indian rupee fell 4% against the US dollar in 2026, ending the year at 93.46 per dollar. The currency reached a low of 96.96 per dollar in May 2026. High crude oil import costs and capital withdrawals by foreign investors drove the decline.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: A weaker rupee increases import bills for energy and raw materials, though exporters like technology firms may benefit from higher dollar earnings.",
-   "lean": "down",
-   "sectors": [
-    "Oil & Gas",
-    "Information Technology",
-    "Pharmaceuticals"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-ends-2026-down-4-against-dollar-after-volatile-year-recovers-from-record-low/article71876300.ece"
-    }
-   ]
-  },
-  {
-   "headline": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
-   "time": "2026-12-31T17:31:07+05:30",
-   "factors": [
-    "Government policy",
-    "Regulation"
-   ],
-   "factor_ids": [
-    15,
-    17
-   ],
-   "summary": "Market regulator SEBI has issued revised rules for public share offerings. The minimum application amount for small enterprise stock offerings has been reduced from 2 lakh rupees to 1 lakh rupees. SEBI also introduced stricter rules to monitor how companies spend the money raised from investors.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "Unclear for Nifty: Lower investment thresholds may encourage more retail participation, but stricter compliance rules could delay new company listings.",
-   "lean": "unclear",
-   "sectors": [
-    "Financial Services"
-   ],
-   "unverified_figures": [],
-   "sources": [
-    {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms"
-    }
-   ]
-  },
-  {
-   "headline": "No communication from Qatar Energy on LNG supply from January: Petronet LNG",
-   "time": "2026-12-31T19:39:49+05:30",
-   "factors": [
-    "Crude oil",
-    "Corporate events"
-   ],
-   "factor_ids": [
-    8,
-    31
-   ],
-   "summary": "Petronet LNG reported that it has received no confirmation from Qatar Energy regarding natural gas shipments starting in January. Petronet had previously sent a notice of emergency supply suspension to Qatar Energy in March 2026 regarding its transport ships.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Potential gas supply shortfalls could increase fuel costs for power plants, city gas networks, and manufacturing units.",
+   "impact": "May hurt Nifty: Gas supply shortages and higher fuel costs may hurt power, fertilizer, and city gas companies in India.",
    "lean": "down",
    "sectors": [
     "Oil & Gas",
@@ -143,66 +30,162 @@
    "unverified_figures": [],
    "sources": [
     {
-     "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/no-communication-from-qatar-energy-on-lng-supply-from-january-petronet-lng/article71876911.ece"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"
     }
    ]
   },
   {
-   "headline": "Govt extends duty-free cotton imports till June 30",
-   "time": "2026-12-31T21:47:01+05:30",
+   "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+   "time": "2027-01-01T16:35:46+05:30",
    "factors": [
-    "Other commodities",
-    "Government policy"
+    "US dollar",
+    "Rupee",
+    "Crude oil"
    ],
    "factor_ids": [
-    9,
-    15
+    4,
+    7,
+    8
    ],
-   "summary": "The central government has extended tax-free imports of raw cotton until June 30. The policy extension aims to help local textile and clothing manufacturers manage their production expenses.",
-   "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: Lower raw material costs may protect profit margins for textile companies.",
-   "lean": "up",
+   "summary": "The Indian rupee fell to 93.55 against one US dollar on Friday. Crude oil prices jumped 7 percent after US officials met regarding Iran. The US dollar index reached a 22-month high level.",
+   "confirmation": "Confirmed by 2 or more outlets",
+   "impact": "May hurt Nifty: A weaker rupee and expensive crude oil make imported fuel costly, which can hurt Indian corporate profits.",
+   "lean": "down",
    "sectors": [
-    "Textiles"
+    "Oil & Gas",
+    "Forex"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-on-the-defensive-slips-to-9355-on-oil-and-dollar-worries/article71879805.ece"
+    }
+   ]
+  },
+  {
+   "headline": "US Treasury selloff drags India bonds to 2-month low",
+   "time": "2027-01-01T17:57:41+05:30",
+   "factors": [
+    "Global bond yields",
+    "Crude oil",
+    "Indian bond market"
+   ],
+   "factor_ids": [
+    3,
+    8,
+    14
+   ],
+   "summary": "Indian government bond prices fell, pushing the 10-year loan interest rate to 7.3418 percent, a two-month high. Brent crude oil rose 3.8 percent to $91.30 per barrel. US government bond interest rates also moved higher.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Rising interest rates on government loans make borrowing costlier for Indian banks and businesses.",
+   "lean": "down",
+   "sectors": [
+    "Banking",
+    "Financial Services"
+   ],
+   "unverified_figures": [
+    "10"
+   ],
+   "sources": [
+    {
+     "name": "Economic Times Markets",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/us-treasury-selloff-drags-india-bonds-to-2-month-low/articleshow/137224571.cms"
+    }
+   ]
+  },
+  {
+   "headline": "SEBI removes additional disclosure framework for FPIs and ODI subscribers with immediate effect",
+   "time": "2027-01-01T19:02:20+05:30",
+   "factors": [
+    "Regulation",
+    "Foreign investment"
+   ],
+   "factor_ids": [
+    17,
+    18
+   ],
+   "summary": "Market regulator SEBI cancelled extra disclosure rules for foreign portfolio investors with immediate effect. Foreign investors no longer need to provide detailed ownership details or rearrange investments under this framework.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "Explanation withheld.",
+   "lean": "unclear",
+   "sectors": [
+    "Financial Services",
+    "Capital Markets"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/commodities/govt-extends-duty-free-cotton-imports-till-june-30/article71877584.ece"
+     "url": "https://www.thehindubusinessline.com/markets/sebi-removes-additional-disclosure-framework-for-fpis-and-odi-subscribers-with-immediate-effect/article71880327.ece"
+    },
+    {
+     "name": "BusinessLine Markets",
+     "url": "https://www.thehindubusinessline.com/markets/sebi-scraps-additional-disclosure-norms-for-fpis-with-immediate-effect/article71880584.ece"
     }
    ]
   },
   {
-   "headline": "Vedanta Aluminium ₹3,400 crore share buyback opens January 1, closes January 7",
-   "time": "2026-12-31T22:07:55+05:30",
+   "headline": "Explained: How Polycab, KEI and RR Kabel could face margin pressure as Trump’s 15% copper tariff sends prices soaring",
+   "time": "2027-01-01T21:38:07+05:30",
    "factors": [
-    "Other commodities",
+    "Geopolitics and trade",
+    "Other commodities"
+   ],
+   "factor_ids": [
+    6,
+    9
+   ],
+   "summary": "A 15 percent US tax on copper pushed up global copper prices. Cable and wire makers like Polycab, KEI Industries, and RR Kabel rely heavily on copper. Higher raw material prices may squeeze profit margins for these makers.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May hurt Nifty: Electrical wire makers may report lower profits as raw copper becomes more expensive.",
+   "lean": "down",
+   "sectors": [
+    "Capital Goods",
+    "Consumer Durables"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
+    }
+   ]
+  },
+  {
+   "headline": "HDFC Bank shares slip on first trading session of 2027",
+   "time": "2027-01-01T18:48:15+05:30",
+   "factors": [
+    "Heavyweight stocks",
     "Corporate events"
    ],
    "factor_ids": [
-    9,
+    21,
     31
    ],
-   "summary": "Vedanta Aluminium announced a 3,400 crore rupee share buyback running from January 1 to January 7. The company plans to purchase 8 crore shares at 425 rupees per share. It also announced plans to double its production capacity to 60 lakh tonnes per year.",
+   "summary": "Shares of HDFC Bank fell on the first trading day of 2027. The bank announced the retirement of two senior managers, including Deputy Managing Director Kaizad Bharucha.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May help Nifty: The cash payout offer to investors and expansion plans could provide support to the stock price.",
-   "lean": "up",
+   "impact": "May hurt Nifty: HDFC Bank carries heavy weight in the Nifty index, so its price fall can pull down the overall market.",
+   "lean": "down",
    "sectors": [
-    "Metals"
+    "Banking"
    ],
    "unverified_figures": [],
    "sources": [
     {
      "name": "BusinessLine Markets",
-     "url": "https://www.thehindubusinessline.com/markets/stock-markets/vedanta-aluminium-3400-crore-share-buyback-opens-january-1-closes-january-7/article71877337.ece"
+     "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-trade-lower-on-first-trading-day-of-2027/article71879687.ece"
     }
    ]
   },
   {
-   "headline": "SpiceJet delays overdue June-quarter results amid funding crisis",
-   "time": "2027-01-01T07:22:32+05:30",
+   "headline": "Dixon Technologies share price target: How to trade the stock after China HKC JV called off?",
+   "time": "2027-01-01T15:46:39+05:30",
    "factors": [
     "Corporate earnings",
     "Corporate events"
@@ -211,18 +194,71 @@
     20,
     31
    ],
-   "summary": "SpiceJet has postponed publishing its June quarter financial results to January 30. Its auditing firm resigned on December 5, citing missing financial records and uncertainty about the business staying operational. The company faces claims worth 55.46 billion rupees.",
+   "summary": "Dixon Technologies shares dropped over 12 percent in a month after its joint venture with China's HKC was cancelled. Brokerage HDFC Securities reduced its price target on the stock.",
    "confirmation": "Single source, not independently confirmed",
-   "impact": "May hurt Nifty: Accounting delays and auditor resignations could create cautious sentiment across airline industry stocks.",
+   "impact": "May hurt Nifty: The cancelled partnership and broker downgrade may keep pressure on electronics manufacturing shares.",
    "lean": "down",
    "sectors": [
-    "Aviation"
+    "Consumer Electronics",
+    "Manufacturing"
    ],
    "unverified_figures": [],
    "sources": [
     {
-     "name": "Economic Times Markets",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/dixon-technologies-share-price-target-how-to-trade-the-stock-after-china-hkc-joint-venture-setback-11798797180692.html"
+    }
+   ]
+  },
+  {
+   "headline": "Why Sai Silks Kalamandir shares are on blockbuster rally? Stock price jump 19% - know reason and key details",
+   "time": "2027-01-01T15:50:02+05:30",
+   "factors": [
+    "Corporate earnings"
+   ],
+   "factor_ids": [
+    20
+   ],
+   "summary": "Sai Silks Kalamandir shares jumped nearly 18.9 percent during the day. The retail firm reported third-quarter turnover of ₹586 crore, up 42 percent from last year. Nine-month sales reached ₹1,395 crore as it opened three new stores.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Strong sales growth shows healthy consumer spending, which may lift retail industry shares.",
+   "lean": "up",
+   "sectors": [
+    "Retail",
+    "Consumer Services"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/why-sai-silks-kalamandir-shares-are-on-blockbuster-rally-stock-price-jump-19-know-reason-and-key-details-11798792071554.html"
+    }
+   ]
+  },
+  {
+   "headline": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak",
+   "time": "2027-01-01T19:28:37+05:30",
+   "factors": [
+    "Corporate earnings",
+    "Corporate events"
+   ],
+   "factor_ids": [
+    20,
+    31
+   ],
+   "summary": "IRCON International's joint venture with Patel Infra Engineering won a ₹919.62 crore construction order for the Ahmedabad Metro. IRCON holds a 51 percent stake in this joint venture.",
+   "confirmation": "Single source, not independently confirmed",
+   "impact": "May help Nifty: Winning a large metro construction order brings fresh income and may support infrastructure stocks.",
+   "lean": "up",
+   "sectors": [
+    "Infrastructure",
+    "Capital Goods"
+   ],
+   "unverified_figures": [],
+   "sources": [
+    {
+     "name": "Mint Markets",
+     "url": "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html"
     }
    ]
   }
@@ -230,8 +266,8 @@
  "factor_status": {
   "1": "none",
   "2": "none",
-  "3": "none",
-  "4": "none",
+  "3": "found",
+  "4": "found",
   "5": "unverified",
   "6": "found",
   "7": "found",
@@ -239,16 +275,16 @@
   "9": "found",
   "10": "none",
   "11": "none",
-  "12": "found",
+  "12": "unverified",
   "13": "unverified",
   "14": "found",
-  "15": "found",
+  "15": "none",
   "16": "none",
   "17": "found",
   "18": "found",
   "19": "none",
   "20": "found",
-  "21": "none",
+  "21": "found",
   "22": "none",
   "23": "none",
   "24": "unverified",
@@ -273,21 +309,22 @@
   "PIB (Govt of India): 20 items skipped because no publish time was given",
   "SEBI/PIB items without a publish time are shown as new since the last run; time not provided by the source.",
   "Not covered yet: India VIX, PCR, options and futures open interest, breadth and delivery data, exchange filings, heavyweight earnings calendar.",
-  "Check figures 0.75 (not found in the source text we read): Indian bonds suffer worst year since 2022 on oil shock, rate"
+  "Removed AI text with trading language: SEBI removes additional disclosure framework for FPIs and OD",
+  "Check figures 10 (not found in the source text we read): US Treasury selloff drags India bonds to 2-month low"
  ],
  "sources_checked": {
   "RBI press releases": {
    "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "error": "feed unreadable"
   },
   "RBI notifications": {
    "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "error": "feed unreadable"
   },
   "SEBI": {
    "ok": true,
    "total": 30,
-   "in_window": 24,
+   "in_window": 7,
    "no_time": 30,
    "fresh": true,
    "newest": null
@@ -311,18 +348,18 @@
   "Economic Times Markets": {
    "ok": true,
    "total": 50,
-   "in_window": 15,
+   "in_window": 6,
    "no_time": 0,
    "fresh": true,
-   "newest": "2027-01-01T11:58:37+05:30"
+   "newest": "2027-01-02T13:23:38+05:30"
   },
   "Mint Markets": {
    "ok": true,
    "total": 35,
-   "in_window": 9,
+   "in_window": 17,
    "no_time": 0,
    "fresh": true,
-   "newest": "2027-01-01T14:48:21+05:30"
+   "newest": "2027-01-02T13:26:18+05:30"
   },
   "Business Standard Markets": {
    "ok": false,
@@ -331,10 +368,10 @@
   "BusinessLine Markets": {
    "ok": true,
    "total": 60,
-   "in_window": 23,
+   "in_window": 17,
    "no_time": 0,
    "fresh": true,
-   "newest": "2027-01-01T14:20:31+05:30"
+   "newest": "2027-01-02T14:02:17+05:30"
   }
  }
 }
